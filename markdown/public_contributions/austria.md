@@ -5,11 +5,13 @@
 	<img align="right" width="200" src="https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_Austria.svg" alt="Austria">
 </a>
 
-The `public contributions` by users in Austria on `2026/7/30 2:05 AM UTC`. This list contains users from `Austria` and cities `Vienna` `Salzburg` `Innsbruck` `Linz` `Graz` `Klagenfurt` `Bregenz` `Villach`.
+The `public contributions` by users in Austria on `2026/12/1 1:58 PM UTC`. This list contains users from `Austria` and cities `Vienna` `Salzburg` `Innsbruck` `Linz` `Graz` `Klagenfurt` `Bregenz` `Villach`.
 
 There are `138 countries` and `674 cities` can be found [here](https://github.com/gayanvoice/top-github-users).
 
 There are `931 users`  in Austria. You need at least `60 followers` to be on this list.
+
+🏅 Looking for a shareable ranking badge? Visit the [Austria GitHub user ranking page](https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md) to view the country rankings and copy the ready-made badge snippet for your GitHub profile or README.
 
 <table>
 	<tr>
@@ -109,7 +111,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/JKamsker">
 				<img src="https://avatars.githubusercontent.com/u/11245306?s=72&u=ffb28d30723b1091f2fcdd622e2ba74a0ccb0752&v=4" width="24" alt="Avatar of JKamsker"> JKamsker
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#JKamsker">Copy rank badge</a><br/>
 			Jonas Kamsker
 		</td>
 		<td>No Company</td>
@@ -122,7 +124,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nerolation">
 				<img src="https://avatars.githubusercontent.com/u/51536394?s=72&u=f9a7bfd302450d8e949262d038ce7e29db36faa8&v=4" width="24" alt="Avatar of nerolation"> nerolation
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nerolation">Copy rank badge</a><br/>
 			Toni Wahrstätter
 		</td>
 		<td>Ethereum </td>
@@ -135,7 +137,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rmayr">
 				<img src="https://avatars.githubusercontent.com/u/694745?s=72&u=bed11ca1172d88464099d19814e39f2e97f3cb21&v=4" width="24" alt="Avatar of rmayr"> rmayr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rmayr">Copy rank badge</a><br/>
 			René Mayrhofer
 		</td>
 		<td>@mobilesec @google </td>
@@ -148,7 +150,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/phax">
 				<img src="https://avatars.githubusercontent.com/u/196219?s=72&v=4" width="24" alt="Avatar of phax"> phax
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#phax">Copy rank badge</a><br/>
 			Philip Helger
 		</td>
 		<td>Philip Helger </td>
@@ -161,7 +163,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ich777">
 				<img src="https://avatars.githubusercontent.com/u/28066518?s=72&u=c0c2c974ac8222c0e917f5840d0f788e339d0744&v=4" width="24" alt="Avatar of ich777"> ich777
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ich777">Copy rank badge</a><br/>
 			Christoph
 		</td>
 		<td>No Company</td>
@@ -174,7 +176,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/silverwind">
 				<img src="https://avatars.githubusercontent.com/u/115237?s=72&u=ec97c900f701f18ed5d393f181396c57ce9d0a7d&v=4" width="24" alt="Avatar of silverwind"> silverwind
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#silverwind">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -187,7 +189,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cenk1cenk2">
 				<img src="https://avatars.githubusercontent.com/u/26881592?s=72&u=0d8d1367c09029c7c18b344fc10ac4e4ec614da6&v=4" width="24" alt="Avatar of cenk1cenk2"> cenk1cenk2
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cenk1cenk2">Copy rank badge</a><br/>
 			Cenk Kılıç
 		</td>
 		<td>@laravel </td>
@@ -200,7 +202,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lazka">
 				<img src="https://avatars.githubusercontent.com/u/991986?s=72&u=6eb3618db608a74a9281c4505f775c73ce24d489&v=4" width="24" alt="Avatar of lazka"> lazka
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lazka">Copy rank badge</a><br/>
 			Christoph Reiter
 		</td>
 		<td>No Company</td>
@@ -213,7 +215,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mkg20001">
 				<img src="https://avatars.githubusercontent.com/u/7735145?s=72&v=4" width="24" alt="Avatar of mkg20001"> mkg20001
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mkg20001">Copy rank badge</a><br/>
 			Maciej Krüger
 		</td>
 		<td>No Company</td>
@@ -226,7 +228,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jensens">
 				<img src="https://avatars.githubusercontent.com/u/157140?s=72&u=7dcf3f8c94aacd8a5f251a90951fa42257a5f75f&v=4" width="24" alt="Avatar of jensens"> jensens
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jensens">Copy rank badge</a><br/>
 			Jens W. Klein
 		</td>
 		<td>Klein & Partner Kg<br/>And<br/><br/>@bluedynamics<br/><br/></td>
@@ -239,7 +241,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pbek">
 				<img src="https://avatars.githubusercontent.com/u/1798101?s=72&v=4" width="24" alt="Avatar of pbek"> pbek
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pbek">Copy rank badge</a><br/>
 			Patrizio Bekerle
 		</td>
 		<td>Graz University Of Technology<br/></td>
@@ -252,7 +254,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/marandaneto">
 				<img src="https://avatars.githubusercontent.com/u/5731772?s=72&u=190f7538e376f434998ecf5f2a831a86ccfec372&v=4" width="24" alt="Avatar of marandaneto"> marandaneto
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#marandaneto">Copy rank badge</a><br/>
 			Manoel Aranda Neto
 		</td>
 		<td>@posthog </td>
@@ -265,7 +267,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Classic298">
 				<img src="https://avatars.githubusercontent.com/u/27028174?s=72&u=8f6872cdde3a202ad2385ea6014510b0d47180c5&v=4" width="24" alt="Avatar of Classic298"> Classic298
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Classic298">Copy rank badge</a><br/>
 			Classic298
 		</td>
 		<td>No Company</td>
@@ -278,7 +280,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/simon04">
 				<img src="https://avatars.githubusercontent.com/u/782446?s=72&u=b04ff20ddafb41870583859554c1e7c3180adca3&v=4" width="24" alt="Avatar of simon04"> simon04
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#simon04">Copy rank badge</a><br/>
 			Simon Legner
 		</td>
 		<td>No Company</td>
@@ -291,7 +293,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mkurz">
 				<img src="https://avatars.githubusercontent.com/u/644927?s=72&u=790461985bc61a38ef27bed89be1fdec9ace7cbc&v=4" width="24" alt="Avatar of mkurz"> mkurz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mkurz">Copy rank badge</a><br/>
 			Matthias Kurz
 		</td>
 		<td>No Company</td>
@@ -304,7 +306,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/akirk">
 				<img src="https://avatars.githubusercontent.com/u/203408?s=72&u=4d12a9dc133073eb3c00aa373c7811415fff4345&v=4" width="24" alt="Avatar of akirk"> akirk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#akirk">Copy rank badge</a><br/>
 			Alex Kirk
 		</td>
 		<td>@automattic  </td>
@@ -317,7 +319,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/akoeplinger">
 				<img src="https://avatars.githubusercontent.com/u/1376924?s=72&v=4" width="24" alt="Avatar of akoeplinger"> akoeplinger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#akoeplinger">Copy rank badge</a><br/>
 			Alexander Köplinger
 		</td>
 		<td>@microsoft </td>
@@ -330,7 +332,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Ramblurr">
 				<img src="https://avatars.githubusercontent.com/u/14830?s=72&u=e1c14ab5c29e475f56f2067c3e9c79e10945d1a9&v=4" width="24" alt="Avatar of Ramblurr"> Ramblurr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Ramblurr">Copy rank badge</a><br/>
 			Casey Link
 		</td>
 		<td>Outskirts Labs </td>
@@ -343,7 +345,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/getlarge">
 				<img src="https://avatars.githubusercontent.com/u/15331923?s=72&u=fe5fbf04ae7f59663058418ca109946ea971adce&v=4" width="24" alt="Avatar of getlarge"> getlarge
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#getlarge">Copy rank badge</a><br/>
 			Edouard Maleix
 		</td>
 		<td>No Company</td>
@@ -356,7 +358,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/robbyczgw-cla">
 				<img src="https://avatars.githubusercontent.com/u/239660374?s=72&u=278369b3109abacc885f4dcf968be43495f76761&v=4" width="24" alt="Avatar of robbyczgw-cla"> robbyczgw-cla
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#robbyczgw-cla">Copy rank badge</a><br/>
 			Robby Czesany
 		</td>
 		<td>No Company</td>
@@ -369,7 +371,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/odrobnik">
 				<img src="https://avatars.githubusercontent.com/u/333270?s=72&u=83d168a7ea146f7f8161d8a10c4fb66ecddc022e&v=4" width="24" alt="Avatar of odrobnik"> odrobnik
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#odrobnik">Copy rank badge</a><br/>
 			Oliver Drobnik
 		</td>
 		<td>Drobnik Kg </td>
@@ -382,7 +384,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LaurenzV">
 				<img src="https://avatars.githubusercontent.com/u/47084093?s=72&u=c6804493cd2a229fa6c43a9a457c97f658a4fe5d&v=4" width="24" alt="Avatar of LaurenzV"> LaurenzV
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LaurenzV">Copy rank badge</a><br/>
 			Laurenz Stampfl
 		</td>
 		<td>Canva </td>
@@ -395,7 +397,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christophfroehlich">
 				<img src="https://avatars.githubusercontent.com/u/3367244?s=72&u=b62ff823191edb91863d1fb972a4bd50b612355d&v=4" width="24" alt="Avatar of christophfroehlich"> christophfroehlich
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christophfroehlich">Copy rank badge</a><br/>
 			Christoph Fröhlich
 		</td>
 		<td>@spaceteam @ait-complex-dynamic  </td>
@@ -408,7 +410,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chpollin">
 				<img src="https://avatars.githubusercontent.com/u/30200424?s=72&u=2a678ede0ff962fac30aa2d80d7e36cafc423d38&v=4" width="24" alt="Avatar of chpollin"> chpollin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chpollin">Copy rank badge</a><br/>
 			Christopher Pollin
 		</td>
 		<td>@digitalhumanitiescr  </td>
@@ -421,7 +423,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/burgholzer">
 				<img src="https://avatars.githubusercontent.com/u/6358767?s=72&u=ebd2d8ce8546ee7453790a835665acebd19656de&v=4" width="24" alt="Avatar of burgholzer"> burgholzer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#burgholzer">Copy rank badge</a><br/>
 			Lukas Burgholzer
 		</td>
 		<td>@cda-tum @munich-quantum-tool </td>
@@ -434,7 +436,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ViktorHofer">
 				<img src="https://avatars.githubusercontent.com/u/7412651?s=72&u=4a635c868ba84007087b2ad027ce3e8c1dd388d5&v=4" width="24" alt="Avatar of ViktorHofer"> ViktorHofer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ViktorHofer">Copy rank badge</a><br/>
 			Viktor Hofer
 		</td>
 		<td>@microsoft </td>
@@ -447,7 +449,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bernhardmgruber">
 				<img src="https://avatars.githubusercontent.com/u/1224051?s=72&u=ed3bdab33bf49de3cb89b0bc69da31439cc33a47&v=4" width="24" alt="Avatar of bernhardmgruber"> bernhardmgruber
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bernhardmgruber">Copy rank badge</a><br/>
 			Bernhard Manfred Gruber
 		</td>
 		<td>Nvidia </td>
@@ -460,7 +462,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MrLesk">
 				<img src="https://avatars.githubusercontent.com/u/30028430?s=72&u=b414e428f6d908f388c25b94b0a70081a4dfd2da&v=4" width="24" alt="Avatar of MrLesk"> MrLesk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MrLesk">Copy rank badge</a><br/>
 			Alex Gavrilescu
 		</td>
 		<td>No Company</td>
@@ -473,7 +475,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/haraldschilly">
 				<img src="https://avatars.githubusercontent.com/u/207405?s=72&u=380c0a6a9b62e2ee1cc8b10222051870cf465146&v=4" width="24" alt="Avatar of haraldschilly"> haraldschilly
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#haraldschilly">Copy rank badge</a><br/>
 			Harald Schilly
 		</td>
 		<td>No Company</td>
@@ -486,7 +488,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/trueberryless">
 				<img src="https://avatars.githubusercontent.com/u/99918022?s=72&u=61c12847607da47a3ee50397a0882289e9a5e2b0&v=4" width="24" alt="Avatar of trueberryless"> trueberryless
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#trueberryless">Copy rank badge</a><br/>
 			Felix Schneider
 		</td>
 		<td>No Company</td>
@@ -499,7 +501,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alenfour">
 				<img src="https://avatars.githubusercontent.com/u/21028029?s=72&u=1d7d5e0ceee2a3eeb610b170fa9254b7991fba84&v=4" width="24" alt="Avatar of alenfour"> alenfour
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alenfour">Copy rank badge</a><br/>
 			Alenfour
 		</td>
 		<td>Four.meme </td>
@@ -512,7 +514,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rsimon">
 				<img src="https://avatars.githubusercontent.com/u/470971?s=72&u=5ef7c6728ebfd3bc2092cf98d6234e3fab6f8508&v=4" width="24" alt="Avatar of rsimon"> rsimon
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rsimon">Copy rank badge</a><br/>
 			Rainer Simon
 		</td>
 		<td>No Company</td>
@@ -525,7 +527,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ThomasLamprecht">
 				<img src="https://avatars.githubusercontent.com/u/526413?s=72&v=4" width="24" alt="Avatar of ThomasLamprecht"> ThomasLamprecht
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ThomasLamprecht">Copy rank badge</a><br/>
 			Thomas Lamprecht
 		</td>
 		<td>Proxmox </td>
@@ -538,7 +540,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mitsuhiko">
 				<img src="https://avatars.githubusercontent.com/u/7396?s=72&v=4" width="24" alt="Avatar of mitsuhiko"> mitsuhiko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mitsuhiko">Copy rank badge</a><br/>
 			Armin Ronacher
 		</td>
 		<td>Earendil </td>
@@ -551,7 +553,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zeha">
 				<img src="https://avatars.githubusercontent.com/u/26175?s=72&u=fed584bb67cfb169a16f092c07ad4b0416c33243&v=4" width="24" alt="Avatar of zeha"> zeha
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zeha">Copy rank badge</a><br/>
 			Chris Hofstaedtler
 		</td>
 		<td>@deduktiva </td>
@@ -564,7 +566,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ChristophWurst">
 				<img src="https://avatars.githubusercontent.com/u/1374172?s=72&u=9a8ce4ad3549aebfe16888b0e9cb94f563ee6d99&v=4" width="24" alt="Avatar of ChristophWurst"> ChristophWurst
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ChristophWurst">Copy rank badge</a><br/>
 			Christoph Wurst
 		</td>
 		<td>@nextcloud-gmbh </td>
@@ -577,7 +579,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/julianocosta89">
 				<img src="https://avatars.githubusercontent.com/u/15364991?s=72&u=6cf4f115e9cfc3ea4769d80e2419d59f3d0bde00&v=4" width="24" alt="Avatar of julianocosta89"> julianocosta89
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#julianocosta89">Copy rank badge</a><br/>
 			Juliano Costa
 		</td>
 		<td>@datadog </td>
@@ -590,7 +592,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mole99">
 				<img src="https://avatars.githubusercontent.com/u/3877395?s=72&u=d02066bab1512a6faac96e460f6dfa168d7602bc&v=4" width="24" alt="Avatar of mole99"> mole99
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mole99">Copy rank badge</a><br/>
 			Leo Moser
 		</td>
 		<td>No Company</td>
@@ -603,7 +605,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rstropek">
 				<img src="https://avatars.githubusercontent.com/u/2341573?s=72&v=4" width="24" alt="Avatar of rstropek"> rstropek
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rstropek">Copy rank badge</a><br/>
 			Rainer Stropek
 		</td>
 		<td>Software Architects </td>
@@ -616,7 +618,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TkDodo">
 				<img src="https://avatars.githubusercontent.com/u/1021430?s=72&u=3c36fa36f8a30a2c0d78f55c3c969a3bce843a3c&v=4" width="24" alt="Avatar of TkDodo"> TkDodo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TkDodo">Copy rank badge</a><br/>
 			Dominik Dorfmeister 🔮
 		</td>
 		<td>No Company</td>
@@ -629,7 +631,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/GavinMendelGleason">
 				<img src="https://avatars.githubusercontent.com/u/1993386?s=72&u=046f2a0cf32a1b4d33c87ad4447ac7afb2b4094f&v=4" width="24" alt="Avatar of GavinMendelGleason"> GavinMendelGleason
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#GavinMendelGleason">Copy rank badge</a><br/>
 			Gavin Mendel-Gleason
 		</td>
 		<td>Bookwyrm.ai </td>
@@ -642,7 +644,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chrispader">
 				<img src="https://avatars.githubusercontent.com/u/20173411?s=72&u=636e92f280a9b34b9d8e8d2a8fbd32e88a998711&v=4" width="24" alt="Avatar of chrispader"> chrispader
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chrispader">Copy rank badge</a><br/>
 			Christoph Pader
 		</td>
 		<td>@margelo </td>
@@ -655,7 +657,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Lms24">
 				<img src="https://avatars.githubusercontent.com/u/8420481?s=72&u=0b08a201f98b1c30949a8ac5e7bbcaa6b38f63b9&v=4" width="24" alt="Avatar of Lms24"> Lms24
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Lms24">Copy rank badge</a><br/>
 			Lukas Stracke
 		</td>
 		<td>@getsentry (sentry.io) </td>
@@ -668,7 +670,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nefarius">
 				<img src="https://avatars.githubusercontent.com/u/286631?s=72&u=55fc7db6ec981b71bbb3111a632f8a2b7326c1fe&v=4" width="24" alt="Avatar of nefarius"> nefarius
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nefarius">Copy rank badge</a><br/>
 			Benjamin Höglinger-Stelzer
 		</td>
 		<td>Nefarius Software Solutions E.u.<br/></td>
@@ -681,7 +683,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/clemenshelm">
 				<img src="https://avatars.githubusercontent.com/u/141632?s=72&u=f7050951b6a9d0fa1496978c683f42f3d47addc2&v=4" width="24" alt="Avatar of clemenshelm"> clemenshelm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#clemenshelm">Copy rank badge</a><br/>
 			Clemens Helm
 		</td>
 		<td>No Company</td>
@@ -694,7 +696,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Arthur-Ficial">
 				<img src="https://avatars.githubusercontent.com/u/258112064?s=72&u=c554baf9fc3afbad470790c715380e65c92bcd33&v=4" width="24" alt="Avatar of Arthur-Ficial"> Arthur-Ficial
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Arthur-Ficial">Copy rank badge</a><br/>
 			Arthur Ficial
 		</td>
 		<td>@fullstackoptimizati </td>
@@ -707,7 +709,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mikepenz">
 				<img src="https://avatars.githubusercontent.com/u/1476232?s=72&u=3db0792ad9649618b182c9e24170c9be8ad9e32f&v=4" width="24" alt="Avatar of mikepenz"> mikepenz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mikepenz">Copy rank badge</a><br/>
 			Mike Penz
 		</td>
 		<td>Mike Penz </td>
@@ -720,7 +722,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/vogler75">
 				<img src="https://avatars.githubusercontent.com/u/25793560?s=72&u=73986cca1eb95228748b429a274e63fd7de31598&v=4" width="24" alt="Avatar of vogler75"> vogler75
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#vogler75">Copy rank badge</a><br/>
 			Andreas Vogler
 		</td>
 		<td>No Company</td>
@@ -733,7 +735,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/antonis">
 				<img src="https://avatars.githubusercontent.com/u/304044?s=72&u=c2f70183083e11586a2f69e554f1d00a7f6b11d7&v=4" width="24" alt="Avatar of antonis"> antonis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#antonis">Copy rank badge</a><br/>
 			Antonis Lilis
 		</td>
 		<td>No Company</td>
@@ -746,7 +748,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/discostu105">
 				<img src="https://avatars.githubusercontent.com/u/10918780?s=72&u=c9eecc86e7e9582e4999afe184e25b11a999846d&v=4" width="24" alt="Avatar of discostu105"> discostu105
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#discostu105">Copy rank badge</a><br/>
 			Christoph Neumüller
 		</td>
 		<td>@dynatrace  </td>
@@ -759,7 +761,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexander-schranz">
 				<img src="https://avatars.githubusercontent.com/u/1698337?s=72&u=e679b7f7ab542e3a583aa7667b15808ad987bcdf&v=4" width="24" alt="Avatar of alexander-schranz"> alexander-schranz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexander-schranz">Copy rank badge</a><br/>
 			Alexander Schranz
 		</td>
 		<td>Sulu Gmbh (@sulu) </td>
@@ -772,7 +774,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Dav1dde">
 				<img src="https://avatars.githubusercontent.com/u/255721?s=72&u=5f0d3177e4fc5861407c54fbe027511c48dacd57&v=4" width="24" alt="Avatar of Dav1dde"> Dav1dde
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Dav1dde">Copy rank badge</a><br/>
 			David Herberth
 		</td>
 		<td>No Company</td>
@@ -785,7 +787,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dpfaffenbauer">
 				<img src="https://avatars.githubusercontent.com/u/5981845?s=72&u=ac115ddadaf6876f186f20149f123f79c77274de&v=4" width="24" alt="Avatar of dpfaffenbauer"> dpfaffenbauer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dpfaffenbauer">Copy rank badge</a><br/>
 			Dominik Pfaffenbauer
 		</td>
 		<td>@cors-gmbh  </td>
@@ -798,7 +800,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/regenrek">
 				<img src="https://avatars.githubusercontent.com/u/5182020?s=72&u=71670545bdf5f339490a8ae4c700fe5fd13ef84b&v=4" width="24" alt="Avatar of regenrek"> regenrek
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#regenrek">Copy rank badge</a><br/>
 			Kevin Kern
 		</td>
 		<td>No Company</td>
@@ -811,7 +813,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/meteyou">
 				<img src="https://avatars.githubusercontent.com/u/8167632?s=72&u=07c652475664a6bbe3fea7f105d272e990c99cd7&v=4" width="24" alt="Avatar of meteyou"> meteyou
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#meteyou">Copy rank badge</a><br/>
 			Stefan Dej
 		</td>
 		<td>@mainsail-crew </td>
@@ -824,7 +826,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dhth">
 				<img src="https://avatars.githubusercontent.com/u/13575379?s=72&u=a62c9cb48842898557e126c68af98abfcf45a57a&v=4" width="24" alt="Avatar of dhth"> dhth
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dhth">Copy rank badge</a><br/>
 			Dhruv Thakur
 		</td>
 		<td>No Company</td>
@@ -837,7 +839,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ahocevar">
 				<img src="https://avatars.githubusercontent.com/u/211514?s=72&u=fb6ed97037a678cc3d98524452769e0fbb68b950&v=4" width="24" alt="Avatar of ahocevar"> ahocevar
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ahocevar">Copy rank badge</a><br/>
 			Andreas Hocevar
 		</td>
 		<td>No Company</td>
@@ -850,7 +852,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HazAT">
 				<img src="https://avatars.githubusercontent.com/u/363802?s=72&v=4" width="24" alt="Avatar of HazAT"> HazAT
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HazAT">Copy rank badge</a><br/>
 			Daniel Griesser
 		</td>
 		<td>@getsentry  </td>
@@ -863,7 +865,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mrousavy">
 				<img src="https://avatars.githubusercontent.com/u/15199031?s=72&u=5a82dcb32237282ff576c0446567a1e2fe49b868&v=4" width="24" alt="Avatar of mrousavy"> mrousavy
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mrousavy">Copy rank badge</a><br/>
 			Marc Rousavy
 		</td>
 		<td>Ceo At @margelo </td>
@@ -876,7 +878,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/norbusan">
 				<img src="https://avatars.githubusercontent.com/u/1735589?s=72&v=4" width="24" alt="Avatar of norbusan"> norbusan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#norbusan">Copy rank badge</a><br/>
 			Norbert Preining
 		</td>
 		<td>Arxiv / Cornell University<br/></td>
@@ -889,7 +891,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michael1011">
 				<img src="https://avatars.githubusercontent.com/u/8138838?s=72&u=3317d6e5dfb33f709f52d49899129514cd36d8e6&v=4" width="24" alt="Avatar of michael1011"> michael1011
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michael1011">Copy rank badge</a><br/>
 			michael1011
 		</td>
 		<td>No Company</td>
@@ -902,7 +904,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mitschabaude">
 				<img src="https://avatars.githubusercontent.com/u/20989968?s=72&u=9fd5773c0b801c4a5b26b2bb32d3a67919cb0efb&v=4" width="24" alt="Avatar of mitschabaude"> mitschabaude
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mitschabaude">Copy rank badge</a><br/>
 			Gregor Mitscha-Baude
 		</td>
 		<td>@zksecurity </td>
@@ -915,7 +917,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chrysn">
 				<img src="https://avatars.githubusercontent.com/u/442326?s=72&v=4" width="24" alt="Avatar of chrysn"> chrysn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chrysn">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -928,7 +930,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/franzenzenhofer">
 				<img src="https://avatars.githubusercontent.com/u/323190?s=72&v=4" width="24" alt="Avatar of franzenzenhofer"> franzenzenhofer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#franzenzenhofer">Copy rank badge</a><br/>
 			Franz Enzenhofer
 		</td>
 		<td>Http://www.fullstack </td>
@@ -941,7 +943,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/antosubash">
 				<img src="https://avatars.githubusercontent.com/u/1304254?s=72&u=30a0b5f8568dd039b8d311eb03883714af82d49a&v=4" width="24" alt="Avatar of antosubash"> antosubash
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#antosubash">Copy rank badge</a><br/>
 			Anto Subash
 		</td>
 		<td>@iiasa </td>
@@ -954,7 +956,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zerok">
 				<img src="https://avatars.githubusercontent.com/u/3782?s=72&v=4" width="24" alt="Avatar of zerok"> zerok
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zerok">Copy rank badge</a><br/>
 			Horst Gutmann
 		</td>
 		<td>Grafana Labs </td>
@@ -967,7 +969,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dschrempf">
 				<img src="https://avatars.githubusercontent.com/u/5596239?s=72&v=4" width="24" alt="Avatar of dschrempf"> dschrempf
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dschrempf">Copy rank badge</a><br/>
 			Dominik Schrempf
 		</td>
 		<td>Well-typed Llp </td>
@@ -980,7 +982,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pmig">
 				<img src="https://avatars.githubusercontent.com/u/3041752?s=72&u=1ea39a117e8d749c9b93fc699f5235c150d2160f&v=4" width="24" alt="Avatar of pmig"> pmig
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pmig">Copy rank badge</a><br/>
 			Philip Miglinci
 		</td>
 		<td>@glasskube  </td>
@@ -993,7 +995,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rfc2822">
 				<img src="https://avatars.githubusercontent.com/u/156167?s=72&u=f9198eba7c68c5b399c23dfb2cf20eabd1b78d75&v=4" width="24" alt="Avatar of rfc2822"> rfc2822
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rfc2822">Copy rank badge</a><br/>
 			Ricki Hirner
 		</td>
 		<td>@bitfireat </td>
@@ -1006,7 +1008,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ch1bo">
 				<img src="https://avatars.githubusercontent.com/u/2621189?s=72&u=5f9bb593674dea45df1f0695379066230f21ba5a&v=4" width="24" alt="Avatar of ch1bo"> ch1bo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ch1bo">Copy rank badge</a><br/>
 			Sebastian Nagel
 		</td>
 		<td>No Company</td>
@@ -1019,7 +1021,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/M64GitHub">
 				<img src="https://avatars.githubusercontent.com/u/84202356?s=72&u=7090746d1b5c6dba274a87648542c98337140c6f&v=4" width="24" alt="Avatar of M64GitHub"> M64GitHub
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#M64GitHub">Copy rank badge</a><br/>
 			M64
 		</td>
 		<td>Synadia Communications, Inc. </td>
@@ -1032,7 +1034,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mfussenegger">
 				<img src="https://avatars.githubusercontent.com/u/38700?s=72&u=575720170860166a9d4cfe3fd1a11350012f16e1&v=4" width="24" alt="Avatar of mfussenegger"> mfussenegger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mfussenegger">Copy rank badge</a><br/>
 			Mathias Fußenegger
 		</td>
 		<td>No Company</td>
@@ -1045,7 +1047,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/c-ehrlich">
 				<img src="https://avatars.githubusercontent.com/u/8353666?s=72&u=558d3ed091345beffc6fb8fad62272afff28e3d6&v=4" width="24" alt="Avatar of c-ehrlich"> c-ehrlich
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#c-ehrlich">Copy rank badge</a><br/>
 			Christopher Ehrlich
 		</td>
 		<td>@axiomhq </td>
@@ -1058,7 +1060,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dni">
 				<img src="https://avatars.githubusercontent.com/u/1743657?s=72&u=46a845443a4d83f039647bf0124e5c76825d332e&v=4" width="24" alt="Avatar of dni"> dni
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dni">Copy rank badge</a><br/>
 			dni ⚡
 		</td>
 		<td>No Company</td>
@@ -1071,7 +1073,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mme">
 				<img src="https://avatars.githubusercontent.com/u/247775?s=72&v=4" width="24" alt="Avatar of mme"> mme
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mme">Copy rank badge</a><br/>
 			Markus Ecker
 		</td>
 		<td>No Company</td>
@@ -1084,7 +1086,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/geoHeil">
 				<img src="https://avatars.githubusercontent.com/u/1694964?s=72&u=885f8c86b3103c6fea1c0deef819be9339677033&v=4" width="24" alt="Avatar of geoHeil"> geoHeil
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#geoHeil">Copy rank badge</a><br/>
 			geoHeil
 		</td>
 		<td>@telekom & @complexity-science- &<br/>@ascii-supply-networ<br/></td>
@@ -1097,7 +1099,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LuckyIntegral">
 				<img src="https://avatars.githubusercontent.com/u/110788165?s=72&u=194875830e4cebe67b890b4ff4fb12d69d08b398&v=4" width="24" alt="Avatar of LuckyIntegral"> LuckyIntegral
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LuckyIntegral">Copy rank badge</a><br/>
 			Vitalii Frants
 		</td>
 		<td>42vienna </td>
@@ -1110,7 +1112,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/korenmiklos">
 				<img src="https://avatars.githubusercontent.com/u/1240330?s=72&u=107d41b8e7181125f8b4f010ba749735732cb543&v=4" width="24" alt="Avatar of korenmiklos"> korenmiklos
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#korenmiklos">Copy rank badge</a><br/>
 			Miklós Koren
 		</td>
 		<td>@ceumicrodata And @ceu-economics-and-b <br/></td>
@@ -1123,7 +1125,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hjanuschka">
 				<img src="https://avatars.githubusercontent.com/u/2891702?s=72&v=4" width="24" alt="Avatar of hjanuschka"> hjanuschka
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hjanuschka">Copy rank badge</a><br/>
 			Helmut Januschka
 		</td>
 		<td>No Company</td>
@@ -1136,7 +1138,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/beikov">
 				<img src="https://avatars.githubusercontent.com/u/358916?s=72&u=f2738658907e68bcbfdcd4cca600edae1671b72f&v=4" width="24" alt="Avatar of beikov"> beikov
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#beikov">Copy rank badge</a><br/>
 			Christian Beikov
 		</td>
 		<td>Ibm & Blazebit </td>
@@ -1149,7 +1151,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jycouet">
 				<img src="https://avatars.githubusercontent.com/u/5312607?s=72&u=653b4765a1877580107ccfcfd41dfa876f68f7ba&v=4" width="24" alt="Avatar of jycouet"> jycouet
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jycouet">Copy rank badge</a><br/>
 			jyc.dev
 		</td>
 		<td>Dynamic Process </td>
@@ -1162,7 +1164,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/qu0b">
 				<img src="https://avatars.githubusercontent.com/u/22667037?s=72&u=5eb1ba653b66c609bbbe266cfde3253fd32232ee&v=4" width="24" alt="Avatar of qu0b"> qu0b
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#qu0b">Copy rank badge</a><br/>
 			Stefan
 		</td>
 		<td>No Company</td>
@@ -1175,7 +1177,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/flomotlik">
 				<img src="https://avatars.githubusercontent.com/u/132653?s=72&v=4" width="24" alt="Avatar of flomotlik"> flomotlik
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#flomotlik">Copy rank badge</a><br/>
 			Florian Motlik
 		</td>
 		<td>@theserverlessway  </td>
@@ -1188,7 +1190,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michaelbromley">
 				<img src="https://avatars.githubusercontent.com/u/6275952?s=72&u=319b42a6ae86658f5aa100628886c85f2b0fd277&v=4" width="24" alt="Avatar of michaelbromley"> michaelbromley
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michaelbromley">Copy rank badge</a><br/>
 			Michael Bromley
 		</td>
 		<td>@vendurehq </td>
@@ -1201,7 +1203,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/matmair">
 				<img src="https://avatars.githubusercontent.com/u/66015116?s=72&v=4" width="24" alt="Avatar of matmair"> matmair
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#matmair">Copy rank badge</a><br/>
 			Matthias Mair
 		</td>
 		<td>No Company</td>
@@ -1214,7 +1216,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/JPeer264">
 				<img src="https://avatars.githubusercontent.com/u/10677263?s=72&u=e4ee5c11df301c1e66041ae11bf1f29e1adaf5c5&v=4" width="24" alt="Avatar of JPeer264"> JPeer264
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#JPeer264">Copy rank badge</a><br/>
 			Jan Peer Stöcklmair
 		</td>
 		<td>@getsentry, Ex-@dynatrace </td>
@@ -1227,7 +1229,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/priscilawebdev">
 				<img src="https://avatars.githubusercontent.com/u/29228205?s=72&u=4c5548aeecaa6455f2666201182607688c51170c&v=4" width="24" alt="Avatar of priscilawebdev"> priscilawebdev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#priscilawebdev">Copy rank badge</a><br/>
 			Priscila Oliveira
 		</td>
 		<td>Sentry </td>
@@ -1240,7 +1242,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michael">
 				<img src="https://avatars.githubusercontent.com/u/2931?s=72&u=f4bc943ff8e6dcc601ceec883c3f60e2471954dc&v=4" width="24" alt="Avatar of michael"> michael
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michael">Copy rank badge</a><br/>
 			Michael Aufreiter
 		</td>
 		<td>Editable </td>
@@ -1253,7 +1255,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ckirsch">
 				<img src="https://avatars.githubusercontent.com/u/2964121?s=72&v=4" width="24" alt="Avatar of ckirsch"> ckirsch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ckirsch">Copy rank badge</a><br/>
 			Christoph Kirsch
 		</td>
 		<td>University Of Salzburg </td>
@@ -1266,7 +1268,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/netomi">
 				<img src="https://avatars.githubusercontent.com/u/1048055?s=72&u=3f0ace1cdc32137824fb5e554e41cabe30e19c50&v=4" width="24" alt="Avatar of netomi"> netomi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#netomi">Copy rank badge</a><br/>
 			Thomas Neidhart
 		</td>
 		<td>No Company</td>
@@ -1279,7 +1281,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/secustor">
 				<img src="https://avatars.githubusercontent.com/u/17493763?s=72&u=a1ecf2622f4cfd35d9978635f96157e485242904&v=4" width="24" alt="Avatar of secustor"> secustor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#secustor">Copy rank badge</a><br/>
 			Sebastian Poxhofer
 		</td>
 		<td>@stedi </td>
@@ -1292,7 +1294,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stylesuxx">
 				<img src="https://avatars.githubusercontent.com/u/978192?s=72&v=4" width="24" alt="Avatar of stylesuxx"> stylesuxx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stylesuxx">Copy rank badge</a><br/>
 			Chris L.
 		</td>
 		<td>No Company</td>
@@ -1305,7 +1307,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/namjul">
 				<img src="https://avatars.githubusercontent.com/u/328836?s=72&u=3bdd8fdfe658497b57747b6aa22e2296eb4b3248&v=4" width="24" alt="Avatar of namjul"> namjul
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#namjul">Copy rank badge</a><br/>
 			Samuel Hobl
 		</td>
 		<td>No Company</td>
@@ -1318,7 +1320,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/oliverjessner">
 				<img src="https://avatars.githubusercontent.com/u/9087155?s=72&u=54d49d1077f76264421dc2e7f21fd159b18a9b6f&v=4" width="24" alt="Avatar of oliverjessner"> oliverjessner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#oliverjessner">Copy rank badge</a><br/>
 			Oliver Jessner
 		</td>
 		<td>Oliver Jessner </td>
@@ -1331,7 +1333,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tupui">
 				<img src="https://avatars.githubusercontent.com/u/23188539?s=72&u=64445b52dbf3f75de8006ed4264fdd2afaed97a3&v=4" width="24" alt="Avatar of tupui"> tupui
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tupui">Copy rank badge</a><br/>
 			Pamphile Roy
 		</td>
 		<td>Consulting Manao </td>
@@ -1344,7 +1346,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/philipphofmann">
 				<img src="https://avatars.githubusercontent.com/u/2443292?s=72&u=cf8f80afe8ba316a07527bb67f5f4cac40bef814&v=4" width="24" alt="Avatar of philipphofmann"> philipphofmann
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#philipphofmann">Copy rank badge</a><br/>
 			Philipp Süß
 		</td>
 		<td>Sentry </td>
@@ -1357,7 +1359,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ian-ross">
 				<img src="https://avatars.githubusercontent.com/u/1113720?s=72&v=4" width="24" alt="Avatar of ian-ross"> ian-ross
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ian-ross">Copy rank badge</a><br/>
 			Ian Ross
 		</td>
 		<td>No Company</td>
@@ -1370,7 +1372,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/konnov">
 				<img src="https://avatars.githubusercontent.com/u/436810?s=72&u=4e6c077672104ed43f4bc6c56a1f8806b12687e7&v=4" width="24" alt="Avatar of konnov"> konnov
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#konnov">Copy rank badge</a><br/>
 			igor@konnov.phd
 		</td>
 		<td>Konnov.phd </td>
@@ -1383,7 +1385,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/untitaker">
 				<img src="https://avatars.githubusercontent.com/u/837573?s=72&u=4b106f1ba83b3028677a861efe31c46d703e77ff&v=4" width="24" alt="Avatar of untitaker"> untitaker
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#untitaker">Copy rank badge</a><br/>
 			Markus Unterwaditzer
 		</td>
 		<td>@getsentry  </td>
@@ -1396,7 +1398,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hannibal002">
 				<img src="https://avatars.githubusercontent.com/u/24389977?s=72&u=6c5aea14363b46f51d83f73b6cba0c9e30824758&v=4" width="24" alt="Avatar of hannibal002"> hannibal002
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hannibal002">Copy rank badge</a><br/>
 			hannibal2
 		</td>
 		<td>No Company</td>
@@ -1409,7 +1411,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/peacekeeper">
 				<img src="https://avatars.githubusercontent.com/u/290941?s=72&u=1e729dbc5008846bd15de0a01b90b61670a27685&v=4" width="24" alt="Avatar of peacekeeper"> peacekeeper
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#peacekeeper">Copy rank badge</a><br/>
 			Markus Sabadello
 		</td>
 		<td>Danube Tech </td>
@@ -1422,7 +1424,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lutrarutra">
 				<img src="https://avatars.githubusercontent.com/u/14247555?s=72&u=cc092212251c7a675de67be50f06f933f8c7d94b&v=4" width="24" alt="Avatar of lutrarutra"> lutrarutra
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lutrarutra">Copy rank badge</a><br/>
 			lutrarutra
 		</td>
 		<td>No Company</td>
@@ -1435,7 +1437,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zupzup">
 				<img src="https://avatars.githubusercontent.com/u/942652?s=72&v=4" width="24" alt="Avatar of zupzup"> zupzup
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zupzup">Copy rank badge</a><br/>
 			Mario Zupan
 		</td>
 		<td>No Company</td>
@@ -1448,7 +1450,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kevinpapst">
 				<img src="https://avatars.githubusercontent.com/u/533162?s=72&u=95107e7217747082aebd03e7ed44b54b01a811e3&v=4" width="24" alt="Avatar of kevinpapst"> kevinpapst
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kevinpapst">Copy rank badge</a><br/>
 			Kevin Papst
 		</td>
 		<td>@kimai </td>
@@ -1461,7 +1463,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/krauthaufen">
 				<img src="https://avatars.githubusercontent.com/u/6370801?s=72&u=93765a4d06e8652d77e3dc9adc3f52fed8c0a30f&v=4" width="24" alt="Avatar of krauthaufen"> krauthaufen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#krauthaufen">Copy rank badge</a><br/>
 			Georg Haaser
 		</td>
 		<td>@vrvis @aardworx </td>
@@ -1474,7 +1476,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/clason">
 				<img src="https://avatars.githubusercontent.com/u/2361214?s=72&v=4" width="24" alt="Avatar of clason"> clason
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#clason">Copy rank badge</a><br/>
 			Christian Clason
 		</td>
 		<td>University Of Graz </td>
@@ -1487,7 +1489,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wkulhanek">
 				<img src="https://avatars.githubusercontent.com/u/8929233?s=72&u=d3978647cc016d92dbe7a41a2e8a0b2d86095fd7&v=4" width="24" alt="Avatar of wkulhanek"> wkulhanek
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wkulhanek">Copy rank badge</a><br/>
 			Wolfgang Kulhanek
 		</td>
 		<td>Red Hat </td>
@@ -1500,7 +1502,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chassing">
 				<img src="https://avatars.githubusercontent.com/u/219834?s=72&u=1af807da9970f94e878af9289b9071ec94a548f4&v=4" width="24" alt="Avatar of chassing"> chassing
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chassing">Copy rank badge</a><br/>
 			Christian Assing
 		</td>
 		<td>Red Hat </td>
@@ -1513,7 +1515,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wachterjohannes">
 				<img src="https://avatars.githubusercontent.com/u/1464615?s=72&u=cc278b02afe7e275c1a9968486a92b30caa264be&v=4" width="24" alt="Avatar of wachterjohannes"> wachterjohannes
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wachterjohannes">Copy rank badge</a><br/>
 			Johannes Wachter
 		</td>
 		<td>Sulu Gmbh (@sulu) </td>
@@ -1526,7 +1528,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/iambriccardo">
 				<img src="https://avatars.githubusercontent.com/u/15819674?s=72&u=41c21e57993d70d0f185de35337d11cab84f31a2&v=4" width="24" alt="Avatar of iambriccardo"> iambriccardo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#iambriccardo">Copy rank badge</a><br/>
 			Riccardo Busetti
 		</td>
 		<td>Supabase </td>
@@ -1539,7 +1541,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/apetersson">
 				<img src="https://avatars.githubusercontent.com/u/1770403?s=72&u=146d1d142e25fdaf4a1621c2c97fd339e669b49c&v=4" width="24" alt="Avatar of apetersson"> apetersson
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#apetersson">Copy rank badge</a><br/>
 			Andreas Petersson
 		</td>
 		<td>Capacity </td>
@@ -1552,7 +1554,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/walterra">
 				<img src="https://avatars.githubusercontent.com/u/230104?s=72&u=bb4b147fded2da083630425abeb5ff528d928795&v=4" width="24" alt="Avatar of walterra"> walterra
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#walterra">Copy rank badge</a><br/>
 			Walter M. Rafelsberger
 		</td>
 		<td>@elastic </td>
@@ -1565,7 +1567,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/itislu">
 				<img src="https://avatars.githubusercontent.com/u/129603980?s=72&u=03f69b683981e24ad4a82bda9ece25600d696d8a&v=4" width="24" alt="Avatar of itislu"> itislu
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#itislu">Copy rank badge</a><br/>
 			Lukas Dullinger
 		</td>
 		<td>No Company</td>
@@ -1578,7 +1580,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/slhck">
 				<img src="https://avatars.githubusercontent.com/u/582444?s=72&u=ea609443d28a12e3ec6351aef914ddbce1207d0a&v=4" width="24" alt="Avatar of slhck"> slhck
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#slhck">Copy rank badge</a><br/>
 			Werner Robitza
 		</td>
 		<td>@aveq-research  </td>
@@ -1591,7 +1593,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fghaas">
 				<img src="https://avatars.githubusercontent.com/u/610707?s=72&u=652db0fde3557e7f8185aad26508877dd89d9f52&v=4" width="24" alt="Avatar of fghaas"> fghaas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fghaas">Copy rank badge</a><br/>
 			Florian Haas
 		</td>
 		<td>@cleura </td>
@@ -1604,7 +1606,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jetzlstorfer">
 				<img src="https://avatars.githubusercontent.com/u/7677092?s=72&u=2e25e3d2cf07641de373272741137c8ad32bf45e&v=4" width="24" alt="Avatar of jetzlstorfer"> jetzlstorfer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jetzlstorfer">Copy rank badge</a><br/>
 			Jürgen Etzlstorfer
 		</td>
 		<td>@microsoft </td>
@@ -1617,7 +1619,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zbynek">
 				<img src="https://avatars.githubusercontent.com/u/1105305?s=72&v=4" width="24" alt="Avatar of zbynek"> zbynek
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zbynek">Copy rank badge</a><br/>
 			Zbynek Konecny
 		</td>
 		<td>Geogebra </td>
@@ -1630,7 +1632,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mydea">
 				<img src="https://avatars.githubusercontent.com/u/2411343?s=72&u=7773282c9aa3e45114a8a70d8176867151fc7c61&v=4" width="24" alt="Avatar of mydea"> mydea
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mydea">Copy rank badge</a><br/>
 			Francesco Gringl-Novy
 		</td>
 		<td>Sentry.io </td>
@@ -1643,7 +1645,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/oliver-zehentleitner">
 				<img src="https://avatars.githubusercontent.com/u/47597331?s=72&u=1ca59b1e89e089fe4c8f64a096ebeab27b77dcd5&v=4" width="24" alt="Avatar of oliver-zehentleitner"> oliver-zehentleitner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#oliver-zehentleitner">Copy rank badge</a><br/>
 			Oliver Zehentleitner
 		</td>
 		<td>No Company</td>
@@ -1656,7 +1658,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/siegfriedpammer">
 				<img src="https://avatars.githubusercontent.com/u/344204?s=72&u=a324d6c4f2e8df12c749b99ef64c4f1bb234e778&v=4" width="24" alt="Avatar of siegfriedpammer"> siegfriedpammer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#siegfriedpammer">Copy rank badge</a><br/>
 			Siegfried Pammer
 		</td>
 		<td>No Company</td>
@@ -1669,7 +1671,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/romtsn">
 				<img src="https://avatars.githubusercontent.com/u/4999776?s=72&u=a96204a1aec07cffae4aa5885f31d6787514b617&v=4" width="24" alt="Avatar of romtsn"> romtsn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#romtsn">Copy rank badge</a><br/>
 			Roman Zavarnitsyn
 		</td>
 		<td>@getsentry </td>
@@ -1682,7 +1684,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/peterus">
 				<img src="https://avatars.githubusercontent.com/u/1764325?s=72&u=653150dd06547c72aa85a4558a1803d2fbafae1b&v=4" width="24" alt="Avatar of peterus"> peterus
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#peterus">Copy rank badge</a><br/>
 			Peter Buchegger
 		</td>
 		<td>No Company</td>
@@ -1695,7 +1697,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thet">
 				<img src="https://avatars.githubusercontent.com/u/170891?s=72&u=88aa5511387bac9fe15851252696fb878f47a8b3&v=4" width="24" alt="Avatar of thet"> thet
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thet">Copy rank badge</a><br/>
 			Johannes Raggam
 		</td>
 		<td>Syslab.com, Bluedynamics Alliance </td>
@@ -1708,7 +1710,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MFlisar">
 				<img src="https://avatars.githubusercontent.com/u/2437726?s=72&u=49344f4d8cbe71ff397182981b11a411d2a80e9a&v=4" width="24" alt="Avatar of MFlisar"> MFlisar
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MFlisar">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -1721,7 +1723,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/constantinius">
 				<img src="https://avatars.githubusercontent.com/u/1109799?s=72&u=294c2a4e8aae476f3563db8e0f0f786ae5089f70&v=4" width="24" alt="Avatar of constantinius"> constantinius
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#constantinius">Copy rank badge</a><br/>
 			Fabian Schindler
 		</td>
 		<td>Sentry </td>
@@ -1734,7 +1736,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rnixx">
 				<img src="https://avatars.githubusercontent.com/u/246021?s=72&u=e515af4ffd2bdf62d8c7f26fb0801b3c2465197e&v=4" width="24" alt="Avatar of rnixx"> rnixx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rnixx">Copy rank badge</a><br/>
 			Robert Niederreiter
 		</td>
 		<td>No Company</td>
@@ -1747,7 +1749,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/goswinr">
 				<img src="https://avatars.githubusercontent.com/u/884885?s=72&u=9402c7ea522c1db769a47028606000a24eea866c&v=4" width="24" alt="Avatar of goswinr"> goswinr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#goswinr">Copy rank badge</a><br/>
 			Goswin
 		</td>
 		<td>Http://rothenthal.co </td>
@@ -1760,7 +1762,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/firefart">
 				<img src="https://avatars.githubusercontent.com/u/105281?s=72&u=34b91b58b59ab25a46eef20861ee0200496d3b56&v=4" width="24" alt="Avatar of firefart"> firefart
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#firefart">Copy rank badge</a><br/>
 			Christian Mehlmauer
 		</td>
 		<td>No Company</td>
@@ -1773,7 +1775,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/winstonallo">
 				<img src="https://avatars.githubusercontent.com/u/136271426?s=72&u=9813d85a8d9b5889300c4b30dc8151cc626df701&v=4" width="24" alt="Avatar of winstonallo"> winstonallo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#winstonallo">Copy rank badge</a><br/>
 			Arthur Bied-Charreton
 		</td>
 		<td>@proxmox </td>
@@ -1786,7 +1788,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rafacm">
 				<img src="https://avatars.githubusercontent.com/u/340450?s=72&u=c1184eb8670de6eb2704caeea70d3ce0927b3326&v=4" width="24" alt="Avatar of rafacm"> rafacm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rafacm">Copy rank badge</a><br/>
 			Rafael Cordones
 		</td>
 		<td>No Company</td>
@@ -1799,7 +1801,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/philipp-spiess">
 				<img src="https://avatars.githubusercontent.com/u/458591?s=72&v=4" width="24" alt="Avatar of philipp-spiess"> philipp-spiess
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#philipp-spiess">Copy rank badge</a><br/>
 			Philipp Spiess
 		</td>
 		<td>@openai </td>
@@ -1812,7 +1814,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/JSchoeberl">
 				<img src="https://avatars.githubusercontent.com/u/784399?s=72&v=4" width="24" alt="Avatar of JSchoeberl"> JSchoeberl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#JSchoeberl">Copy rank badge</a><br/>
 			Joachim Schoeberl
 		</td>
 		<td>Vienna University Of Technology<br/></td>
@@ -1825,7 +1827,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sebastinas">
 				<img src="https://avatars.githubusercontent.com/u/114613?s=72&u=caeea314145b1afb30d5d0397591bc3aa79f895e&v=4" width="24" alt="Avatar of sebastinas"> sebastinas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sebastinas">Copy rank badge</a><br/>
 			Sebastian Ramacher
 		</td>
 		<td>Ait Austrian Institute Of<br/>Technology<br/></td>
@@ -1838,7 +1840,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mhaberler">
 				<img src="https://avatars.githubusercontent.com/u/901479?s=72&u=3d8f0d9ee113f5f2a2d16d4683f66551e00b2ccf&v=4" width="24" alt="Avatar of mhaberler"> mhaberler
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mhaberler">Copy rank badge</a><br/>
 			Michael Haberler
 		</td>
 		<td>No Company</td>
@@ -1851,7 +1853,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lforst">
 				<img src="https://avatars.githubusercontent.com/u/8118419?s=72&u=7cc986d426f85d3bdcdc4e77018585ebe848faae&v=4" width="24" alt="Avatar of lforst"> lforst
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lforst">Copy rank badge</a><br/>
 			Luca Forstner
 		</td>
 		<td>@braintrustdata </td>
@@ -1864,7 +1866,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rezaiyan">
 				<img src="https://avatars.githubusercontent.com/u/16861750?s=72&u=3d16f35cb34965ab63ddd41348a63d727757de26&v=4" width="24" alt="Avatar of rezaiyan"> rezaiyan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rezaiyan">Copy rank badge</a><br/>
 			Ali Rezaiyan
 		</td>
 		<td>@bitpanda-labs </td>
@@ -1877,7 +1879,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pichlermarc">
 				<img src="https://avatars.githubusercontent.com/u/22105064?s=72&u=69c06bd8865ccc4f904883ffd44a2f5e4f9ee375&v=4" width="24" alt="Avatar of pichlermarc"> pichlermarc
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pichlermarc">Copy rank badge</a><br/>
 			Marc Pichler
 		</td>
 		<td>@dynatrace </td>
@@ -1890,7 +1892,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/phaer">
 				<img src="https://avatars.githubusercontent.com/u/101753?s=72&u=7a842c8bf258f4e9b6328b59bf26089bfd024dae&v=4" width="24" alt="Avatar of phaer"> phaer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#phaer">Copy rank badge</a><br/>
 			Paul Haerle
 		</td>
 		<td>@numtide  </td>
@@ -1903,7 +1905,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nezhar">
 				<img src="https://avatars.githubusercontent.com/u/4420927?s=72&u=44083804e962740299c154d75dfe5d5051ec5ca2&v=4" width="24" alt="Avatar of nezhar"> nezhar
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nezhar">Copy rank badge</a><br/>
 			Harald Nezbeda
 		</td>
 		<td>Anexia </td>
@@ -1916,7 +1918,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/khaeru">
 				<img src="https://avatars.githubusercontent.com/u/1634164?s=72&u=002b25df2c476d7e7dfe9d93d66f9ceb255d73e8&v=4" width="24" alt="Avatar of khaeru"> khaeru
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#khaeru">Copy rank badge</a><br/>
 			Paul Natsuo Kishimoto
 		</td>
 		<td>International Institute For Applied<br/>Systems<br/>Analysis<br/>@iiasa<br/></td>
@@ -1929,7 +1931,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/inukshuk">
 				<img src="https://avatars.githubusercontent.com/u/325102?s=72&u=446c57615ae995aef04190b98524f65c26ede0ef&v=4" width="24" alt="Avatar of inukshuk"> inukshuk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#inukshuk">Copy rank badge</a><br/>
 			Sylvester Keil
 		</td>
 		<td>No Company</td>
@@ -1942,7 +1944,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nilsding">
 				<img src="https://avatars.githubusercontent.com/u/1809170?s=72&u=ba75d018fdb2decd0f4c71361f8b9652d4c8d896&v=4" width="24" alt="Avatar of nilsding"> nilsding
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nilsding">Copy rank badge</a><br/>
 			Jyrki Gadinger
 		</td>
 		<td>@nextcloud </td>
@@ -1955,7 +1957,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jan-auer">
 				<img src="https://avatars.githubusercontent.com/u/1433023?s=72&u=39d2557ab8c49506d3472b7cb8120389acf962f0&v=4" width="24" alt="Avatar of jan-auer"> jan-auer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jan-auer">Copy rank badge</a><br/>
 			Jan Michael Auer
 		</td>
 		<td>@getsentry  </td>
@@ -1968,7 +1970,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/StRigaud">
 				<img src="https://avatars.githubusercontent.com/u/811146?s=72&u=df4ab43695ded62993008dcfea839db5801dcee3&v=4" width="24" alt="Avatar of StRigaud"> StRigaud
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#StRigaud">Copy rank badge</a><br/>
 			Stephane Rigaud
 		</td>
 		<td>No Company</td>
@@ -1981,7 +1983,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mrothauer">
 				<img src="https://avatars.githubusercontent.com/u/527787?s=72&u=20ea2a773fd2a703c51da3d78a001932e63fa5c3&v=4" width="24" alt="Avatar of mrothauer"> mrothauer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mrothauer">Copy rank badge</a><br/>
 			Mario Rothauer
 		</td>
 		<td>No Company</td>
@@ -1994,7 +1996,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cleptric">
 				<img src="https://avatars.githubusercontent.com/u/6617432?s=72&u=2413e825ba50e4bce0ba2eaee6e81210746dbc2a&v=4" width="24" alt="Avatar of cleptric"> cleptric
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cleptric">Copy rank badge</a><br/>
 			Michi Hoffmann
 		</td>
 		<td>@getsentry </td>
@@ -2007,7 +2009,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cbrnr">
 				<img src="https://avatars.githubusercontent.com/u/4377312?s=72&u=88e359775ace6a46e1e94a7ea86767aad25cecc1&v=4" width="24" alt="Avatar of cbrnr"> cbrnr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cbrnr">Copy rank badge</a><br/>
 			Clemens Brunner
 		</td>
 		<td>University Of Graz </td>
@@ -2020,7 +2022,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ungerik">
 				<img src="https://avatars.githubusercontent.com/u/617459?s=72&u=ff77c5076a2f4ce4afb727623f9d45a6c411a1ed&v=4" width="24" alt="Avatar of ungerik"> ungerik
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ungerik">Copy rank badge</a><br/>
 			Erik Unger
 		</td>
 		<td>@domonda  </td>
@@ -2033,7 +2035,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nikgraf">
 				<img src="https://avatars.githubusercontent.com/u/223045?s=72&u=075d1f199a303d8767b8246cfce7b729c07c7444&v=4" width="24" alt="Avatar of nikgraf"> nikgraf
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nikgraf">Copy rank badge</a><br/>
 			Nik Graf
 		</td>
 		<td>Serenity / Consulting </td>
@@ -2046,7 +2048,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/01mf02">
 				<img src="https://avatars.githubusercontent.com/u/864342?s=72&u=4e6079fe948cc71a6d6e056ed41b1923c8eb4906&v=4" width="24" alt="Avatar of 01mf02"> 01mf02
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#01mf02">Copy rank badge</a><br/>
 			Michael Färber
 		</td>
 		<td>No Company</td>
@@ -2059,7 +2061,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dlhck">
 				<img src="https://avatars.githubusercontent.com/u/24294584?s=72&u=9d77472889675812c447226c96105d7b6d2ddeb1&v=4" width="24" alt="Avatar of dlhck"> dlhck
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dlhck">Copy rank badge</a><br/>
 			David Höck 
 		</td>
 		<td>@vendurehq </td>
@@ -2072,7 +2074,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/earino">
 				<img src="https://avatars.githubusercontent.com/u/3258?s=72&u=d2385a0f551a024e7edce9425bcc3633997733fa&v=4" width="24" alt="Avatar of earino"> earino
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#earino">Copy rank badge</a><br/>
 			E. Ariño de la Rubia
 		</td>
 		<td>No Company</td>
@@ -2085,7 +2087,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/martinus">
 				<img src="https://avatars.githubusercontent.com/u/14386?s=72&u=e7070e9fa8eeb422815f019b29ab0c56742bb3f7&v=4" width="24" alt="Avatar of martinus"> martinus
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#martinus">Copy rank badge</a><br/>
 			Martin Leitner-Ankerl
 		</td>
 		<td>@dynatrace </td>
@@ -2098,7 +2100,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/smalinux">
 				<img src="https://avatars.githubusercontent.com/u/8196176?s=72&u=db5fef38bba759db8ecb0d0aabe7e3ba71950d3d&v=4" width="24" alt="Avatar of smalinux"> smalinux
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#smalinux">Copy rank badge</a><br/>
 			Sohaib Mohamed
 		</td>
 		<td>Loytec Electronics Gmbh </td>
@@ -2111,7 +2113,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Curve">
 				<img src="https://avatars.githubusercontent.com/u/37805707?s=72&u=f30971fbc47155c7d145abe373754ce7cec4ef85&v=4" width="24" alt="Avatar of Curve"> Curve
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Curve">Copy rank badge</a><br/>
 			Noah
 		</td>
 		<td>No Company</td>
@@ -2124,7 +2126,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Azer0s">
 				<img src="https://avatars.githubusercontent.com/u/16290284?s=72&u=d015b12bd9f023d16b0f190de7766aea96a10b07&v=4" width="24" alt="Avatar of Azer0s"> Azer0s
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Azer0s">Copy rank badge</a><br/>
 			Ariel Simulevski
 		</td>
 		<td>No Company</td>
@@ -2137,7 +2139,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DavideD">
 				<img src="https://avatars.githubusercontent.com/u/559221?s=72&u=9a903d5d908e756350299a038f3c32ea731cb1f8&v=4" width="24" alt="Avatar of DavideD"> DavideD
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DavideD">Copy rank badge</a><br/>
 			Davide D'Alto
 		</td>
 		<td>@hibernate @ibm </td>
@@ -2150,7 +2152,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/andriisoldatenko">
 				<img src="https://avatars.githubusercontent.com/u/1374633?s=72&u=e00888a4a6836115d79accc376a5e3d6c629bbc2&v=4" width="24" alt="Avatar of andriisoldatenko"> andriisoldatenko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#andriisoldatenko">Copy rank badge</a><br/>
 			Andrii Soldatenko
 		</td>
 		<td>No Company</td>
@@ -2163,7 +2165,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lmrodriguezr">
 				<img src="https://avatars.githubusercontent.com/u/12363?s=72&v=4" width="24" alt="Avatar of lmrodriguezr"> lmrodriguezr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lmrodriguezr">Copy rank badge</a><br/>
 			Luis M Rodriguez-R
 		</td>
 		<td>Universität Innsbruck </td>
@@ -2176,7 +2178,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/reitermarkus">
 				<img src="https://avatars.githubusercontent.com/u/1309829?s=72&u=44d8ffad0fe631e9fc1479a5114a3cd6643216d8&v=4" width="24" alt="Avatar of reitermarkus"> reitermarkus
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#reitermarkus">Copy rank badge</a><br/>
 			Markus Reiter
 		</td>
 		<td>Alpine Quantum Technologies </td>
@@ -2189,7 +2191,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/digikar99">
 				<img src="https://avatars.githubusercontent.com/u/31390273?s=72&v=4" width="24" alt="Avatar of digikar99"> digikar99
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#digikar99">Copy rank badge</a><br/>
 			Shubhamkar Ayare
 		</td>
 		<td>No Company</td>
@@ -2202,7 +2204,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tomsontom">
 				<img src="https://avatars.githubusercontent.com/u/52631?s=72&u=acafc202d85b61abc90f7c05a5d69b25d5cd295e&v=4" width="24" alt="Avatar of tomsontom"> tomsontom
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tomsontom">Copy rank badge</a><br/>
 			Tom Schindl
 		</td>
 		<td>Bestsolution.at </td>
@@ -2215,7 +2217,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tinohager">
 				<img src="https://avatars.githubusercontent.com/u/8215186?s=72&u=6dabce756151b054f1ee083697204bd386e393ae&v=4" width="24" alt="Avatar of tinohager"> tinohager
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tinohager">Copy rank badge</a><br/>
 			Tino Hager
 		</td>
 		<td>@nager @mailtower-app </td>
@@ -2228,7 +2230,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tladesignz">
 				<img src="https://avatars.githubusercontent.com/u/117089?s=72&v=4" width="24" alt="Avatar of tladesignz"> tladesignz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tladesignz">Copy rank badge</a><br/>
 			Benjamin Erhart
 		</td>
 		<td>Die Netzarchitekten E.u. </td>
@@ -2241,7 +2243,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/taketwo">
 				<img src="https://avatars.githubusercontent.com/u/1241736?s=72&u=93ccf02300721fcfdeeea0f960dcba3ce2332f8e&v=4" width="24" alt="Avatar of taketwo"> taketwo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#taketwo">Copy rank badge</a><br/>
 			Sergey Alexandrov
 		</td>
 		<td>Aeolus Robotics, Inc. </td>
@@ -2254,7 +2256,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christophstrobl">
 				<img src="https://avatars.githubusercontent.com/u/2317257?s=72&u=062632a23eb73e02f47aa17d8153f4e6312a6b31&v=4" width="24" alt="Avatar of christophstrobl"> christophstrobl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christophstrobl">Copy rank badge</a><br/>
 			Christoph Strobl
 		</td>
 		<td>Broadcom </td>
@@ -2267,7 +2269,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LeaYeh">
 				<img src="https://avatars.githubusercontent.com/u/9879850?s=72&u=8ee7e4374c1459e46beb205aaf78a629558f774a&v=4" width="24" alt="Avatar of LeaYeh"> LeaYeh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LeaYeh">Copy rank badge</a><br/>
 			yehya
 		</td>
 		<td>National Chiao Tung University<br/></td>
@@ -2280,7 +2282,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gi0baro">
 				<img src="https://avatars.githubusercontent.com/u/5019985?s=72&u=b5a2afd262b4403567913750be1a560d0e13c2a2&v=4" width="24" alt="Avatar of gi0baro"> gi0baro
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gi0baro">Copy rank badge</a><br/>
 			Giovanni Barillari
 		</td>
 		<td>@getsentry </td>
@@ -2293,7 +2295,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Flash0ver">
 				<img src="https://avatars.githubusercontent.com/u/38893694?s=72&u=47c9a878124a7bda8e9e23bf05ff4ce0af4b0226&v=4" width="24" alt="Avatar of Flash0ver"> Flash0ver
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Flash0ver">Copy rank badge</a><br/>
 			Stefan Pölz
 		</td>
 		<td>@flashoware </td>
@@ -2306,7 +2308,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/GameTec-live">
 				<img src="https://avatars.githubusercontent.com/u/66077766?s=72&u=1bea5bc1a00809d274dc95372db2fc4386868297&v=4" width="24" alt="Avatar of GameTec-live"> GameTec-live
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#GameTec-live">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -2319,7 +2321,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mdiener21">
 				<img src="https://avatars.githubusercontent.com/u/1528261?s=72&u=c2e5556b7c4cd9e04867f362a853f2704505caba&v=4" width="24" alt="Avatar of mdiener21"> mdiener21
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mdiener21">Copy rank badge</a><br/>
 			Michael Diener
 		</td>
 		<td>Founder @gomogi Geographic Intelligence<br/>|<br/>Accenture<br/>Infrastructure<br/>Manager<br/></td>
@@ -2332,7 +2334,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kovzol">
 				<img src="https://avatars.githubusercontent.com/u/1106808?s=72&u=fbb555967056b25f6a973a55fd957ed1042404e7&v=4" width="24" alt="Avatar of kovzol"> kovzol
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kovzol">Copy rank badge</a><br/>
 			Zoltán Kovács
 		</td>
 		<td>The Private University College<br/>Of<br/>Education<br/>Of<br/>The<br/>Diocese<br/>Of<br/>Linz<br/></td>
@@ -2345,7 +2347,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/adtzlr">
 				<img src="https://avatars.githubusercontent.com/u/5793153?s=72&u=fe8300319ea6f27bbe2d292416df5dde888c9a30&v=4" width="24" alt="Avatar of adtzlr"> adtzlr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#adtzlr">Copy rank badge</a><br/>
 			Andreas Dutzler
 		</td>
 		<td>Graz University Of Technology<br/></td>
@@ -2358,7 +2360,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hagen1778">
 				<img src="https://avatars.githubusercontent.com/u/2902918?s=72&u=76ee9ba044136e70190b3124eebd947eab2cf522&v=4" width="24" alt="Avatar of hagen1778"> hagen1778
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hagen1778">Copy rank badge</a><br/>
 			Roman Khavronenko
 		</td>
 		<td>@victoriametrics </td>
@@ -2371,7 +2373,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Cimorexave">
 				<img src="https://avatars.githubusercontent.com/u/81581566?s=72&u=4071de3892347a05a2a4bf6ccbb78d6f22a56b78&v=4" width="24" alt="Avatar of Cimorexave"> Cimorexave
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Cimorexave">Copy rank badge</a><br/>
 			Sina Sadeghi
 		</td>
 		<td>No Company</td>
@@ -2384,7 +2386,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ironcev">
 				<img src="https://avatars.githubusercontent.com/u/4142833?s=72&v=4" width="24" alt="Avatar of ironcev"> ironcev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ironcev">Copy rank badge</a><br/>
 			Igor Rončević
 		</td>
 		<td>No Company</td>
@@ -2397,7 +2399,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cknitt">
 				<img src="https://avatars.githubusercontent.com/u/591384?s=72&u=a39b825994ae69e434f93da5e1016e4c46b186e5&v=4" width="24" alt="Avatar of cknitt"> cknitt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cknitt">Copy rank badge</a><br/>
 			Christoph Knittel
 		</td>
 		<td>Christoph Knittel </td>
@@ -2410,7 +2412,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Quillraven">
 				<img src="https://avatars.githubusercontent.com/u/93260?s=72&u=1862dbb870818ce7a11a806573a31c9761d63f3c&v=4" width="24" alt="Avatar of Quillraven"> Quillraven
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Quillraven">Copy rank badge</a><br/>
 			Simon
 		</td>
 		<td>No Company</td>
@@ -2423,7 +2425,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thpoll83">
 				<img src="https://avatars.githubusercontent.com/u/67008047?s=72&u=b102346b0aba2b166c0a114237823a03753d7846&v=4" width="24" alt="Avatar of thpoll83"> thpoll83
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thpoll83">Copy rank badge</a><br/>
 			PolyKybd
 		</td>
 		<td>No Company</td>
@@ -2436,7 +2438,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DavidXanatos">
 				<img src="https://avatars.githubusercontent.com/u/3890945?s=72&u=207f3118b37ca846adf9fbb0a00a4c3791d144f3&v=4" width="24" alt="Avatar of DavidXanatos"> DavidXanatos
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DavidXanatos">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -2449,7 +2451,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/farmio">
 				<img src="https://avatars.githubusercontent.com/u/12422879?s=72&u=666a523449590ea86687cbc0becdcfa0c75b2542&v=4" width="24" alt="Avatar of farmio"> farmio
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#farmio">Copy rank badge</a><br/>
 			Matthias Alphart
 		</td>
 		<td>No Company</td>
@@ -2462,7 +2464,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wizard23">
 				<img src="https://avatars.githubusercontent.com/u/1036516?s=72&v=4" width="24" alt="Avatar of wizard23"> wizard23
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wizard23">Copy rank badge</a><br/>
 			Philipp Tiefenbacher
 		</td>
 		<td>No Company</td>
@@ -2475,7 +2477,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danielhuppmann">
 				<img src="https://avatars.githubusercontent.com/u/16931589?s=72&u=39545038f1f14b12e969e365e4b4a34552ac576a&v=4" width="24" alt="Avatar of danielhuppmann"> danielhuppmann
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danielhuppmann">Copy rank badge</a><br/>
 			Daniel Huppmann
 		</td>
 		<td>International Institute For Applied<br/>Systems<br/>Analysis<br/>(iiasa)<br/></td>
@@ -2488,7 +2490,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/amannn">
 				<img src="https://avatars.githubusercontent.com/u/4038316?s=72&u=948efde359597b133162cd1f0301314c9cd2fe2d&v=4" width="24" alt="Avatar of amannn"> amannn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#amannn">Copy rank badge</a><br/>
 			Jan Amann
 		</td>
 		<td>Freelancer </td>
@@ -2501,7 +2503,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/panzi">
 				<img src="https://avatars.githubusercontent.com/u/134175?s=72&v=4" width="24" alt="Avatar of panzi"> panzi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#panzi">Copy rank badge</a><br/>
 			Mathias Panzenböck
 		</td>
 		<td>No Company</td>
@@ -2514,7 +2516,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rooootdev">
 				<img src="https://avatars.githubusercontent.com/u/103732419?s=72&u=f8b02bcfaa829f4c8c3a090f0e72112b8629133c&v=4" width="24" alt="Avatar of rooootdev"> rooootdev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rooootdev">Copy rank badge</a><br/>
 			roooot
 		</td>
 		<td>No Company</td>
@@ -2527,7 +2529,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/reloadlife">
 				<img src="https://avatars.githubusercontent.com/u/22727144?s=72&u=641cd3918e046dbe6d87d1c396aa403c5d3f9ab4&v=4" width="24" alt="Avatar of reloadlife"> reloadlife
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#reloadlife">Copy rank badge</a><br/>
 			Mohammad Mahdi "Mamad" Afshar
 		</td>
 		<td>No Company</td>
@@ -2540,7 +2542,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/patschi">
 				<img src="https://avatars.githubusercontent.com/u/2029878?s=72&v=4" width="24" alt="Avatar of patschi"> patschi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#patschi">Copy rank badge</a><br/>
 			Patrik Kernstock
 		</td>
 		<td>@broadcom </td>
@@ -2553,7 +2555,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/arselabita">
 				<img src="https://avatars.githubusercontent.com/u/128826579?s=72&u=77d5234cdc5bd9e542f824f2534b2341b3499e60&v=4" width="24" alt="Avatar of arselabita"> arselabita
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#arselabita">Copy rank badge</a><br/>
 			Ŕsel
 		</td>
 		<td>No Company</td>
@@ -2566,7 +2568,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/NullDev">
 				<img src="https://avatars.githubusercontent.com/u/22935000?s=72&u=f1dc6eb84e6d89bd981513343484aff797908b42&v=4" width="24" alt="Avatar of NullDev"> NullDev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#NullDev">Copy rank badge</a><br/>
 			Chris
 		</td>
 		<td>Nulldev </td>
@@ -2579,7 +2581,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HbmMods">
 				<img src="https://avatars.githubusercontent.com/u/16674258?s=72&u=fd0700bd8019aef2b08e665751969edb52a67338&v=4" width="24" alt="Avatar of HbmMods"> HbmMods
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HbmMods">Copy rank badge</a><br/>
 			HbmMods
 		</td>
 		<td>No Company</td>
@@ -2592,7 +2594,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ausi">
 				<img src="https://avatars.githubusercontent.com/u/367169?s=72&v=4" width="24" alt="Avatar of ausi"> ausi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ausi">Copy rank badge</a><br/>
 			Martin Auswöger
 		</td>
 		<td>Made/your/day Og </td>
@@ -2605,7 +2607,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/renerocksai">
 				<img src="https://avatars.githubusercontent.com/u/30892199?s=72&u=b0dc6fcf7725ef70c7679bb2bc2a02e191626c36&v=4" width="24" alt="Avatar of renerocksai"> renerocksai
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#renerocksai">Copy rank badge</a><br/>
 			Rene Schallner
 		</td>
 		<td>No Company</td>
@@ -2618,7 +2620,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jonasgeiler">
 				<img src="https://avatars.githubusercontent.com/u/10259118?s=72&u=cf387ef8ab8952fb4449d6d3715a13ba42ef451b&v=4" width="24" alt="Avatar of jonasgeiler"> jonasgeiler
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jonasgeiler">Copy rank badge</a><br/>
 			Jonas Geiler
 		</td>
 		<td>Freelancer </td>
@@ -2631,7 +2633,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/glennreyes">
 				<img src="https://avatars.githubusercontent.com/u/5080854?s=72&u=99b13511d2de04dbe1e25430c37719aeebfe9d5c&v=4" width="24" alt="Avatar of glennreyes"> glennreyes
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#glennreyes">Copy rank badge</a><br/>
 			Glenn Reyes
 		</td>
 		<td>Adverity </td>
@@ -2644,7 +2646,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hpretl">
 				<img src="https://avatars.githubusercontent.com/u/57392031?s=72&u=8bb0dcd23d356d6ad9d5d6166c31e0cfc08b3aab&v=4" width="24" alt="Avatar of hpretl"> hpretl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hpretl">Copy rank badge</a><br/>
 			Harald Pretl
 		</td>
 		<td>Johannes Kepler University </td>
@@ -2657,7 +2659,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/yizhe-ang">
 				<img src="https://avatars.githubusercontent.com/u/17507891?s=72&u=e356bc1794e86f708c63d01f3fa1fcf1c1f86d57&v=4" width="24" alt="Avatar of yizhe-ang"> yizhe-ang
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#yizhe-ang">Copy rank badge</a><br/>
 			Yi Zhe Ang
 		</td>
 		<td>Complexity Science Hub </td>
@@ -2670,7 +2672,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Falke-Design">
 				<img src="https://avatars.githubusercontent.com/u/19800037?s=72&u=ea4ec8b8ec18a398937ca8ec3bf6bf59b1ebbe85&v=4" width="24" alt="Avatar of Falke-Design"> Falke-Design
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Falke-Design">Copy rank badge</a><br/>
 			Florian Bischof
 		</td>
 		<td>@julius-blum-gmbh @geoman-io  </td>
@@ -2683,7 +2685,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nenadmarinkovic">
 				<img src="https://avatars.githubusercontent.com/u/26521003?s=72&u=efc432156802af70a3f4437398b4f16cc3da7fda&v=4" width="24" alt="Avatar of nenadmarinkovic"> nenadmarinkovic
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nenadmarinkovic">Copy rank badge</a><br/>
 			Nenad
 		</td>
 		<td>No Company</td>
@@ -2696,7 +2698,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christiannagel">
 				<img src="https://avatars.githubusercontent.com/u/1908285?s=72&u=f5d4f56d1e217db414abd99412bdaf417bf904ba&v=4" width="24" alt="Avatar of christiannagel"> christiannagel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christiannagel">Copy rank badge</a><br/>
 			Christian Nagel
 		</td>
 		<td>@cninnovation  </td>
@@ -2709,7 +2711,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/shi-gg">
 				<img src="https://avatars.githubusercontent.com/u/71079641?s=72&u=89f83c80cc4419ffc046c6f1cba750d4246c7e96&v=4" width="24" alt="Avatar of shi-gg"> shi-gg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#shi-gg">Copy rank badge</a><br/>
 			Luna Seemann
 		</td>
 		<td>@npmx-dev </td>
@@ -2722,7 +2724,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stefnotch">
 				<img src="https://avatars.githubusercontent.com/u/10220080?s=72&u=cfb3849ba07558415e30d81be5b897b1edc9a469&v=4" width="24" alt="Avatar of stefnotch"> stefnotch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stefnotch">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -2735,7 +2737,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jakobfriedl">
 				<img src="https://avatars.githubusercontent.com/u/71284620?s=72&u=199d8452830fdc45a43b8c8c1c9e000807123667&v=4" width="24" alt="Avatar of jakobfriedl"> jakobfriedl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jakobfriedl">Copy rank badge</a><br/>
 			Jakob Friedl
 		</td>
 		<td>No Company</td>
@@ -2748,7 +2750,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/krasserm">
 				<img src="https://avatars.githubusercontent.com/u/202907?s=72&u=a1060b9fd298fd84b1adb7f6874c5c2012e782dc&v=4" width="24" alt="Avatar of krasserm"> krasserm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#krasserm">Copy rank badge</a><br/>
 			Martin Krasser
 		</td>
 		<td>Gradion Ai </td>
@@ -2761,7 +2763,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/marckrenn">
 				<img src="https://avatars.githubusercontent.com/u/2648540?s=72&u=7761b8ef054ef171754cfba6f4c06c51b540750e&v=4" width="24" alt="Avatar of marckrenn"> marckrenn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#marckrenn">Copy rank badge</a><br/>
 			Marc Krenn
 		</td>
 		<td>Marc Krenn Dev. E.u.<br/></td>
@@ -2774,7 +2776,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alwx">
 				<img src="https://avatars.githubusercontent.com/u/911127?s=72&u=58b72d28bd94e0c384e1da45cef096a84717b231&v=4" width="24" alt="Avatar of alwx"> alwx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alwx">Copy rank badge</a><br/>
 			Alexander
 		</td>
 		<td>No Company</td>
@@ -2787,7 +2789,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hschne">
 				<img src="https://avatars.githubusercontent.com/u/5294464?s=72&u=e2754ad8dcc82f6e65b07bac4a31928faf3df6fe&v=4" width="24" alt="Avatar of hschne"> hschne
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hschne">Copy rank badge</a><br/>
 			Hans Schnedlitz
 		</td>
 		<td>No Company</td>
@@ -2800,7 +2802,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chaudum">
 				<img src="https://avatars.githubusercontent.com/u/281260?s=72&u=70b15fa93a45e3780e1abc610229323cc0bf8305&v=4" width="24" alt="Avatar of chaudum"> chaudum
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chaudum">Copy rank badge</a><br/>
 			Christian Haudum
 		</td>
 		<td>Grafana Labs </td>
@@ -2813,7 +2815,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/floscodes">
 				<img src="https://avatars.githubusercontent.com/u/69145145?s=72&u=1f34029b5dbb89a3c737460130fe5a41d66831bd&v=4" width="24" alt="Avatar of floscodes"> floscodes
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#floscodes">Copy rank badge</a><br/>
 			flopetautschnig
 		</td>
 		<td>No Company</td>
@@ -2826,7 +2828,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jhoeller">
 				<img src="https://avatars.githubusercontent.com/u/1263688?s=72&u=486673d68a7932a803a3c26babb265fbed75bd4b&v=4" width="24" alt="Avatar of jhoeller"> jhoeller
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jhoeller">Copy rank badge</a><br/>
 			Juergen Hoeller
 		</td>
 		<td>Broadcom </td>
@@ -2839,7 +2841,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/arminru">
 				<img src="https://avatars.githubusercontent.com/u/7052238?s=72&u=3fba30646ecf5112cb1d8c890a0e635b47483ad5&v=4" width="24" alt="Avatar of arminru"> arminru
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#arminru">Copy rank badge</a><br/>
 			Armin Ruech
 		</td>
 		<td>@dynatrace </td>
@@ -2852,7 +2854,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mika">
 				<img src="https://avatars.githubusercontent.com/u/115592?s=72&u=3359601271574c5b4817b1545deb879e18fac679&v=4" width="24" alt="Avatar of mika"> mika
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mika">Copy rank badge</a><br/>
 			Michael Prokop
 		</td>
 		<td>Synpro Solutions Gmbh </td>
@@ -2865,7 +2867,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ungarj">
 				<img src="https://avatars.githubusercontent.com/u/3802285?s=72&v=4" width="24" alt="Avatar of ungarj"> ungarj
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ungarj">Copy rank badge</a><br/>
 			Joachim Ungar
 		</td>
 		<td>Eox It Services </td>
@@ -2878,7 +2880,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michaeltroger">
 				<img src="https://avatars.githubusercontent.com/u/11340859?s=72&v=4" width="24" alt="Avatar of michaeltroger"> michaeltroger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michaeltroger">Copy rank badge</a><br/>
 			Michael Troger
 		</td>
 		<td>No Company</td>
@@ -2891,7 +2893,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dsseng">
 				<img src="https://avatars.githubusercontent.com/u/19504461?s=72&v=4" width="24" alt="Avatar of dsseng"> dsseng
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dsseng">Copy rank badge</a><br/>
 			Dmitrii Sharshakov
 		</td>
 		<td>No Company</td>
@@ -2904,7 +2906,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/elftausend">
 				<img src="https://avatars.githubusercontent.com/u/76885970?s=72&u=8f636400b1abe9141253a9c354aa14125339f931&v=4" width="24" alt="Avatar of elftausend"> elftausend
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#elftausend">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -2917,7 +2919,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/metachris">
 				<img src="https://avatars.githubusercontent.com/u/116939?s=72&u=09aa10779574a6325880210ea6085a47c3ae72a5&v=4" width="24" alt="Avatar of metachris"> metachris
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#metachris">Copy rank badge</a><br/>
 			Chris Hager
 		</td>
 		<td>Flashbots </td>
@@ -2930,7 +2932,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/markushi">
 				<img src="https://avatars.githubusercontent.com/u/1411808?s=72&u=5a25dc07e371a43e52243794f3e3e0ab5316f547&v=4" width="24" alt="Avatar of markushi"> markushi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#markushi">Copy rank badge</a><br/>
 			Markus Hintersteiner
 		</td>
 		<td>Sentry.io </td>
@@ -2943,7 +2945,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BioPhoton">
 				<img src="https://avatars.githubusercontent.com/u/10064416?s=72&u=d7a1cbd419c169c2867f4b70dcd1bf3471903f95&v=4" width="24" alt="Avatar of BioPhoton"> BioPhoton
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BioPhoton">Copy rank badge</a><br/>
 			Michael Hladky
 		</td>
 		<td>Push-based </td>
@@ -2956,7 +2958,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gbekes">
 				<img src="https://avatars.githubusercontent.com/u/18150405?s=72&u=051b1206ea183fa202d1dc6d62352d05f1e9990f&v=4" width="24" alt="Avatar of gbekes"> gbekes
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gbekes">Copy rank badge</a><br/>
 			Gábor Békés
 		</td>
 		<td>Central European University @ceu-economics-and-b<br/><br/></td>
@@ -2969,7 +2971,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sunnat629">
 				<img src="https://avatars.githubusercontent.com/u/5854791?s=72&u=9ad1b88b2315804dfc8efd6491a36e303729c79e&v=4" width="24" alt="Avatar of sunnat629"> sunnat629
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sunnat629">Copy rank badge</a><br/>
 			Mohi Us Sunnat
 		</td>
 		<td>@shunneklabs </td>
@@ -2982,7 +2984,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mlang">
 				<img src="https://avatars.githubusercontent.com/u/22448?s=72&v=4" width="24" alt="Avatar of mlang"> mlang
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mlang">Copy rank badge</a><br/>
 			Mario Lang
 		</td>
 		<td>No Company</td>
@@ -2995,7 +2997,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dsumer">
 				<img src="https://avatars.githubusercontent.com/u/4418879?s=72&u=35e673c047f49e6fd422a29a9344690a83d430bd&v=4" width="24" alt="Avatar of dsumer"> dsumer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dsumer">Copy rank badge</a><br/>
 			Dominik Sumer
 		</td>
 		<td>No Company</td>
@@ -3008,7 +3010,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/georgringer">
 				<img src="https://avatars.githubusercontent.com/u/1905663?s=72&u=5cbd1ad4f7b194b9476fadaf06005aa7414b5b83&v=4" width="24" alt="Avatar of georgringer"> georgringer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#georgringer">Copy rank badge</a><br/>
 			Georg Ringer
 		</td>
 		<td>Studio Mitte @studiomitte </td>
@@ -3021,7 +3023,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pglira">
 				<img src="https://avatars.githubusercontent.com/u/14214284?s=72&u=a32a6e4845249ac6af6e2efc3ba2e03e51b14326&v=4" width="24" alt="Avatar of pglira"> pglira
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pglira">Copy rank badge</a><br/>
 			Philipp Glira
 		</td>
 		<td>Ait Austrian Institute Of<br/>Technology<br/></td>
@@ -3034,7 +3036,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zoltanctoth">
 				<img src="https://avatars.githubusercontent.com/u/445752?s=72&u=da22c19fffc53c6a82cd0586ed378bf37d12f962&v=4" width="24" alt="Avatar of zoltanctoth"> zoltanctoth
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zoltanctoth">Copy rank badge</a><br/>
 			Zoltan C. Toth
 		</td>
 		<td>@nordquant  </td>
@@ -3047,7 +3049,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/arnarg">
 				<img src="https://avatars.githubusercontent.com/u/1291396?s=72&u=d4eb5b13bc6ab14ad58b067a93e2469770aad010&v=4" width="24" alt="Avatar of arnarg"> arnarg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#arnarg">Copy rank badge</a><br/>
 			Arnar
 		</td>
 		<td>No Company</td>
@@ -3060,7 +3062,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rhcarvalho">
 				<img src="https://avatars.githubusercontent.com/u/88819?s=72&u=b6cecae36a2023bbde5901745c8f0a768c56e0ae&v=4" width="24" alt="Avatar of rhcarvalho"> rhcarvalho
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rhcarvalho">Copy rank badge</a><br/>
 			Rodolfo Carvalho
 		</td>
 		<td>Praia Labs </td>
@@ -3073,7 +3075,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ShalokShalom">
 				<img src="https://avatars.githubusercontent.com/u/6344099?s=72&u=7cec3d9d15e4fad1d0d0f4c34f3598dc3fcbbc19&v=4" width="24" alt="Avatar of ShalokShalom"> ShalokShalom
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ShalokShalom">Copy rank badge</a><br/>
 			ShalokShalom
 		</td>
 		<td>Cosmos64 </td>
@@ -3086,7 +3088,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mathiasertl">
 				<img src="https://avatars.githubusercontent.com/u/6200103?s=72&u=04fdee36cefae738c0883dc832ed167bdc98e37b&v=4" width="24" alt="Avatar of mathiasertl"> mathiasertl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mathiasertl">Copy rank badge</a><br/>
 			Mathias Ertl
 		</td>
 		<td>No Company</td>
@@ -3099,7 +3101,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rpoisel">
 				<img src="https://avatars.githubusercontent.com/u/226247?s=72&u=3adf38ed1327e0feda8869a007dd12e079f5c799&v=4" width="24" alt="Avatar of rpoisel"> rpoisel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rpoisel">Copy rank badge</a><br/>
 			Rainer Poisel
 		</td>
 		<td>Dipl.-ing. (fh) Mag. Rainer<br/>Poisel<br/></td>
@@ -3112,7 +3114,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manleviet">
 				<img src="https://avatars.githubusercontent.com/u/557056?s=72&u=fdb51d22c75b4cfa4c411ad119dd5b8983355674&v=4" width="24" alt="Avatar of manleviet"> manleviet
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manleviet">Copy rank badge</a><br/>
 			Lê Viết Mẫn
 		</td>
 		<td>No Company</td>
@@ -3125,7 +3127,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/L-X-T">
 				<img src="https://avatars.githubusercontent.com/u/20319819?s=72&v=4" width="24" alt="Avatar of L-X-T"> L-X-T
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#L-X-T">Copy rank badge</a><br/>
 			Alexander Thalhammer
 		</td>
 		<td>Angular Software Tree Gmbh<br/></td>
@@ -3138,7 +3140,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Danielku15">
 				<img src="https://avatars.githubusercontent.com/u/674916?s=72&u=7b199be729f9f1795a2bc63e4de896a4a5e93360&v=4" width="24" alt="Avatar of Danielku15"> Danielku15
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Danielku15">Copy rank badge</a><br/>
 			Daniel Kuschny
 		</td>
 		<td>No Company</td>
@@ -3151,7 +3153,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hns">
 				<img src="https://avatars.githubusercontent.com/u/15975?s=72&u=fd07cd4e070944be0bc9d17eb55222aea19768c4&v=4" width="24" alt="Avatar of hns"> hns
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hns">Copy rank badge</a><br/>
 			Hannes Wallnoefer
 		</td>
 		<td>Oracle </td>
@@ -3164,7 +3166,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fashxp">
 				<img src="https://avatars.githubusercontent.com/u/8792145?s=72&u=73dacba9f49cb9a4c686f19cd22ac6ad209b7d42&v=4" width="24" alt="Avatar of fashxp"> fashxp
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fashxp">Copy rank badge</a><br/>
 			Christian Fasching
 		</td>
 		<td>No Company</td>
@@ -3177,7 +3179,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manfredsteyer">
 				<img src="https://avatars.githubusercontent.com/u/1573728?s=72&u=f862e5208d83b7690ce2484e6300ab5ae9868609&v=4" width="24" alt="Avatar of manfredsteyer"> manfredsteyer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manfredsteyer">Copy rank badge</a><br/>
 			Manfred Steyer
 		</td>
 		<td>No Company</td>
@@ -3190,7 +3192,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/imsnif">
 				<img src="https://avatars.githubusercontent.com/u/795598?s=72&u=f373b6a09c64a5e2066792304a1f50547f2c14a8&v=4" width="24" alt="Avatar of imsnif"> imsnif
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#imsnif">Copy rank badge</a><br/>
 			Aram Drevekenin
 		</td>
 		<td>No Company</td>
@@ -3203,7 +3205,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HedonisticOpportunist">
 				<img src="https://avatars.githubusercontent.com/u/11170254?s=72&u=c5f283c5357f3de060d22aa1a11b1af96422f342&v=4" width="24" alt="Avatar of HedonisticOpportunist"> HedonisticOpportunist
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HedonisticOpportunist">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -3216,7 +3218,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/maoberlehner">
 				<img src="https://avatars.githubusercontent.com/u/6883314?s=72&u=14fdb107ae3cecb307dc5ef7b446d4e42ae0cae5&v=4" width="24" alt="Avatar of maoberlehner"> maoberlehner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#maoberlehner">Copy rank badge</a><br/>
 			Markus Oberlehner
 		</td>
 		<td>No Company</td>
@@ -3229,7 +3231,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/keshrath">
 				<img src="https://avatars.githubusercontent.com/u/4851083?s=72&u=7497bcf4acbb65c8ee1c9b62f43ffaac43c2e1f1&v=4" width="24" alt="Avatar of keshrath"> keshrath
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#keshrath">Copy rank badge</a><br/>
 			Mathias Markl
 		</td>
 		<td>Muk It Gmbh </td>
@@ -3242,7 +3244,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bezhanSalleh">
 				<img src="https://avatars.githubusercontent.com/u/10007504?s=72&v=4" width="24" alt="Avatar of bezhanSalleh"> bezhanSalleh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bezhanSalleh">Copy rank badge</a><br/>
 			Bezhan Salleh
 		</td>
 		<td>No Company</td>
@@ -3255,7 +3257,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AydinHassan">
 				<img src="https://avatars.githubusercontent.com/u/2817002?s=72&u=de422fa5f5250254ef13231cd739cdc8294c229b&v=4" width="24" alt="Avatar of AydinHassan"> AydinHassan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AydinHassan">Copy rank badge</a><br/>
 			Aydin Hassan
 		</td>
 		<td>@shopware </td>
@@ -3268,7 +3270,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rainerhahnekamp">
 				<img src="https://avatars.githubusercontent.com/u/5721205?s=72&u=a4430d34d547e4b92a8d1bfe8b899f889a429ffb&v=4" width="24" alt="Avatar of rainerhahnekamp"> rainerhahnekamp
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rainerhahnekamp">Copy rank badge</a><br/>
 			Rainer Hahnekamp
 		</td>
 		<td>Https://soverius.ai </td>
@@ -3281,7 +3283,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Seidlm">
 				<img src="https://avatars.githubusercontent.com/u/25500393?s=72&u=6b6e5475fe752ca3602b02a2118daef131527587&v=4" width="24" alt="Avatar of Seidlm"> Seidlm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Seidlm">Copy rank badge</a><br/>
 			Michael Seidl
 		</td>
 		<td>Au2mator.com </td>
@@ -3294,7 +3296,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DerYeger">
 				<img src="https://avatars.githubusercontent.com/u/7950094?s=72&u=682e8759ce7b7927b2224ea67cc6c5296ce1e5cb&v=4" width="24" alt="Avatar of DerYeger"> DerYeger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DerYeger">Copy rank badge</a><br/>
 			Jan Müller
 		</td>
 		<td>@tresorone </td>
@@ -3307,7 +3309,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/julianrubisch">
 				<img src="https://avatars.githubusercontent.com/u/4352208?s=72&u=363b30fd4838cf798fe1dd25f4affeaaf9f8e7bc&v=4" width="24" alt="Avatar of julianrubisch"> julianrubisch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#julianrubisch">Copy rank badge</a><br/>
 			Julian Rubisch
 		</td>
 		<td>@minthesize </td>
@@ -3320,7 +3322,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Mr-Milk">
 				<img src="https://avatars.githubusercontent.com/u/23433306?s=72&u=0bfcf67783634fea56de9a1f4cce77be6c930dc5&v=4" width="24" alt="Avatar of Mr-Milk"> Mr-Milk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Mr-Milk">Copy rank badge</a><br/>
 			Yimin Zheng
 		</td>
 		<td>Cemm; Um; Sysu; </td>
@@ -3333,7 +3335,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexrashed">
 				<img src="https://avatars.githubusercontent.com/u/2796604?s=72&u=d0db2b02efec52a541827008886ad71fbaa97bc5&v=4" width="24" alt="Avatar of alexrashed"> alexrashed
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexrashed">Copy rank badge</a><br/>
 			Alex Rashed
 		</td>
 		<td>@localstack </td>
@@ -3346,7 +3348,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mherrmann">
 				<img src="https://avatars.githubusercontent.com/u/1076393?s=72&u=defaab4477ea5b35199d9851aaf43942c07d8f20&v=4" width="24" alt="Avatar of mherrmann"> mherrmann
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mherrmann">Copy rank badge</a><br/>
 			Michael Herrmann
 		</td>
 		<td>No Company</td>
@@ -3359,7 +3361,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/burnoutberni">
 				<img src="https://avatars.githubusercontent.com/u/1640933?s=72&u=37ff67676003cd278819606151920e911a505515&v=4" width="24" alt="Avatar of burnoutberni"> burnoutberni
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#burnoutberni">Copy rank badge</a><br/>
 			Bernhard Hayden
 		</td>
 		<td>No Company</td>
@@ -3372,7 +3374,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mandrasch">
 				<img src="https://avatars.githubusercontent.com/u/777278?s=72&u=486463a5346febdd486fc2fdb36065f7b6ba6e09&v=4" width="24" alt="Avatar of mandrasch"> mandrasch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mandrasch">Copy rank badge</a><br/>
 			Matthias Andrasch
 		</td>
 		<td>No Company</td>
@@ -3385,7 +3387,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/theStack">
 				<img src="https://avatars.githubusercontent.com/u/91535?s=72&v=4" width="24" alt="Avatar of theStack"> theStack
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#theStack">Copy rank badge</a><br/>
 			Sebastian Falbesoner
 		</td>
 		<td>No Company</td>
@@ -3398,7 +3400,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gzotti">
 				<img src="https://avatars.githubusercontent.com/u/18099873?s=72&u=d0db662326668571d34e1b24b16d340c7417b2eb&v=4" width="24" alt="Avatar of gzotti"> gzotti
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gzotti">Copy rank badge</a><br/>
 			Georg Zotti
 		</td>
 		<td>Vrvis </td>
@@ -3411,7 +3413,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chrissix666">
 				<img src="https://avatars.githubusercontent.com/u/49721911?s=72&v=4" width="24" alt="Avatar of chrissix666"> chrissix666
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chrissix666">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>Just4fun </td>
@@ -3424,7 +3426,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/uecker">
 				<img src="https://avatars.githubusercontent.com/u/2036635?s=72&v=4" width="24" alt="Avatar of uecker"> uecker
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#uecker">Copy rank badge</a><br/>
 			Martin Uecker
 		</td>
 		<td>Graz University Of Technology<br/></td>
@@ -3437,7 +3439,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/SIMULATAN">
 				<img src="https://avatars.githubusercontent.com/u/63104422?s=72&u=72f78e10d5a2d89a7b81f04862eb9b6ab6aadff5&v=4" width="24" alt="Avatar of SIMULATAN"> SIMULATAN
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#SIMULATAN">Copy rank badge</a><br/>
 			Jakob Hofer
 		</td>
 		<td>No Company</td>
@@ -3450,7 +3452,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/daKmoR">
 				<img src="https://avatars.githubusercontent.com/u/24378?s=72&v=4" width="24" alt="Avatar of daKmoR"> daKmoR
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#daKmoR">Copy rank badge</a><br/>
 			Thomas Allmer
 		</td>
 		<td>Modern Web </td>
@@ -3463,7 +3465,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hannojg">
 				<img src="https://avatars.githubusercontent.com/u/16821682?s=72&u=0b3033e9a491bd7c7ba9ae1e9533ae7b85d2bd86&v=4" width="24" alt="Avatar of hannojg"> hannojg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hannojg">Copy rank badge</a><br/>
 			Hanno J. Gödecke
 		</td>
 		<td>@margelo </td>
@@ -3476,7 +3478,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/saintedlama">
 				<img src="https://avatars.githubusercontent.com/u/123820?s=72&v=4" width="24" alt="Avatar of saintedlama"> saintedlama
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#saintedlama">Copy rank badge</a><br/>
 			Christoph Walcher
 		</td>
 		<td>Fiskaly </td>
@@ -3489,7 +3491,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Lemongrass3110">
 				<img src="https://avatars.githubusercontent.com/u/3517879?s=72&v=4" width="24" alt="Avatar of Lemongrass3110"> Lemongrass3110
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Lemongrass3110">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -3502,7 +3504,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/behackl">
 				<img src="https://avatars.githubusercontent.com/u/11851593?s=72&u=b677450553e0adb30de05c0a7d839bacc572c725&v=4" width="24" alt="Avatar of behackl"> behackl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#behackl">Copy rank badge</a><br/>
 			Benjamin Hackl
 		</td>
 		<td>University Of Graz </td>
@@ -3515,7 +3517,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sudara">
 				<img src="https://avatars.githubusercontent.com/u/472?s=72&u=9a39b1d90e14d24101f850ef5abf9ae8d3f772d6&v=4" width="24" alt="Avatar of sudara"> sudara
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sudara">Copy rank badge</a><br/>
 			Sudara
 		</td>
 		<td>No Company</td>
@@ -3528,7 +3530,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/behas">
 				<img src="https://avatars.githubusercontent.com/u/366981?s=72&u=8979e0508abe78c14ace54bf9658299853ba1cd1&v=4" width="24" alt="Avatar of behas"> behas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#behas">Copy rank badge</a><br/>
 			Bernhard Haslhofer
 		</td>
 		<td>Complexity Science Hub </td>
@@ -3541,7 +3543,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nekowinston">
 				<img src="https://avatars.githubusercontent.com/u/79978224?s=72&u=d4d6b82227930d451a2caef8e00fba5acb10e41f&v=4" width="24" alt="Avatar of nekowinston"> nekowinston
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nekowinston">Copy rank badge</a><br/>
 			winston
 		</td>
 		<td>No Company</td>
@@ -3554,7 +3556,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/andijakl">
 				<img src="https://avatars.githubusercontent.com/u/1861490?s=72&v=4" width="24" alt="Avatar of andijakl"> andijakl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#andijakl">Copy rank badge</a><br/>
 			Andreas Jakl
 		</td>
 		<td>University Of Applied Sciences<br/>St.<br/>Pölten<br/>/<br/>Digital<br/>Healthcare<br/></td>
@@ -3567,7 +3569,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/oertl">
 				<img src="https://avatars.githubusercontent.com/u/9392465?s=72&u=601adf542266c59f1a84eecc96bb00342cec9ef5&v=4" width="24" alt="Avatar of oertl"> oertl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#oertl">Copy rank badge</a><br/>
 			Otmar Ertl
 		</td>
 		<td>Dynatrace Research </td>
@@ -3580,7 +3582,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/smarr">
 				<img src="https://avatars.githubusercontent.com/u/40815?s=72&u=e57d31923c0af2b5904a70e0ab89357a7de5cad1&v=4" width="24" alt="Avatar of smarr"> smarr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#smarr">Copy rank badge</a><br/>
 			Stefan Marr
 		</td>
 		<td>Johannes Kepler University Linz<br/></td>
@@ -3593,7 +3595,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fubhy">
 				<img src="https://avatars.githubusercontent.com/u/1172528?s=72&u=f68686b4ee00773f5790e8f8f098350b64401f5e&v=4" width="24" alt="Avatar of fubhy"> fubhy
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fubhy">Copy rank badge</a><br/>
 			Sebastian Lorenz
 		</td>
 		<td>Edge & Node </td>
@@ -3606,7 +3608,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manoskary">
 				<img src="https://avatars.githubusercontent.com/u/26930454?s=72&u=8fdcc9880fde9bbe1bb166a26944500483d19063&v=4" width="24" alt="Avatar of manoskary"> manoskary
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manoskary">Copy rank badge</a><br/>
 			Emmanouil Karystinaios
 		</td>
 		<td>@cpjku  </td>
@@ -3619,7 +3621,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/KlausVigo">
 				<img src="https://avatars.githubusercontent.com/u/3372431?s=72&v=4" width="24" alt="Avatar of KlausVigo"> KlausVigo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#KlausVigo">Copy rank badge</a><br/>
 			Klaus Schliep
 		</td>
 		<td>Graz University Of Technology<br/></td>
@@ -3632,7 +3634,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tdeekens">
 				<img src="https://avatars.githubusercontent.com/u/1877073?s=72&v=4" width="24" alt="Avatar of tdeekens"> tdeekens
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tdeekens">Copy rank badge</a><br/>
 			Tobias Deekens
 		</td>
 		<td>Commercetools Gmbh </td>
@@ -3645,7 +3647,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mschubert">
 				<img src="https://avatars.githubusercontent.com/u/442360?s=72&u=aae4ec01de7c3bc5dbde7470069a1e64ec95ba30&v=4" width="24" alt="Avatar of mschubert"> mschubert
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mschubert">Copy rank badge</a><br/>
 			Michael Schubert
 		</td>
 		<td>No Company</td>
@@ -3658,7 +3660,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dch">
 				<img src="https://avatars.githubusercontent.com/u/284368?s=72&v=4" width="24" alt="Avatar of dch"> dch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dch">Copy rank badge</a><br/>
 			Dave Cottlehuber
 		</td>
 		<td>Skunkwerks, Gmbh </td>
@@ -3671,7 +3673,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BernhardPosselt">
 				<img src="https://avatars.githubusercontent.com/u/195053?s=72&u=515f1260d3f3dabf89b648d5b07080ac762b0566&v=4" width="24" alt="Avatar of BernhardPosselt"> BernhardPosselt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BernhardPosselt">Copy rank badge</a><br/>
 			Bernhard Posselt
 		</td>
 		<td>Foryouandyourcustome </td>
@@ -3684,7 +3686,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/saviorand">
 				<img src="https://avatars.githubusercontent.com/u/37780080?s=72&u=9a51ee46299084fe8e23a55d6b4d89f40ba86b0b&v=4" width="24" alt="Avatar of saviorand"> saviorand
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#saviorand">Copy rank badge</a><br/>
 			Valentin Erokhin
 		</td>
 		<td>Fiskaly </td>
@@ -3697,7 +3699,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Swatinem">
 				<img src="https://avatars.githubusercontent.com/u/580492?s=72&u=6420f7f1c03c6021f6b3964fce4247dd239cbf1e&v=4" width="24" alt="Avatar of Swatinem"> Swatinem
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Swatinem">Copy rank badge</a><br/>
 			Arpad Borsos
 		</td>
 		<td>No Company</td>
@@ -3710,7 +3712,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mpoeter">
 				<img src="https://avatars.githubusercontent.com/u/8653812?s=72&u=55f14c9f7721da6bfbd05841033217f763ddc583&v=4" width="24" alt="Avatar of mpoeter"> mpoeter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mpoeter">Copy rank badge</a><br/>
 			Manuel Pöter
 		</td>
 		<td>Leanfive, Arangodb </td>
@@ -3723,7 +3725,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/seerainer">
 				<img src="https://avatars.githubusercontent.com/u/50533219?s=72&u=234712820dc555085edeef20b181a26d255445ee&v=4" width="24" alt="Avatar of seerainer"> seerainer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#seerainer">Copy rank badge</a><br/>
 			Philipp Seerainer
 		</td>
 		<td>No Company</td>
@@ -3736,7 +3738,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/NuclearPhoenixx">
 				<img src="https://avatars.githubusercontent.com/u/17517687?s=72&u=ea75a26b462766e5e10fa3f4b7e9b8bbcf2bdf7f&v=4" width="24" alt="Avatar of NuclearPhoenixx"> NuclearPhoenixx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#NuclearPhoenixx">Copy rank badge</a><br/>
 			Matthias
 		</td>
 		<td>No Company</td>
@@ -3749,7 +3751,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/todvora">
 				<img src="https://avatars.githubusercontent.com/u/4102775?s=72&u=e0d14ac31d93dd6c928f16f16a2c28ef4c6c0f7c&v=4" width="24" alt="Avatar of todvora"> todvora
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#todvora">Copy rank badge</a><br/>
 			Tomas Dvorak
 		</td>
 		<td>No Company</td>
@@ -3762,7 +3764,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Findus23">
 				<img src="https://avatars.githubusercontent.com/u/6266037?s=72&v=4" width="24" alt="Avatar of Findus23"> Findus23
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Findus23">Copy rank badge</a><br/>
 			Lukas Winkler
 		</td>
 		<td>No Company</td>
@@ -3775,7 +3777,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mihaigalos">
 				<img src="https://avatars.githubusercontent.com/u/16443090?s=72&u=d2223fe238193e83900a735f62b8e09d8eef3481&v=4" width="24" alt="Avatar of mihaigalos"> mihaigalos
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mihaigalos">Copy rank badge</a><br/>
 			Mihai Galos
 		</td>
 		<td>No Company</td>
@@ -3788,7 +3790,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/afrendeiro">
 				<img src="https://avatars.githubusercontent.com/u/2065206?s=72&v=4" width="24" alt="Avatar of afrendeiro"> afrendeiro
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#afrendeiro">Copy rank badge</a><br/>
 			André F. Rendeiro
 		</td>
 		<td>Cemm - Research Center<br/>For<br/>Molecular<br/>Medicine<br/></td>
@@ -3801,7 +3803,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/xsoheilalizadeh">
 				<img src="https://avatars.githubusercontent.com/u/22220356?s=72&u=04e701e3ac6668373e8409281dcd721037bdee53&v=4" width="24" alt="Avatar of xsoheilalizadeh"> xsoheilalizadeh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#xsoheilalizadeh">Copy rank badge</a><br/>
 			Soheil Alizadeh
 		</td>
 		<td>No Company</td>
@@ -3814,7 +3816,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mplatzer">
 				<img src="https://avatars.githubusercontent.com/u/208953?s=72&u=52a6767c41dbb22af80dafe10791794152e548d4&v=4" width="24" alt="Avatar of mplatzer"> mplatzer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mplatzer">Copy rank badge</a><br/>
 			Michi Platzer
 		</td>
 		<td>Mostly Ai </td>
@@ -3827,7 +3829,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/SimonTheSalesBooster">
 				<img src="https://avatars.githubusercontent.com/u/262579225?s=72&v=4" width="24" alt="Avatar of SimonTheSalesBooster"> SimonTheSalesBooster
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#SimonTheSalesBooster">Copy rank badge</a><br/>
 			Simon Severino
 		</td>
 		<td>Strategy Sprints </td>
@@ -3840,7 +3842,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/antonpirker">
 				<img src="https://avatars.githubusercontent.com/u/202325?s=72&u=755cf960007dbdac89b89d5bfe23112a9dc7160e&v=4" width="24" alt="Avatar of antonpirker"> antonpirker
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#antonpirker">Copy rank badge</a><br/>
 			Anton Pirker
 		</td>
 		<td>@getsentry  </td>
@@ -3853,7 +3855,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HennerM">
 				<img src="https://avatars.githubusercontent.com/u/1714412?s=72&u=6c4f635563c04dddfea3ca8c98682169e0ccd879&v=4" width="24" alt="Avatar of HennerM"> HennerM
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HennerM">Copy rank badge</a><br/>
 			Markus Hennerbichler
 		</td>
 		<td>@mistralai </td>
@@ -3866,7 +3868,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/patrickgold">
 				<img src="https://avatars.githubusercontent.com/u/19412843?s=72&u=17728886f638f0a346028d230929701be266ef40&v=4" width="24" alt="Avatar of patrickgold"> patrickgold
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#patrickgold">Copy rank badge</a><br/>
 			Patrick Goldinger
 		</td>
 		<td>Freelancer </td>
@@ -3879,7 +3881,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/peerdavid">
 				<img src="https://avatars.githubusercontent.com/u/4281901?s=72&u=ea28447ae249da7d8ec792d5451ac71c7147f809&v=4" width="24" alt="Avatar of peerdavid"> peerdavid
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#peerdavid">Copy rank badge</a><br/>
 			Peer David
 		</td>
 		<td>No Company</td>
@@ -3892,7 +3894,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fago">
 				<img src="https://avatars.githubusercontent.com/u/132232?s=72&u=0710acd8694fab9fc34f5fd6eefca98d62474b62&v=4" width="24" alt="Avatar of fago"> fago
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fago">Copy rank badge</a><br/>
 			Wolfgang Ziegler
 		</td>
 		<td>Drunomics </td>
@@ -3905,7 +3907,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/allogic">
 				<img src="https://avatars.githubusercontent.com/u/9322837?s=72&u=c40da4f259a939e710199b40ad7557e447706f5f&v=4" width="24" alt="Avatar of allogic"> allogic
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#allogic">Copy rank badge</a><br/>
 			0x616c
 		</td>
 		<td>No Company</td>
@@ -3918,7 +3920,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tkem">
 				<img src="https://avatars.githubusercontent.com/u/2833077?s=72&u=b498fae9ae3931a43a30420d6a2a100ec1ac5db0&v=4" width="24" alt="Avatar of tkem"> tkem
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tkem">Copy rank badge</a><br/>
 			Thomas Kemmer
 		</td>
 		<td>No Company</td>
@@ -3931,7 +3933,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gbrueckl">
 				<img src="https://avatars.githubusercontent.com/u/11884402?s=72&u=a7b0a360d92eaaaa1f6305089a3ee73d5afd4ec8&v=4" width="24" alt="Avatar of gbrueckl"> gbrueckl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gbrueckl">Copy rank badge</a><br/>
 			Gerhard Brueckl
 		</td>
 		<td>@paiqo  </td>
@@ -3944,7 +3946,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mgravey">
 				<img src="https://avatars.githubusercontent.com/u/16542498?s=72&u=b913637fb7eff731296637ae3fd78379aea8d176&v=4" width="24" alt="Avatar of mgravey"> mgravey
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mgravey">Copy rank badge</a><br/>
 			Mathieu Gravey
 		</td>
 		<td>@igf-oeaw | Austrian Academy<br/>Of<br/>Sciences<br/>-<br/>Institute<br/>For<br/>Interdisciplinary<br/>Mountain<br/>Research<br/></td>
@@ -3957,7 +3959,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Tomato6966">
 				<img src="https://avatars.githubusercontent.com/u/68145571?s=72&u=b2c422b0f27164e8b70eafe1a7d18e0595b084c1&v=4" width="24" alt="Avatar of Tomato6966"> Tomato6966
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Tomato6966">Copy rank badge</a><br/>
 			Chrissy8283 (aka Tomato6966)
 		</td>
 		<td>@mivator </td>
@@ -3970,7 +3972,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MikeMitterer">
 				<img src="https://avatars.githubusercontent.com/u/116654?s=72&u=e195abd1d35f1fae9b300af8d584fe74de9f0fb1&v=4" width="24" alt="Avatar of MikeMitterer"> MikeMitterer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MikeMitterer">Copy rank badge</a><br/>
 			Mike Mitterer
 		</td>
 		<td>Mangolila Gmbh </td>
@@ -3983,7 +3985,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cahya-wirawan">
 				<img src="https://avatars.githubusercontent.com/u/7669893?s=72&u=0984aa23d10924cc4d0496e9ca0933b4d0c12fc8&v=4" width="24" alt="Avatar of cahya-wirawan"> cahya-wirawan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cahya-wirawan">Copy rank badge</a><br/>
 			Cahya Wirawan
 		</td>
 		<td>No Company</td>
@@ -3996,7 +3998,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/r0f1">
 				<img src="https://avatars.githubusercontent.com/u/7324891?s=72&u=3a89990dc16679dfe50b577ce9c62853527e4032&v=4" width="24" alt="Avatar of r0f1"> r0f1
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#r0f1">Copy rank badge</a><br/>
 			Florian Rohrer
 		</td>
 		<td>No Company</td>
@@ -4009,7 +4011,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nbelyh">
 				<img src="https://avatars.githubusercontent.com/u/528366?s=72&u=549f201c524eea047da3160a694ee6610decbaab&v=4" width="24" alt="Avatar of nbelyh"> nbelyh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nbelyh">Copy rank badge</a><br/>
 			Nikolay Belykh
 		</td>
 		<td>Self-employed </td>
@@ -4022,7 +4024,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sebix">
 				<img src="https://avatars.githubusercontent.com/u/199050?s=72&v=4" width="24" alt="Avatar of sebix"> sebix
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sebix">Copy rank badge</a><br/>
 			Sebastian
 		</td>
 		<td>Institute For Common Good<br/>Technology<br/></td>
@@ -4035,7 +4037,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Rabbid76">
 				<img src="https://avatars.githubusercontent.com/u/11585504?s=72&u=58c5291b317655f7235128c49e02da9ba9185b89&v=4" width="24" alt="Avatar of Rabbid76"> Rabbid76
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Rabbid76">Copy rank badge</a><br/>
 			Gernot Steinegger
 		</td>
 		<td>Roomle </td>
@@ -4048,7 +4050,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gunterze">
 				<img src="https://avatars.githubusercontent.com/u/400095?s=72&u=7bc91ca67a854ef4dcc0720e1b9b792f7f0b859f&v=4" width="24" alt="Avatar of gunterze"> gunterze
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gunterze">Copy rank badge</a><br/>
 			Gunter Zeilinger
 		</td>
 		<td>J4care </td>
@@ -4061,7 +4063,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christophwille">
 				<img src="https://avatars.githubusercontent.com/u/344208?s=72&v=4" width="24" alt="Avatar of christophwille"> christophwille
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christophwille">Copy rank badge</a><br/>
 			Christoph Wille
 		</td>
 		<td>No Company</td>
@@ -4074,7 +4076,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chrisroadmap">
 				<img src="https://avatars.githubusercontent.com/u/7061148?s=72&u=7645498349717b6bb5d18beb854900a939c55c11&v=4" width="24" alt="Avatar of chrisroadmap"> chrisroadmap
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chrisroadmap">Copy rank badge</a><br/>
 			Chris Smith
 		</td>
 		<td>Iiasa </td>
@@ -4087,7 +4089,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fbruggem">
 				<img src="https://avatars.githubusercontent.com/u/57171559?s=72&u=600601f299e743ef013576a09ab510d37a14d651&v=4" width="24" alt="Avatar of fbruggem"> fbruggem
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fbruggem">Copy rank badge</a><br/>
 			Felix Brüggemann
 		</td>
 		<td>42 Vienna </td>
@@ -4100,7 +4102,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/s00500">
 				<img src="https://avatars.githubusercontent.com/u/1556271?s=72&u=9a3f0ff4b477a52ce8ba3de114bb763227dcb647&v=4" width="24" alt="Avatar of s00500"> s00500
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#s00500">Copy rank badge</a><br/>
 			Lukas Bachschwell
 		</td>
 		<td>@skaarhoj  </td>
@@ -4113,7 +4115,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nor0x">
 				<img src="https://avatars.githubusercontent.com/u/3210391?s=72&u=e74e41d1168b0716288ce81fa1f7da2277079aaa&v=4" width="24" alt="Avatar of nor0x"> nor0x
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nor0x">Copy rank badge</a><br/>
 			Joachim Leonfellner
 		</td>
 		<td>H3y </td>
@@ -4126,7 +4128,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danthe1st">
 				<img src="https://avatars.githubusercontent.com/u/34687786?s=72&u=ab03f6a257b6ce594c29db204e063e2fc3519dbe&v=4" width="24" alt="Avatar of danthe1st"> danthe1st
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danthe1st">Copy rank badge</a><br/>
 			dan1st
 		</td>
 		<td>No Company</td>
@@ -4139,7 +4141,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fabiant7t">
 				<img src="https://avatars.githubusercontent.com/u/81570?s=72&u=23634e6d4bc61f237f610d945e2565c4320c85bc&v=4" width="24" alt="Avatar of fabiant7t"> fabiant7t
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fabiant7t">Copy rank badge</a><br/>
 			Fabian Topfstedt
 		</td>
 		<td>Schnee Von Morgen Webtv<br/>Gmbh<br/></td>
@@ -4152,7 +4154,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fredldotme">
 				<img src="https://avatars.githubusercontent.com/u/722660?s=72&u=361dc255f818696069f5e5df36800fdf0d294319&v=4" width="24" alt="Avatar of fredldotme"> fredldotme
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fredldotme">Copy rank badge</a><br/>
 			Alfred E. Neumayer
 		</td>
 		<td>No Company</td>
@@ -4165,7 +4167,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BlackSamorez">
 				<img src="https://avatars.githubusercontent.com/u/16901341?s=72&u=6c24abfd12059089d5eab27b682edcd2d92975e0&v=4" width="24" alt="Avatar of BlackSamorez"> BlackSamorez
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BlackSamorez">Copy rank badge</a><br/>
 			Andrei Panferov
 		</td>
 		<td>Ista </td>
@@ -4178,7 +4180,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MANU-de">
 				<img src="https://avatars.githubusercontent.com/u/67684505?s=72&u=26f8041ae13c7dc90de130d9a8c4fb6c3f44560e&v=4" width="24" alt="Avatar of MANU-de"> MANU-de
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MANU-de">Copy rank badge</a><br/>
 			Manuela Schrittwieser 
 		</td>
 		<td>No Company</td>
@@ -4191,7 +4193,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/abcsds">
 				<img src="https://avatars.githubusercontent.com/u/2694381?s=72&u=24d5f7279aa58ed05769e2af37bff30334f80f62&v=4" width="24" alt="Avatar of abcsds"> abcsds
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#abcsds">Copy rank badge</a><br/>
 			Alberto Barradas
 		</td>
 		<td>No Company</td>
@@ -4204,7 +4206,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LukasLechnerDev">
 				<img src="https://avatars.githubusercontent.com/u/10398034?s=72&u=a5e698bf0f519880725bfa5421155b1c6c73240c&v=4" width="24" alt="Avatar of LukasLechnerDev"> LukasLechnerDev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LukasLechnerDev">Copy rank badge</a><br/>
 			Lukas Lechner
 		</td>
 		<td>Freelance Android Developer </td>
@@ -4217,7 +4219,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lauridskern">
 				<img src="https://avatars.githubusercontent.com/u/8788856?s=72&u=b6cb681c822c1871e3ecde34292a91d9396c9d6c&v=4" width="24" alt="Avatar of lauridskern"> lauridskern
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lauridskern">Copy rank badge</a><br/>
 			Laurids Kern
 		</td>
 		<td>@margelo </td>
@@ -4230,7 +4232,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tonyo">
 				<img src="https://avatars.githubusercontent.com/u/1120468?s=72&v=4" width="24" alt="Avatar of tonyo"> tonyo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tonyo">Copy rank badge</a><br/>
 			Anton Ovchinnikov
 		</td>
 		<td>No Company</td>
@@ -4243,7 +4245,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Yolgie">
 				<img src="https://avatars.githubusercontent.com/u/200311?s=72&v=4" width="24" alt="Avatar of Yolgie"> Yolgie
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Yolgie">Copy rank badge</a><br/>
 			Matthias 'Yolgie' Holzinger
 		</td>
 		<td>@cloudflightio </td>
@@ -4256,7 +4258,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Grarak">
 				<img src="https://avatars.githubusercontent.com/u/2061518?s=72&u=31fe7149b83cdfb39499a53b10a8f149d8faf1f2&v=4" width="24" alt="Avatar of Grarak"> Grarak
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Grarak">Copy rank badge</a><br/>
 			Willi Ye
 		</td>
 		<td>No Company</td>
@@ -4269,7 +4271,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tomw1808">
 				<img src="https://avatars.githubusercontent.com/u/485781?s=72&u=0dc4d69921cfee00fc309544104bf608c1077d82&v=4" width="24" alt="Avatar of tomw1808"> tomw1808
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tomw1808">Copy rank badge</a><br/>
 			Thomas Wiesner
 		</td>
 		<td>@morpher-io  </td>
@@ -4282,7 +4284,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cdiener">
 				<img src="https://avatars.githubusercontent.com/u/7153935?s=72&u=6adfad2e762e61f76f212997efd3861e5b7d933c&v=4" width="24" alt="Avatar of cdiener"> cdiener
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cdiener">Copy rank badge</a><br/>
 			Christian Diener
 		</td>
 		<td>No Company</td>
@@ -4295,7 +4297,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BenedekFarkas">
 				<img src="https://avatars.githubusercontent.com/u/2797449?s=72&v=4" width="24" alt="Avatar of BenedekFarkas"> BenedekFarkas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BenedekFarkas">Copy rank badge</a><br/>
 			Benedek Farkas
 		</td>
 		<td>@lombiq Technologies Ltd. </td>
@@ -4308,7 +4310,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tstaetter">
 				<img src="https://avatars.githubusercontent.com/u/1953078?s=72&u=f9a69a4d2eee4d9775aa472c6bed2273f6aef364&v=4" width="24" alt="Avatar of tstaetter"> tstaetter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tstaetter">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -4321,7 +4323,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/janpaepke">
 				<img src="https://avatars.githubusercontent.com/u/3076177?s=72&u=a82165735829dcbed425516c9adfed1b2378ff17&v=4" width="24" alt="Avatar of janpaepke"> janpaepke
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#janpaepke">Copy rank badge</a><br/>
 			Jan Paepke
 		</td>
 		<td>Rubberduck Studio Gmbh </td>
@@ -4334,7 +4336,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/petronetto">
 				<img src="https://avatars.githubusercontent.com/u/8260778?s=72&u=2d348813459ca6c368192ab48387e2aeda412d65&v=4" width="24" alt="Avatar of petronetto"> petronetto
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#petronetto">Copy rank badge</a><br/>
 			Juliano Petronetto
 		</td>
 		<td>@petronettodev </td>
@@ -4347,7 +4349,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chrcit">
 				<img src="https://avatars.githubusercontent.com/u/30470476?s=72&u=a6133c5a7d259df2cc54baee48e11f0ee9e43826&v=4" width="24" alt="Avatar of chrcit"> chrcit
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chrcit">Copy rank badge</a><br/>
 			Christian Cito
 		</td>
 		<td>@madebyarthouse </td>
@@ -4360,7 +4362,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/motz0815">
 				<img src="https://avatars.githubusercontent.com/u/49114741?s=72&u=8a67c38e3a3385780089f38f94bb15bdd6ab26f8&v=4" width="24" alt="Avatar of motz0815"> motz0815
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#motz0815">Copy rank badge</a><br/>
 			Matthias
 		</td>
 		<td>No Company</td>
@@ -4373,7 +4375,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/grodowski">
 				<img src="https://avatars.githubusercontent.com/u/4991698?s=72&u=db5ccbc69c96166df0d02e08457768e48bd0d702&v=4" width="24" alt="Avatar of grodowski"> grodowski
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#grodowski">Copy rank badge</a><br/>
 			Jan Grodowski
 		</td>
 		<td>@shopify </td>
@@ -4386,7 +4388,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pujux">
 				<img src="https://avatars.githubusercontent.com/u/17516174?s=72&u=f273185f96a6169d7090311303636918194e1333&v=4" width="24" alt="Avatar of pujux"> pujux
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pujux">Copy rank badge</a><br/>
 			Julian Pufler
 		</td>
 		<td>@lean-coders </td>
@@ -4399,7 +4401,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sh4nks">
 				<img src="https://avatars.githubusercontent.com/u/1510708?s=72&u=8ecb6b7629ab43b162cbd78512b82fc344a151d2&v=4" width="24" alt="Avatar of sh4nks"> sh4nks
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sh4nks">Copy rank badge</a><br/>
 			Peter Justin
 		</td>
 		<td>Raiffeisen Software Gmbh </td>
@@ -4412,7 +4414,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/six7">
 				<img src="https://avatars.githubusercontent.com/u/4548309?s=72&u=03c500d9790d9386df9ed44af8b1e9fed34786d8&v=4" width="24" alt="Avatar of six7"> six7
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#six7">Copy rank badge</a><br/>
 			Jan Six
 		</td>
 		<td>No Company</td>
@@ -4425,7 +4427,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/andreashappe">
 				<img src="https://avatars.githubusercontent.com/u/20667?s=72&u=9230e0e62ffdc173752568bf4096f282fc4817ef&v=4" width="24" alt="Avatar of andreashappe"> andreashappe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#andreashappe">Copy rank badge</a><br/>
 			Andreas Happe
 		</td>
 		<td>No Company</td>
@@ -4438,7 +4440,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rkwitt">
 				<img src="https://avatars.githubusercontent.com/u/3587113?s=72&v=4" width="24" alt="Avatar of rkwitt"> rkwitt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rkwitt">Copy rank badge</a><br/>
 			Roland Kwitt
 		</td>
 		<td>University Of Salzburg </td>
@@ -4451,7 +4453,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wolfib">
 				<img src="https://avatars.githubusercontent.com/u/100017?s=72&v=4" width="24" alt="Avatar of wolfib"> wolfib
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wolfib">Copy rank badge</a><br/>
 			Wolfgang Beyer
 		</td>
 		<td>No Company</td>
@@ -4464,7 +4466,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/weigert">
 				<img src="https://avatars.githubusercontent.com/u/6532707?s=72&u=46f99d7eacb2fddad8a6a62a6b2c0bee789acc3b&v=4" width="24" alt="Avatar of weigert"> weigert
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#weigert">Copy rank badge</a><br/>
 			Nick McDonald
 		</td>
 		<td>No Company</td>
@@ -4477,7 +4479,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/terrorobe">
 				<img src="https://avatars.githubusercontent.com/u/151045?s=72&u=0be23dd905da0f3c0fdb72c00892f4f732d2253f&v=4" width="24" alt="Avatar of terrorobe"> terrorobe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#terrorobe">Copy rank badge</a><br/>
 			Michael Renner
 		</td>
 		<td>You're Looking At It<br/></td>
@@ -4490,7 +4492,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Blub">
 				<img src="https://avatars.githubusercontent.com/u/123893?s=72&v=4" width="24" alt="Avatar of Blub"> Blub
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Blub">Copy rank badge</a><br/>
 			Wolfgang Bumiller
 		</td>
 		<td>Proxmox </td>
@@ -4503,7 +4505,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/JOJ0">
 				<img src="https://avatars.githubusercontent.com/u/2733783?s=72&u=30500cac385600d7af00da2e10c1915b993a22bd&v=4" width="24" alt="Avatar of JOJ0"> JOJ0
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#JOJ0">Copy rank badge</a><br/>
 			J0J0 Todos
 		</td>
 		<td>@joalla @beetbox </td>
@@ -4516,7 +4518,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ar0551">
 				<img src="https://avatars.githubusercontent.com/u/3985617?s=72&u=937cadc1231939e46628fed6c461385c0871c724&v=4" width="24" alt="Avatar of ar0551"> ar0551
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ar0551">Copy rank badge</a><br/>
 			Andrea Rossi
 		</td>
 		<td>No Company</td>
@@ -4529,7 +4531,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jrief">
 				<img src="https://avatars.githubusercontent.com/u/1132472?s=72&u=8e005bae42f022c5de4787de9e95cc64716a7f48&v=4" width="24" alt="Avatar of jrief"> jrief
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jrief">Copy rank badge</a><br/>
 			Jacob Rief
 		</td>
 		<td>Universität Innsbruck </td>
@@ -4542,7 +4544,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gzsombor">
 				<img src="https://avatars.githubusercontent.com/u/66230?s=72&v=4" width="24" alt="Avatar of gzsombor"> gzsombor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gzsombor">Copy rank badge</a><br/>
 			Zsombor
 		</td>
 		<td>No Company</td>
@@ -4555,7 +4557,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nimaltd">
 				<img src="https://avatars.githubusercontent.com/u/4112219?s=72&u=d5446baf02b0b9ff4e7677d26d1e18b7d49670dd&v=4" width="24" alt="Avatar of nimaltd"> nimaltd
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nimaltd">Copy rank badge</a><br/>
 			Nima Askari (نیما عسکری)
 		</td>
 		<td>G.tec Gmbh </td>
@@ -4568,7 +4570,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/yiliansource">
 				<img src="https://avatars.githubusercontent.com/u/41469451?s=72&u=3d910c1dcb4d8565ea220b240cb647b3db56bc0b&v=4" width="24" alt="Avatar of yiliansource"> yiliansource
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#yiliansource">Copy rank badge</a><br/>
 			Ian Hornik
 		</td>
 		<td>Studying Technical Mathematics At<br/>Tu<br/>Vienna<br/></td>
@@ -4581,7 +4583,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/meeroslav">
 				<img src="https://avatars.githubusercontent.com/u/881612?s=72&u=09a684891a95726d2ec3ea59419f3a4b461c8ffa&v=4" width="24" alt="Avatar of meeroslav"> meeroslav
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#meeroslav">Copy rank badge</a><br/>
 			Miroslav Jonaš
 		</td>
 		<td>@nrwl </td>
@@ -4594,7 +4596,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bbernhard">
 				<img src="https://avatars.githubusercontent.com/u/5710631?s=72&u=28d3155605e58199358d0ccb6474618b630d6235&v=4" width="24" alt="Avatar of bbernhard"> bbernhard
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bbernhard">Copy rank badge</a><br/>
 			Bernhard B.
 		</td>
 		<td>No Company</td>
@@ -4607,7 +4609,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/aaronkaplan">
 				<img src="https://avatars.githubusercontent.com/u/750019?s=72&v=4" width="24" alt="Avatar of aaronkaplan"> aaronkaplan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#aaronkaplan">Copy rank badge</a><br/>
 			AaronK
 		</td>
 		<td>No Company</td>
@@ -4620,7 +4622,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ream88">
 				<img src="https://avatars.githubusercontent.com/u/14321?s=72&v=4" width="24" alt="Avatar of ream88"> ream88
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ream88">Copy rank badge</a><br/>
 			Mario Uher
 		</td>
 		<td>@tagbase-io  </td>
@@ -4633,7 +4635,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/omid2007hope">
 				<img src="https://avatars.githubusercontent.com/u/218600127?s=72&u=8a236a181db6507f9fa2385396087739b8adae63&v=4" width="24" alt="Avatar of omid2007hope"> omid2007hope
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#omid2007hope">Copy rank badge</a><br/>
 			Omid Teimory
 		</td>
 		<td>No Company</td>
@@ -4646,7 +4648,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/euwars">
 				<img src="https://avatars.githubusercontent.com/u/4632117?s=72&u=eab02b2c76e844d7442aaf7a1081ca773acba8a4&v=4" width="24" alt="Avatar of euwars"> euwars
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#euwars">Copy rank badge</a><br/>
 			Farzad
 		</td>
 		<td>No Company</td>
@@ -4659,7 +4661,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AdmiralCurtiss">
 				<img src="https://avatars.githubusercontent.com/u/4522237?s=72&v=4" width="24" alt="Avatar of AdmiralCurtiss"> AdmiralCurtiss
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AdmiralCurtiss">Copy rank badge</a><br/>
 			Admiral H. Curtiss
 		</td>
 		<td>No Company</td>
@@ -4672,7 +4674,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dejanb">
 				<img src="https://avatars.githubusercontent.com/u/141611?s=72&u=707eefdfcf122ecd0489b6d3ef0991b52dbd4c15&v=4" width="24" alt="Avatar of dejanb"> dejanb
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dejanb">Copy rank badge</a><br/>
 			Dejan Bosanac
 		</td>
 		<td>Red Hat </td>
@@ -4685,7 +4687,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/marceldobehere">
 				<img src="https://avatars.githubusercontent.com/u/70035395?s=72&u=b6e404c80477b38550c6af34820481d710c9d474&v=4" width="24" alt="Avatar of marceldobehere"> marceldobehere
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#marceldobehere">Copy rank badge</a><br/>
 			Masl
 		</td>
 		<td>No Company</td>
@@ -4698,7 +4700,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LEEI1337">
 				<img src="https://avatars.githubusercontent.com/u/119540123?s=72&u=041b4dd1a7046725b2abd7ddc973303c3759acb5&v=4" width="24" alt="Avatar of LEEI1337"> LEEI1337
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LEEI1337">Copy rank badge</a><br/>
 			@AI-Engineering-at 
 		</td>
 		<td>@ai-engineering-at </td>
@@ -4711,7 +4713,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pixelEDI">
 				<img src="https://avatars.githubusercontent.com/u/96004062?s=72&u=8e2626d4c8e4d045a1522c20a17e6fba53bc397e&v=4" width="24" alt="Avatar of pixelEDI"> pixelEDI
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pixelEDI">Copy rank badge</a><br/>
 			pixeledi
 		</td>
 		<td>No Company</td>
@@ -4724,7 +4726,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Incredible-O">
 				<img src="https://avatars.githubusercontent.com/u/4777932?s=72&u=1115492851baf4805536b86948a16b80be2a0622&v=4" width="24" alt="Avatar of Incredible-O"> Incredible-O
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Incredible-O">Copy rank badge</a><br/>
 			Olivier Karasangabo
 		</td>
 		<td>No Company</td>
@@ -4737,7 +4739,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/anuejn">
 				<img src="https://avatars.githubusercontent.com/u/8377902?s=72&u=dafda9a3fff9d90dff55dc36ae8c42edbca49a0d&v=4" width="24" alt="Avatar of anuejn"> anuejn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#anuejn">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -4750,7 +4752,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sebhildebrandt">
 				<img src="https://avatars.githubusercontent.com/u/4717960?s=72&v=4" width="24" alt="Avatar of sebhildebrandt"> sebhildebrandt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sebhildebrandt">Copy rank badge</a><br/>
 			Sebastian Hildebrandt
 		</td>
 		<td>+innovations </td>
@@ -4763,7 +4765,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manmal">
 				<img src="https://avatars.githubusercontent.com/u/142797?s=72&u=d616af370032ef10737047e82133da16c64fd032&v=4" width="24" alt="Avatar of manmal"> manmal
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manmal">Copy rank badge</a><br/>
 			Manuel Maly
 		</td>
 		<td>Creative Pragmatics Gmbh </td>
@@ -4776,7 +4778,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/klausi">
 				<img src="https://avatars.githubusercontent.com/u/213229?s=72&u=c4bc7a958c2536b2bce89c5c6b9708fe38f9c448&v=4" width="24" alt="Avatar of klausi"> klausi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#klausi">Copy rank badge</a><br/>
 			Klaus Purer
 		</td>
 		<td>@jobiqo </td>
@@ -4789,7 +4791,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hlavacs">
 				<img src="https://avatars.githubusercontent.com/u/7858400?s=72&u=ad81bfc3b75de28ed128162993b1f3b4d8bf0bd7&v=4" width="24" alt="Avatar of hlavacs"> hlavacs
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hlavacs">Copy rank badge</a><br/>
 			Helmut Hlavacs
 		</td>
 		<td>University Of Vienna </td>
@@ -4802,7 +4804,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/shahabganji">
 				<img src="https://avatars.githubusercontent.com/u/4405518?s=72&u=b8639e676e1007bf732bd7ac0be785b9d85054ba&v=4" width="24" alt="Avatar of shahabganji"> shahabganji
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#shahabganji">Copy rank badge</a><br/>
 			Shahab Ganji
 		</td>
 		<td>No Company</td>
@@ -4815,7 +4817,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tniessen">
 				<img src="https://avatars.githubusercontent.com/u/3109072?s=72&u=a2f71b4e0a61161b88f81b2ed09682f3379d1d60&v=4" width="24" alt="Avatar of tniessen"> tniessen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tniessen">Copy rank badge</a><br/>
 			Tobias Nießen
 		</td>
 		<td>Tu Wien </td>
@@ -4828,7 +4830,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/protyposis">
 				<img src="https://avatars.githubusercontent.com/u/189372?s=72&u=1aa10913da26abee1d060d308d628a1a173e86ff&v=4" width="24" alt="Avatar of protyposis"> protyposis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#protyposis">Copy rank badge</a><br/>
 			Mario Guggenberger
 		</td>
 		<td>@bitmovin </td>
@@ -4841,7 +4843,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/johannesugb">
 				<img src="https://avatars.githubusercontent.com/u/536330?s=72&u=403db11169b99cc188b828d46150aeee2c444a65&v=4" width="24" alt="Avatar of johannesugb"> johannesugb
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#johannesugb">Copy rank badge</a><br/>
 			Johannes Unterguggenberger
 		</td>
 		<td>No Company</td>
@@ -4854,7 +4856,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thrau">
 				<img src="https://avatars.githubusercontent.com/u/3996682?s=72&v=4" width="24" alt="Avatar of thrau"> thrau
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thrau">Copy rank badge</a><br/>
 			Thomas Rausch
 		</td>
 		<td>No Company</td>
@@ -4867,7 +4869,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Spacechild1">
 				<img src="https://avatars.githubusercontent.com/u/16126632?s=72&u=171ae877f33110bcf7d52541708000eac1508480&v=4" width="24" alt="Avatar of Spacechild1"> Spacechild1
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Spacechild1">Copy rank badge</a><br/>
 			Christof Ressi
 		</td>
 		<td>No Company</td>
@@ -4880,7 +4882,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hola-soy-milk">
 				<img src="https://avatars.githubusercontent.com/u/656318?s=72&u=e55674b6a547a39c9d514c6489dad7ce1a47eb8f&v=4" width="24" alt="Avatar of hola-soy-milk"> hola-soy-milk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hola-soy-milk">Copy rank badge</a><br/>
 			Carmen Huidobro
 		</td>
 		<td>No Company</td>
@@ -4893,7 +4895,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/qwersyk">
 				<img src="https://avatars.githubusercontent.com/u/81904181?s=72&u=59ce6b77fc7a6e22edd8965e66511103cf7327d3&v=4" width="24" alt="Avatar of qwersyk"> qwersyk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#qwersyk">Copy rank badge</a><br/>
 			Yehor Hliebov
 		</td>
 		<td>Htl St. Pölten </td>
@@ -4906,7 +4908,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tobiaslins">
 				<img src="https://avatars.githubusercontent.com/u/2978876?s=72&u=d018188079ab8ae8dc4bdac60ca40dea4cccbb0f&v=4" width="24" alt="Avatar of tobiaslins"> tobiaslins
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tobiaslins">Copy rank badge</a><br/>
 			Tobias Lins
 		</td>
 		<td>@vercel </td>
@@ -4919,7 +4921,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alfbach">
 				<img src="https://avatars.githubusercontent.com/u/14314778?s=72&u=ebb76c994663ccad75004bd0decf3ed1edea6d69&v=4" width="24" alt="Avatar of alfbach"> alfbach
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alfbach">Copy rank badge</a><br/>
 			Alfred Bach
 		</td>
 		<td>Red Hat Inc </td>
@@ -4932,7 +4934,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/davidhellmann">
 				<img src="https://avatars.githubusercontent.com/u/764292?s=72&u=b40cc2d20d0612b3351b7b5eab1494aaa722f95c&v=4" width="24" alt="Avatar of davidhellmann"> davidhellmann
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#davidhellmann">Copy rank badge</a><br/>
 			David Hellmann
 		</td>
 		<td>@dynatrace  </td>
@@ -4945,7 +4947,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ennerf">
 				<img src="https://avatars.githubusercontent.com/u/5491587?s=72&u=6a57aaff2c49969cea4d6079f3ad0a28fc570b33&v=4" width="24" alt="Avatar of ennerf"> ennerf
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ennerf">Copy rank badge</a><br/>
 			Florian Enner
 		</td>
 		<td>Hebi Robotics </td>
@@ -4958,7 +4960,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/vwmaus">
 				<img src="https://avatars.githubusercontent.com/u/9719656?s=72&u=ee832efdf603fa1a4a140bcc4fe1b10218df3d95&v=4" width="24" alt="Avatar of vwmaus"> vwmaus
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#vwmaus">Copy rank badge</a><br/>
 			Victor Maus
 		</td>
 		<td>Ecological Economics, Vienna University<br/>Of<br/>Economics<br/>And<br/>Business<br/>(wu)<br/></td>
@@ -4971,7 +4973,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/struberg">
 				<img src="https://avatars.githubusercontent.com/u/79310?s=72&u=c3505dcda103d82c47abf578512abbd0716d8019&v=4" width="24" alt="Avatar of struberg"> struberg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#struberg">Copy rank badge</a><br/>
 			Mark Struberg
 		</td>
 		<td>No Company</td>
@@ -4984,7 +4986,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gcarq">
 				<img src="https://avatars.githubusercontent.com/u/4720529?s=72&v=4" width="24" alt="Avatar of gcarq"> gcarq
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gcarq">Copy rank badge</a><br/>
 			Michael Egger
 		</td>
 		<td>No Company</td>
@@ -4997,7 +4999,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Serafadam">
 				<img src="https://avatars.githubusercontent.com/u/11968712?s=72&u=27a3294dc87a63d0cceb8d3505b1646f71a1fa4e&v=4" width="24" alt="Avatar of Serafadam"> Serafadam
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Serafadam">Copy rank badge</a><br/>
 			Adam Serafin
 		</td>
 		<td>No Company</td>
@@ -5010,7 +5012,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rfuzzo">
 				<img src="https://avatars.githubusercontent.com/u/37657287?s=72&u=297361a68dc22ad223a0e5568c5a4a92241653ec&v=4" width="24" alt="Avatar of rfuzzo"> rfuzzo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rfuzzo">Copy rank badge</a><br/>
 			Moritz Baron
 		</td>
 		<td>No Company</td>
@@ -5023,7 +5025,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zeileis">
 				<img src="https://avatars.githubusercontent.com/u/61125774?s=72&u=acdd5579c5dd3e1e0b109d8974b3a9db7bbc2385&v=4" width="24" alt="Avatar of zeileis"> zeileis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zeileis">Copy rank badge</a><br/>
 			Achim Zeileis
 		</td>
 		<td>No Company</td>
@@ -5036,7 +5038,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Babarali2k21">
 				<img src="https://avatars.githubusercontent.com/u/148423037?s=72&v=4" width="24" alt="Avatar of Babarali2k21"> Babarali2k21
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Babarali2k21">Copy rank badge</a><br/>
 			Babar Ali
 		</td>
 		<td>No Company</td>
@@ -5049,7 +5051,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rmitsch">
 				<img src="https://avatars.githubusercontent.com/u/7152225?s=72&u=b82c25a42fc5e6ef8c98970059e15e1e55201e6a&v=4" width="24" alt="Avatar of rmitsch"> rmitsch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rmitsch">Copy rank badge</a><br/>
 			Raphael Mitsch
 		</td>
 		<td>@climatiq </td>
@@ -5062,7 +5064,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/seclorum">
 				<img src="https://avatars.githubusercontent.com/u/232258?s=72&u=b24fea4cd6a6ab6a3819fff0d45c7d54c81b0bf2&v=4" width="24" alt="Avatar of seclorum"> seclorum
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#seclorum">Copy rank badge</a><br/>
 			seclorum
 		</td>
 		<td>No Company</td>
@@ -5075,7 +5077,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manveru">
 				<img src="https://avatars.githubusercontent.com/u/3507?s=72&u=29673e457c43465aeb6a16f64dc7f02208b46e7a&v=4" width="24" alt="Avatar of manveru"> manveru
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manveru">Copy rank badge</a><br/>
 			Michael Fellinger
 		</td>
 		<td>@grodaus </td>
@@ -5088,7 +5090,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sushi2k">
 				<img src="https://avatars.githubusercontent.com/u/5951320?s=72&u=08f79e62b76aef7fba5224809a458369c0dfc8d4&v=4" width="24" alt="Avatar of sushi2k"> sushi2k
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sushi2k">Copy rank badge</a><br/>
 			Sven
 		</td>
 		<td>No Company</td>
@@ -5101,7 +5103,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nickcernis">
 				<img src="https://avatars.githubusercontent.com/u/647669?s=72&u=27746913376de4a3f857fbcfa74f2d74471363a1&v=4" width="24" alt="Avatar of nickcernis"> nickcernis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nickcernis">Copy rank badge</a><br/>
 			Nick Cernis
 		</td>
 		<td>No Company</td>
@@ -5114,7 +5116,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hpgrahsl">
 				<img src="https://avatars.githubusercontent.com/u/7030308?s=72&u=44a6b35022b6e7cae01c432687b00eacd270f09b&v=4" width="24" alt="Avatar of hpgrahsl"> hpgrahsl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hpgrahsl">Copy rank badge</a><br/>
 			Hans-Peter Grahsl
 		</td>
 		<td>Kestra.io </td>
@@ -5127,7 +5129,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/asjadnaqvi">
 				<img src="https://avatars.githubusercontent.com/u/38498046?s=72&u=39ad583c68ec9b43228bc4fa33195d63879b1ea5&v=4" width="24" alt="Avatar of asjadnaqvi"> asjadnaqvi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#asjadnaqvi">Copy rank badge</a><br/>
 			Asjad Naqvi
 		</td>
 		<td>Wifo </td>
@@ -5140,7 +5142,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/henriquemiranda">
 				<img src="https://avatars.githubusercontent.com/u/5531862?s=72&u=e51f9fe9bb2acac3df685e5f6ff91a23f5ef26ef&v=4" width="24" alt="Avatar of henriquemiranda"> henriquemiranda
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#henriquemiranda">Copy rank badge</a><br/>
 			Henrique Miranda
 		</td>
 		<td>Vasp Gmbh </td>
@@ -5153,7 +5155,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hpoul">
 				<img src="https://avatars.githubusercontent.com/u/313066?s=72&v=4" width="24" alt="Avatar of hpoul"> hpoul
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hpoul">Copy rank badge</a><br/>
 			Herbert Poul
 		</td>
 		<td>Codeux.design E.u. </td>
@@ -5166,7 +5168,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kavindyasinthasilva">
 				<img src="https://avatars.githubusercontent.com/u/49961072?s=72&u=d8679120a6caf5471275bac4d14f79ad5cf100d8&v=4" width="24" alt="Avatar of kavindyasinthasilva"> kavindyasinthasilva
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kavindyasinthasilva">Copy rank badge</a><br/>
 			kavindu yasintha silva
 		</td>
 		<td>Cryptoworth </td>
@@ -5179,7 +5181,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gettalong">
 				<img src="https://avatars.githubusercontent.com/u/4104?s=72&u=b39ca617e6d440fa5b3488f4beb0a9ebe449c223&v=4" width="24" alt="Avatar of gettalong"> gettalong
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gettalong">Copy rank badge</a><br/>
 			Thomas Leitner
 		</td>
 		<td>No Company</td>
@@ -5192,7 +5194,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mohsenk">
 				<img src="https://avatars.githubusercontent.com/u/1856478?s=72&u=a1a1549dc0e250693239c52b828ffea1a46fd25b&v=4" width="24" alt="Avatar of mohsenk"> mohsenk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mohsenk">Copy rank badge</a><br/>
 			Mohsen Karimi
 		</td>
 		<td>No Company</td>
@@ -5205,7 +5207,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ndeet">
 				<img src="https://avatars.githubusercontent.com/u/1136761?s=72&v=4" width="24" alt="Avatar of ndeet"> ndeet
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ndeet">Copy rank badge</a><br/>
 			ndeet
 		</td>
 		<td>Btcpayserver </td>
@@ -5218,7 +5220,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mikezks">
 				<img src="https://avatars.githubusercontent.com/u/23002661?s=72&u=e276f64b79acd5e1ee77040f03d57ac52e0d9897&v=4" width="24" alt="Avatar of mikezks"> mikezks
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mikezks">Copy rank badge</a><br/>
 			Michael Egger-Zikes
 		</td>
 		<td>Intauria Gmbh </td>
@@ -5231,7 +5233,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/brainfoolong">
 				<img src="https://avatars.githubusercontent.com/u/1684236?s=72&u=72b16c32eed4846ebb33503ce16ac5c250a8ebc2&v=4" width="24" alt="Avatar of brainfoolong"> brainfoolong
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#brainfoolong">Copy rank badge</a><br/>
 			Roland Eigelsreiter
 		</td>
 		<td>Ceo Of Nullix, Leaddev<br/>@<br/>Caritas<br/>St.<br/>Pölten<br/></td>
@@ -5244,7 +5246,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lewurm">
 				<img src="https://avatars.githubusercontent.com/u/75403?s=72&u=504a4a05abe1d3b2a713ac35be28be42ffcab2c3&v=4" width="24" alt="Avatar of lewurm"> lewurm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lewurm">Copy rank badge</a><br/>
 			Bernhard Urban-Forster
 		</td>
 		<td>@oracle </td>
@@ -5257,7 +5259,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/RequiDev">
 				<img src="https://avatars.githubusercontent.com/u/7763240?s=72&u=9533e28304d5081f799240eb38472175eb6e02cd&v=4" width="24" alt="Avatar of RequiDev"> RequiDev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#RequiDev">Copy rank badge</a><br/>
 			Requi
 		</td>
 		<td>No Company</td>
@@ -5270,7 +5272,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/blu3r4y">
 				<img src="https://avatars.githubusercontent.com/u/10400532?s=72&u=654ed8d20e2c96b3ef5d8a2055bf1d36874d1352&v=4" width="24" alt="Avatar of blu3r4y"> blu3r4y
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#blu3r4y">Copy rank badge</a><br/>
 			Mario Kahlhofer
 		</td>
 		<td>No Company</td>
@@ -5283,7 +5285,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mwallner">
 				<img src="https://avatars.githubusercontent.com/u/5354972?s=72&u=d25c2d6de4e6698e1083109cf7713b36784a02f5&v=4" width="24" alt="Avatar of mwallner"> mwallner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mwallner">Copy rank badge</a><br/>
 			Manfred Wallner
 		</td>
 		<td>No Company</td>
@@ -5296,7 +5298,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hhrutter">
 				<img src="https://avatars.githubusercontent.com/u/11322155?s=72&u=d28411ffce86972979c129201bd801c5c8bcca1d&v=4" width="24" alt="Avatar of hhrutter"> hhrutter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hhrutter">Copy rank badge</a><br/>
 			Horst Rutter
 		</td>
 		<td>No Company</td>
@@ -5309,7 +5311,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/johann-petrak">
 				<img src="https://avatars.githubusercontent.com/u/619106?s=72&u=ddbbc210e1723aeadc77c312a406f9a03f761a0b&v=4" width="24" alt="Avatar of johann-petrak"> johann-petrak
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#johann-petrak">Copy rank badge</a><br/>
 			Johann Petrak
 		</td>
 		<td>@sheffieldnlp, @gatenlp, @ofai </td>
@@ -5322,7 +5324,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bendlas">
 				<img src="https://avatars.githubusercontent.com/u/214787?s=72&u=bf7f60a3b1b1d2fb02edf6550aa5a47935491e0c&v=4" width="24" alt="Avatar of bendlas"> bendlas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bendlas">Copy rank badge</a><br/>
 			Herwig Hochleitner
 		</td>
 		<td>Information Engineers </td>
@@ -5335,7 +5337,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/codecop">
 				<img src="https://avatars.githubusercontent.com/u/830028?s=72&u=49dea4e955a6d4922b9f5bbe59507cd854111abc&v=4" width="24" alt="Avatar of codecop"> codecop
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#codecop">Copy rank badge</a><br/>
 			Peter Kofler
 		</td>
 		<td>Code Cop </td>
@@ -5348,7 +5350,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/geek-at">
 				<img src="https://avatars.githubusercontent.com/u/2073090?s=72&u=114e89648d21363a5a31a211ed68efc7b52ce58d&v=4" width="24" alt="Avatar of geek-at"> geek-at
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#geek-at">Copy rank badge</a><br/>
 			Christian Haschek
 		</td>
 		<td>Haschek Solutions </td>
@@ -5361,7 +5363,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jakob">
 				<img src="https://avatars.githubusercontent.com/u/198305?s=72&u=3d5451d551fc30b6bde8b7182655c94b31d2a29f&v=4" width="24" alt="Avatar of jakob"> jakob
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jakob">Copy rank badge</a><br/>
 			Jakob Egger
 		</td>
 		<td>Egger Apps </td>
@@ -5374,7 +5376,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mikex86">
 				<img src="https://avatars.githubusercontent.com/u/41896826?s=72&u=e843127d1e976a6c25883fd279197cd65f29f1e4&v=4" width="24" alt="Avatar of mikex86"> mikex86
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mikex86">Copy rank badge</a><br/>
 			mikex86
 		</td>
 		<td>No Company</td>
@@ -5387,7 +5389,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AminAlam">
 				<img src="https://avatars.githubusercontent.com/u/50844047?s=72&u=d3f321fdb2a9fb1fd77eb385ce050bd2463b7d32&v=4" width="24" alt="Avatar of AminAlam"> AminAlam
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AminAlam">Copy rank badge</a><br/>
 			Amin Alam
 		</td>
 		<td>No Company</td>
@@ -5400,7 +5402,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sstokic-tgm">
 				<img src="https://avatars.githubusercontent.com/u/2853050?s=72&u=e6e97487aacc2c3de3af97e193f96accb8311201&v=4" width="24" alt="Avatar of sstokic-tgm"> sstokic-tgm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sstokic-tgm">Copy rank badge</a><br/>
 			Stefan Stokic
 		</td>
 		<td>No Company</td>
@@ -5413,7 +5415,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stefan2904">
 				<img src="https://avatars.githubusercontent.com/u/527767?s=72&v=4" width="24" alt="Avatar of stefan2904"> stefan2904
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stefan2904">Copy rank badge</a><br/>
 			Stefan
 		</td>
 		<td>@isec-tugraz, Graz University Of<br/>Technology<br/></td>
@@ -5426,7 +5428,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AhmedAbouelkher">
 				<img src="https://avatars.githubusercontent.com/u/56558577?s=72&u=8571293e313b9d095d4cf892765c9955975adb1a&v=4" width="24" alt="Avatar of AhmedAbouelkher"> AhmedAbouelkher
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AhmedAbouelkher">Copy rank badge</a><br/>
 			Ahmed Abouelkheir
 		</td>
 		<td>Fully Charged </td>
@@ -5439,7 +5441,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Lorti">
 				<img src="https://avatars.githubusercontent.com/u/2143782?s=72&v=4" width="24" alt="Avatar of Lorti"> Lorti
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Lorti">Copy rank badge</a><br/>
 			Manuel Timelthaler
 		</td>
 		<td>Tractive Gmbh </td>
@@ -5452,7 +5454,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thschue">
 				<img src="https://avatars.githubusercontent.com/u/38893055?s=72&u=357fd42612a637a68736f9493f0c38bebcb3369c&v=4" width="24" alt="Avatar of thschue"> thschue
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thschue">Copy rank badge</a><br/>
 			Thomas Schuetz
 		</td>
 		<td>Tsc Labs  </td>
@@ -5465,7 +5467,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michaelalang">
 				<img src="https://avatars.githubusercontent.com/u/94735640?s=72&u=dd95572db40b2caddf3eae5da436c577d3606fff&v=4" width="24" alt="Avatar of michaelalang"> michaelalang
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michaelalang">Copy rank badge</a><br/>
 			Michaela Lang
 		</td>
 		<td>Red Hat </td>
@@ -5478,7 +5480,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/triska">
 				<img src="https://avatars.githubusercontent.com/u/7482140?s=72&u=1c12cab97ce5f9c94063fee5239b21b5d6b06837&v=4" width="24" alt="Avatar of triska"> triska
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#triska">Copy rank badge</a><br/>
 			Markus Triska
 		</td>
 		<td>No Company</td>
@@ -5491,7 +5493,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/niksumeiko">
 				<img src="https://avatars.githubusercontent.com/u/175385?s=72&u=f3de35993f77f49dff217393b3fa8e8f079b2cd9&v=4" width="24" alt="Avatar of niksumeiko"> niksumeiko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#niksumeiko">Copy rank badge</a><br/>
 			Nik Sumeiko
 		</td>
 		<td>No Company</td>
@@ -5504,7 +5506,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dewey">
 				<img src="https://avatars.githubusercontent.com/u/790262?s=72&v=4" width="24" alt="Avatar of dewey"> dewey
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dewey">Copy rank badge</a><br/>
 			Philipp Defner
 		</td>
 		<td>@justwatchcom  </td>
@@ -5517,7 +5519,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/UnseenWizzard">
 				<img src="https://avatars.githubusercontent.com/u/7565400?s=72&u=963c340106298038e774b9c043b3c554747de031&v=4" width="24" alt="Avatar of UnseenWizzard"> UnseenWizzard
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#UnseenWizzard">Copy rank badge</a><br/>
 			Nico Riedmann
 		</td>
 		<td>Dynatrace </td>
@@ -5530,7 +5532,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/seppinho">
 				<img src="https://avatars.githubusercontent.com/u/1942824?s=72&u=62afcc7712cbfce06970be7f034f75b08ed6be2d&v=4" width="24" alt="Avatar of seppinho"> seppinho
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#seppinho">Copy rank badge</a><br/>
 			Sebastian Schönherr
 		</td>
 		<td>Medical University Of Innsbruck<br/></td>
@@ -5543,7 +5545,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexjc">
 				<img src="https://avatars.githubusercontent.com/u/445208?s=72&u=eece302d6827610b28bedc249640abc494476e23&v=4" width="24" alt="Avatar of alexjc"> alexjc
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexjc">Copy rank badge</a><br/>
 			Alex J. Champandard
 		</td>
 		<td>Creative.ai </td>
@@ -5556,7 +5558,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Geekgineer">
 				<img src="https://avatars.githubusercontent.com/u/16764177?s=72&u=b77f4fcc2345821d44ea35e81f86a6ac3dd9d2be&v=4" width="24" alt="Avatar of Geekgineer"> Geekgineer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Geekgineer">Copy rank badge</a><br/>
 			Abdalrahman Ibrahim
 		</td>
 		<td>Agilox </td>
@@ -5569,7 +5571,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/SabotageAndi">
 				<img src="https://avatars.githubusercontent.com/u/859801?s=72&u=e971eb2bf8dfebb0adfb9a1262b2b2937396fbb4&v=4" width="24" alt="Avatar of SabotageAndi"> SabotageAndi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#SabotageAndi">Copy rank badge</a><br/>
 			Andreas Willich
 		</td>
 		<td>No Company</td>
@@ -5582,7 +5584,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/eversinc33">
 				<img src="https://avatars.githubusercontent.com/u/51821028?s=72&u=5242b6f6906a4efe9b7e989e201aa0b75b6514b8&v=4" width="24" alt="Avatar of eversinc33"> eversinc33
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#eversinc33">Copy rank badge</a><br/>
 			eversinc33
 		</td>
 		<td>Check Point Research </td>
@@ -5595,7 +5597,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/codeforequity-at">
 				<img src="https://avatars.githubusercontent.com/u/26287439?s=72&v=4" width="24" alt="Avatar of codeforequity-at"> codeforequity-at
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#codeforequity-at">Copy rank badge</a><br/>
 			Florian Treml
 		</td>
 		<td>Cyara Botium </td>
@@ -5608,7 +5610,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bleeding182">
 				<img src="https://avatars.githubusercontent.com/u/5968329?s=72&v=4" width="24" alt="Avatar of bleeding182"> bleeding182
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bleeding182">Copy rank badge</a><br/>
 			David Medenjak
 		</td>
 		<td>@allaboutapps  </td>
@@ -5621,7 +5623,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TheFox">
 				<img src="https://avatars.githubusercontent.com/u/353709?s=72&u=cf28c3e182323503ba8ba2f2cdc46c5e153254a1&v=4" width="24" alt="Avatar of TheFox"> TheFox
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TheFox">Copy rank badge</a><br/>
 			Christian Mayer
 		</td>
 		<td>Fox21.at </td>
@@ -5634,7 +5636,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gsantner">
 				<img src="https://avatars.githubusercontent.com/u/6735650?s=72&u=f557ae88717c9bb4aa410a8d93dd546f192c470a&v=4" width="24" alt="Avatar of gsantner"> gsantner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gsantner">Copy rank badge</a><br/>
 			Gregor Santner
 		</td>
 		<td>No Company</td>
@@ -5647,7 +5649,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jenetics">
 				<img src="https://avatars.githubusercontent.com/u/1509203?s=72&u=fc40a5108a5c021ec61e23cc7221846f8cfee5e7&v=4" width="24" alt="Avatar of jenetics"> jenetics
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jenetics">Copy rank badge</a><br/>
 			Franz Wilhelmstötter
 		</td>
 		<td>No Company</td>
@@ -5660,7 +5662,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ttntm">
 				<img src="https://avatars.githubusercontent.com/u/41571384?s=72&u=5efaf8738b145909cbcf7dc14d9f534c968ebf73&v=4" width="24" alt="Avatar of ttntm"> ttntm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ttntm">Copy rank badge</a><br/>
 			Tom
 		</td>
 		<td>No Company</td>
@@ -5673,7 +5675,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sgratzl">
 				<img src="https://avatars.githubusercontent.com/u/4129778?s=72&u=1109023d2a6ff88899b8bf6491a6c3c177479274&v=4" width="24" alt="Avatar of sgratzl"> sgratzl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sgratzl">Copy rank badge</a><br/>
 			Samuel Gratzl
 		</td>
 		<td>No Company</td>
@@ -5686,7 +5688,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zoechi">
 				<img src="https://avatars.githubusercontent.com/u/405837?s=72&v=4" width="24" alt="Avatar of zoechi"> zoechi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zoechi">Copy rank badge</a><br/>
 			Günter Zöchbauer
 		</td>
 		<td>No Company</td>
@@ -5699,7 +5701,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexkowa">
 				<img src="https://avatars.githubusercontent.com/u/5180786?s=72&u=9c2d3612c331aa0be03a52d1eafd26557ab98ef7&v=4" width="24" alt="Avatar of alexkowa"> alexkowa
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexkowa">Copy rank badge</a><br/>
 			Alexander Kowarik
 		</td>
 		<td>@statistikat  </td>
@@ -5712,7 +5714,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/StfBauer">
 				<img src="https://avatars.githubusercontent.com/u/5503835?s=72&v=4" width="24" alt="Avatar of StfBauer"> StfBauer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#StfBauer">Copy rank badge</a><br/>
 			Stefan Bauer
 		</td>
 		<td>N8d </td>
@@ -5725,7 +5727,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/derkoe">
 				<img src="https://avatars.githubusercontent.com/u/123199?s=72&u=bd130e942f013ab40bc8d7eb26f372710b8f750d&v=4" width="24" alt="Avatar of derkoe"> derkoe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#derkoe">Copy rank badge</a><br/>
 			Christian Köberl
 		</td>
 		<td>Porsche Informatik @porscheinformatik </td>
@@ -5738,7 +5740,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nvaulin">
 				<img src="https://avatars.githubusercontent.com/u/76266535?s=72&u=da5be5a602a3950d6c450f1e0ad68811ad7b70fb&v=4" width="24" alt="Avatar of nvaulin"> nvaulin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nvaulin">Copy rank badge</a><br/>
 			Nikita Vaulin
 		</td>
 		<td>Meduni Wien </td>
@@ -5751,7 +5753,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/martin-martin">
 				<img src="https://avatars.githubusercontent.com/u/12371494?s=72&u=ade0bf6c16ed2313397019c7a5a9d0d8eedff245&v=4" width="24" alt="Avatar of martin-martin"> martin-martin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#martin-martin">Copy rank badge</a><br/>
 			Martin Breuss
 		</td>
 		<td>@realpython </td>
@@ -5764,7 +5766,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MrPaschenko">
 				<img src="https://avatars.githubusercontent.com/u/64316080?s=72&u=170ac03e562982a102d940aa7470056c665d819e&v=4" width="24" alt="Avatar of MrPaschenko"> MrPaschenko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MrPaschenko">Copy rank badge</a><br/>
 			Dmytro Pashchenko
 		</td>
 		<td>@sportradar </td>
@@ -5777,7 +5779,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ahirner">
 				<img src="https://avatars.githubusercontent.com/u/6055037?s=72&u=4be5ccaa4b6e9fb7ee69e58ca9eee6ee0839df84&v=4" width="24" alt="Avatar of ahirner"> ahirner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ahirner">Copy rank badge</a><br/>
 			Alexander Hirner
 		</td>
 		<td>@moonvision  </td>
@@ -5790,7 +5792,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pshaddel">
 				<img src="https://avatars.githubusercontent.com/u/43247296?s=72&u=ac3b5bb4bb9a14db8ec56b28cd3392113d83a7b5&v=4" width="24" alt="Avatar of pshaddel"> pshaddel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pshaddel">Copy rank badge</a><br/>
 			Poorshad Shaddel
 		</td>
 		<td>Red Bull Gmbh </td>
@@ -5803,7 +5805,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christophsturm">
 				<img src="https://avatars.githubusercontent.com/u/1999?s=72&u=b58bccc9b0910ac47608fa50373941ff18b53913&v=4" width="24" alt="Avatar of christophsturm"> christophsturm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christophsturm">Copy rank badge</a><br/>
 			Christoph Sturm
 		</td>
 		<td>No Company</td>
@@ -5816,7 +5818,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rfjakob">
 				<img src="https://avatars.githubusercontent.com/u/286847?s=72&u=cf6a86baad10977e1bb9dd67d98ae0521cc72826&v=4" width="24" alt="Avatar of rfjakob"> rfjakob
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rfjakob">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -5829,7 +5831,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Xpitfire">
 				<img src="https://avatars.githubusercontent.com/u/7037963?s=72&u=528dae73411553ca41cb470d602b9821207b557a&v=4" width="24" alt="Avatar of Xpitfire"> Xpitfire
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Xpitfire">Copy rank badge</a><br/>
 			Marius-Constantin Dinu
 		</td>
 		<td>Phd, Jku Lit Ai<br/>Lab<br/></td>
@@ -5842,7 +5844,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MauriceNino">
 				<img src="https://avatars.githubusercontent.com/u/18658092?s=72&u=4d54217dd386eb3b2aa52a9d0d2e70b0d0b26b32&v=4" width="24" alt="Avatar of MauriceNino"> MauriceNino
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MauriceNino">Copy rank badge</a><br/>
 			Mauz
 		</td>
 		<td>Teamviewer </td>
@@ -5855,7 +5857,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/roderickperez">
 				<img src="https://avatars.githubusercontent.com/u/9334399?s=72&v=4" width="24" alt="Avatar of roderickperez"> roderickperez
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#roderickperez">Copy rank badge</a><br/>
 			Roderick Perez
 		</td>
 		<td>Omv </td>
@@ -5868,7 +5870,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fr3ts0n">
 				<img src="https://avatars.githubusercontent.com/u/2822578?s=72&u=62270e3a813c067828f2fa9fca06e90f12224099&v=4" width="24" alt="Avatar of fr3ts0n"> fr3ts0n
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fr3ts0n">Copy rank badge</a><br/>
 			Erwin Scheuch-Heilig
 		</td>
 		<td>No Company</td>
@@ -5881,7 +5883,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Gbolahanomotosho">
 				<img src="https://avatars.githubusercontent.com/u/115882789?s=72&u=7fc7797302fe1b456a740159637cd01c58280f48&v=4" width="24" alt="Avatar of Gbolahanomotosho"> Gbolahanomotosho
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Gbolahanomotosho">Copy rank badge</a><br/>
 			Omotosho Gbolahan Hammed 
 		</td>
 		<td>Open To Work </td>
@@ -5894,7 +5896,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Ferdi265">
 				<img src="https://avatars.githubusercontent.com/u/4077106?s=72&u=d1208acacf4c9911929440716465f23b9702f7a6&v=4" width="24" alt="Avatar of Ferdi265"> Ferdi265
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Ferdi265">Copy rank badge</a><br/>
 			Ferdinand Bachmann
 		</td>
 		<td>No Company</td>
@@ -5907,7 +5909,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mgratzer">
 				<img src="https://avatars.githubusercontent.com/u/213965?s=72&u=a4e81f857fb59447022fffd4c5e1483d1d834c7c&v=4" width="24" alt="Avatar of mgratzer"> mgratzer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mgratzer">Copy rank badge</a><br/>
 			Martin Gratzer
 		</td>
 		<td>@meisterlabs @topminds </td>
@@ -5920,7 +5922,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/atong01">
 				<img src="https://avatars.githubusercontent.com/u/3826612?s=72&u=febb2b11041dd5be4f9ed6f11322ea0a982550ec&v=4" width="24" alt="Avatar of atong01"> atong01
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#atong01">Copy rank badge</a><br/>
 			Alexander Tong
 		</td>
 		<td>No Company</td>
@@ -5933,7 +5935,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/davidbrai">
 				<img src="https://avatars.githubusercontent.com/u/351026?s=72&u=24f452ed6d0258e45f9e749dc966c66bf8994be1&v=4" width="24" alt="Avatar of davidbrai"> davidbrai
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#davidbrai">Copy rank badge</a><br/>
 			David Brailovsky
 		</td>
 		<td>No Company</td>
@@ -5946,7 +5948,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tomLadder">
 				<img src="https://avatars.githubusercontent.com/u/20393156?s=72&u=d47f3421267c0a8d1238bf15fdb9f5804efc9cea&v=4" width="24" alt="Avatar of tomLadder"> tomLadder
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tomLadder">Copy rank badge</a><br/>
 			Thomas Leiter
 		</td>
 		<td>@fasky-software </td>
@@ -5959,7 +5961,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hasanhakkaev">
 				<img src="https://avatars.githubusercontent.com/u/14126525?s=72&u=1df7968f61f98a2d8c25391857457bcf4ed1e102&v=4" width="24" alt="Avatar of hasanhakkaev"> hasanhakkaev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hasanhakkaev">Copy rank badge</a><br/>
 			Hasan Hakkaev
 		</td>
 		<td>No Company</td>
@@ -5972,7 +5974,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/LFDM">
 				<img src="https://avatars.githubusercontent.com/u/2204549?s=72&u=aee598b03dc74150d2114255eb5aa79053e2a135&v=4" width="24" alt="Avatar of LFDM"> LFDM
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#LFDM">Copy rank badge</a><br/>
 			Gernot Höflechner
 		</td>
 		<td>No Company</td>
@@ -5985,7 +5987,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/KrauseFx">
 				<img src="https://avatars.githubusercontent.com/u/869950?s=72&u=835805be180f1c73288a55181478ee19226a2e1d&v=4" width="24" alt="Avatar of KrauseFx"> KrauseFx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#KrauseFx">Copy rank badge</a><br/>
 			Felix Krause
 		</td>
 		<td>No Company</td>
@@ -5998,7 +6000,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tillkamppeter">
 				<img src="https://avatars.githubusercontent.com/u/1244825?s=72&u=d2618dae4a2cf7e36e89cc88a8e96676621f47c1&v=4" width="24" alt="Avatar of tillkamppeter"> tillkamppeter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tillkamppeter">Copy rank badge</a><br/>
 			Till Kamppeter
 		</td>
 		<td>Openprinting </td>
@@ -6011,7 +6013,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dermotte">
 				<img src="https://avatars.githubusercontent.com/u/4958556?s=72&u=1a8fed881aaac4231632d348a71862f81f62f02e&v=4" width="24" alt="Avatar of dermotte"> dermotte
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dermotte">Copy rank badge</a><br/>
 			Mathias Lux
 		</td>
 		<td>University Of Klagenfurt </td>
@@ -6024,7 +6026,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/matuzo">
 				<img src="https://avatars.githubusercontent.com/u/1496761?s=72&u=d1fec451c71b7c63cfdf62b3d6e942d0776ea827&v=4" width="24" alt="Avatar of matuzo"> matuzo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#matuzo">Copy rank badge</a><br/>
 			Manuel Matuzovic
 		</td>
 		<td>No Company</td>
@@ -6037,7 +6039,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gekitz">
 				<img src="https://avatars.githubusercontent.com/u/298673?s=72&u=6d9ea97225823d29fbf044290b4ce9b6041d4d34&v=4" width="24" alt="Avatar of gekitz"> gekitz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gekitz">Copy rank badge</a><br/>
 			Georg Kitz
 		</td>
 		<td>No Company</td>
@@ -6050,7 +6052,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/busypeoples">
 				<img src="https://avatars.githubusercontent.com/u/718727?s=72&v=4" width="24" alt="Avatar of busypeoples"> busypeoples
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#busypeoples">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -6063,7 +6065,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TomTasche">
 				<img src="https://avatars.githubusercontent.com/u/128734?s=72&u=0a8e8ad73eed3390f04e9c65ce4b7d5dd59689b5&v=4" width="24" alt="Avatar of TomTasche"> TomTasche
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TomTasche">Copy rank badge</a><br/>
 			Thomas Taschauer
 		</td>
 		<td>@miraclapp </td>
@@ -6076,7 +6078,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mwallerb">
 				<img src="https://avatars.githubusercontent.com/u/22056626?s=72&u=6a09c45a20f454b118329b322ae8c6fc27376558&v=4" width="24" alt="Avatar of mwallerb"> mwallerb
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mwallerb">Copy rank badge</a><br/>
 			Markus Wallerberger
 		</td>
 		<td>Tu Wien </td>
@@ -6089,7 +6091,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/okonet">
 				<img src="https://avatars.githubusercontent.com/u/11071?s=72&u=f1bda11f7115d0ecd8bef915ae9e96c2fd2bf403&v=4" width="24" alt="Avatar of okonet"> okonet
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#okonet">Copy rank badge</a><br/>
 			Andrey Okonetchnikov
 		</td>
 		<td>@component-driven  </td>
@@ -6102,7 +6104,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hoebbelsB">
 				<img src="https://avatars.githubusercontent.com/u/4904455?s=72&u=d0c84e789616aa7755b731d562b71c86c9f45231&v=4" width="24" alt="Avatar of hoebbelsB"> hoebbelsB
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hoebbelsB">Copy rank badge</a><br/>
 			Julian Jandl
 		</td>
 		<td>@push-based </td>
@@ -6115,7 +6117,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mshea">
 				<img src="https://avatars.githubusercontent.com/u/736906?s=72&v=4" width="24" alt="Avatar of mshea"> mshea
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mshea">Copy rank badge</a><br/>
 			Michael E. Shea
 		</td>
 		<td>No Company</td>
@@ -6128,7 +6130,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/szabta89">
 				<img src="https://avatars.githubusercontent.com/u/1330202?s=72&u=00ecf8ef7698581106fa2cf2da0a369c4c0d4b5f&v=4" width="24" alt="Avatar of szabta89"> szabta89
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#szabta89">Copy rank badge</a><br/>
 			Tamás Szabó
 		</td>
 		<td>Github </td>
@@ -6141,7 +6143,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/damian0815">
 				<img src="https://avatars.githubusercontent.com/u/144366?s=72&v=4" width="24" alt="Avatar of damian0815"> damian0815
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#damian0815">Copy rank badge</a><br/>
 			Damian
 		</td>
 		<td>No Company</td>
@@ -6154,7 +6156,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/NeuralNine">
 				<img src="https://avatars.githubusercontent.com/u/49538132?s=72&u=fd4565509cc3e76ab53150acac9aee7feebd6779&v=4" width="24" alt="Avatar of NeuralNine"> NeuralNine
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#NeuralNine">Copy rank badge</a><br/>
 			NeuralNine
 		</td>
 		<td>Neuralnine </td>
@@ -6167,7 +6169,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/timeu">
 				<img src="https://avatars.githubusercontent.com/u/374296?s=72&v=4" width="24" alt="Avatar of timeu"> timeu
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#timeu">Copy rank badge</a><br/>
 			Ümit Seren
 		</td>
 		<td>Vienna Biocenter </td>
@@ -6180,7 +6182,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/iw4p">
 				<img src="https://avatars.githubusercontent.com/u/30632761?s=72&u=9ee030917a038ba5414bacd92e09d47006c8b942&v=4" width="24" alt="Avatar of iw4p"> iw4p
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#iw4p">Copy rank badge</a><br/>
 			Nima Akbarzadeh
 		</td>
 		<td>Chatlyn Gmbh </td>
@@ -6193,7 +6195,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wsdt">
 				<img src="https://avatars.githubusercontent.com/u/28724551?s=72&u=a7eff5071d62077aade5856ce92ba555e10872e4&v=4" width="24" alt="Avatar of wsdt"> wsdt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wsdt">Copy rank badge</a><br/>
 			Riedl Kevin, Bsc.
 		</td>
 		<td>@wavect.io </td>
@@ -6206,7 +6208,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HaasStefan">
 				<img src="https://avatars.githubusercontent.com/u/29503005?s=72&u=0dc8fb35d7c5098b1732280d08aff907bf66ee72&v=4" width="24" alt="Avatar of HaasStefan"> HaasStefan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HaasStefan">Copy rank badge</a><br/>
 			Stefan Haas
 		</td>
 		<td>No Company</td>
@@ -6219,7 +6221,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/decathorpe">
 				<img src="https://avatars.githubusercontent.com/u/12836693?s=72&u=0d6a1ef7253d17073a96cc7a07602dba379f6406&v=4" width="24" alt="Avatar of decathorpe"> decathorpe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#decathorpe">Copy rank badge</a><br/>
 			Fabio Valentini
 		</td>
 		<td>No Company</td>
@@ -6232,7 +6234,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/domdorn">
 				<img src="https://avatars.githubusercontent.com/u/100349?s=72&u=b45ac272b5a07857696a0c5bbd3e052a3d6e0941&v=4" width="24" alt="Avatar of domdorn"> domdorn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#domdorn">Copy rank badge</a><br/>
 			Dominik Dorn
 		</td>
 		<td>Dominik Dorn </td>
@@ -6245,7 +6247,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nicokaiser">
 				<img src="https://avatars.githubusercontent.com/u/238631?s=72&v=4" width="24" alt="Avatar of nicokaiser"> nicokaiser
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nicokaiser">Copy rank badge</a><br/>
 			Nico Kaiser
 		</td>
 		<td>No Company</td>
@@ -6258,7 +6260,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/irl-underscore">
 				<img src="https://avatars.githubusercontent.com/u/183915797?s=72&u=1ed83061100b7844cc5c2b8d86caa59474613481&v=4" width="24" alt="Avatar of irl-underscore"> irl-underscore
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#irl-underscore">Copy rank badge</a><br/>
 			irl_
 		</td>
 		<td>No Company</td>
@@ -6271,7 +6273,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexandersandberg">
 				<img src="https://avatars.githubusercontent.com/u/35671299?s=72&u=2f44069a09e1088091ef0cef4d410fbdbd5ad663&v=4" width="24" alt="Avatar of alexandersandberg"> alexandersandberg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexandersandberg">Copy rank badge</a><br/>
 			Alexander Sandberg
 		</td>
 		<td>No Company</td>
@@ -6284,7 +6286,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/josefglatz">
 				<img src="https://avatars.githubusercontent.com/u/2861556?s=72&u=5be01eb6d372d959432c37931b0ef6e2bd45e605&v=4" width="24" alt="Avatar of josefglatz"> josefglatz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#josefglatz">Copy rank badge</a><br/>
 			Josef Glatz
 		</td>
 		<td>@plan2net </td>
@@ -6297,7 +6299,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/timolins">
 				<img src="https://avatars.githubusercontent.com/u/1440854?s=72&u=5afb5bd85bf7f053ee75321afc5528a5d4651590&v=4" width="24" alt="Avatar of timolins"> timolins
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#timolins">Copy rank badge</a><br/>
 			Timo Lins
 		</td>
 		<td>@vercel </td>
@@ -6310,7 +6312,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/majodev">
 				<img src="https://avatars.githubusercontent.com/u/2149883?s=72&u=5b2e677a0b0669bc967e8728c4b08f1a36ed99c8&v=4" width="24" alt="Avatar of majodev"> majodev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#majodev">Copy rank badge</a><br/>
 			Mario Ranftl
 		</td>
 		<td>No Company</td>
@@ -6323,7 +6325,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/michmech">
 				<img src="https://avatars.githubusercontent.com/u/25390933?s=72&u=646f73edd2a1e31c6f9a7473799f9f9239021696&v=4" width="24" alt="Avatar of michmech"> michmech
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#michmech">Copy rank badge</a><br/>
 			Michal Měchura
 		</td>
 		<td>No Company</td>
@@ -6336,7 +6338,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/daschl">
 				<img src="https://avatars.githubusercontent.com/u/29086?s=72&u=ea13a3754bc3a3ef844192f3041ac9375104ad29&v=4" width="24" alt="Avatar of daschl"> daschl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#daschl">Copy rank badge</a><br/>
 			Michael Nitschinger
 		</td>
 		<td>No Company</td>
@@ -6349,7 +6351,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/aentinger">
 				<img src="https://avatars.githubusercontent.com/u/3931733?s=72&u=f96bcc337988b3e50655238f230518764ff00bfc&v=4" width="24" alt="Avatar of aentinger"> aentinger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#aentinger">Copy rank badge</a><br/>
 			Alexander Entinger
 		</td>
 		<td>Lxrobotics Gmbh </td>
@@ -6362,7 +6364,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/brusch">
 				<img src="https://avatars.githubusercontent.com/u/142037?s=72&v=4" width="24" alt="Avatar of brusch"> brusch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#brusch">Copy rank badge</a><br/>
 			Bernhard Rusch
 		</td>
 		<td>Valantic Cx Austria Gmbh<br/>|<br/>Pimcore<br/>Gmbh<br/></td>
@@ -6375,7 +6377,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danirukun">
 				<img src="https://avatars.githubusercontent.com/u/5202322?s=72&u=cf01a20eea2638ea945a3f4ed5cdf9b8383207f5&v=4" width="24" alt="Avatar of danirukun"> danirukun
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danirukun">Copy rank badge</a><br/>
 			danirukun
 		</td>
 		<td>Shironeko Digital </td>
@@ -6388,7 +6390,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/abdullin">
 				<img src="https://avatars.githubusercontent.com/u/504782?s=72&u=d98c7600c60006d6558cde1149973aacde472c25&v=4" width="24" alt="Avatar of abdullin"> abdullin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#abdullin">Copy rank badge</a><br/>
 			Rinat Abdullin
 		</td>
 		<td>@trustbit </td>
@@ -6401,7 +6403,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lukfor">
 				<img src="https://avatars.githubusercontent.com/u/210220?s=72&u=548256332af9e2ed3e9e21cdb1114d770eebbf06&v=4" width="24" alt="Avatar of lukfor"> lukfor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lukfor">Copy rank badge</a><br/>
 			Lukas Forer
 		</td>
 		<td>Genetic Epidemiology, Innsbruck Medical<br/>University<br/></td>
@@ -6414,7 +6416,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/christophrumpel">
 				<img src="https://avatars.githubusercontent.com/u/1394539?s=72&u=8bac815ca8357f0d8ae5efd9411b0feacd31ac04&v=4" width="24" alt="Avatar of christophrumpel"> christophrumpel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#christophrumpel">Copy rank badge</a><br/>
 			Christoph Rumpel
 		</td>
 		<td>No Company</td>
@@ -6427,7 +6429,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rsouza">
 				<img src="https://avatars.githubusercontent.com/u/604914?s=72&v=4" width="24" alt="Avatar of rsouza"> rsouza
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rsouza">Copy rank badge</a><br/>
 			Renato Rocha Souza
 		</td>
 		<td>Rbi | Wien Universität<br/>|<br/>Fgv<br/>|<br/>Ufmg<br/></td>
@@ -6440,7 +6442,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MayaRainer">
 				<img src="https://avatars.githubusercontent.com/u/19721695?s=72&u=7dbee835f033f275db03d92171b708af1a2452ff&v=4" width="24" alt="Avatar of MayaRainer"> MayaRainer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MayaRainer">Copy rank badge</a><br/>
 			Maya
 		</td>
 		<td>No Company</td>
@@ -6453,7 +6455,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/KingSora">
 				<img src="https://avatars.githubusercontent.com/u/12936317?s=72&u=98823cc102d97a4cf4779b51f5bc195ffc19b641&v=4" width="24" alt="Avatar of KingSora"> KingSora
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#KingSora">Copy rank badge</a><br/>
 			Rene Haas
 		</td>
 		<td>No Company</td>
@@ -6466,7 +6468,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Martin-Jung">
 				<img src="https://avatars.githubusercontent.com/u/3788377?s=72&u=8f4daeeeeed49c32a31dc04464a506f7fe58153d&v=4" width="24" alt="Avatar of Martin-Jung"> Martin-Jung
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Martin-Jung">Copy rank badge</a><br/>
 			Martin Jung
 		</td>
 		<td>@iiasa  </td>
@@ -6479,7 +6481,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mborko">
 				<img src="https://avatars.githubusercontent.com/u/2979427?s=72&v=4" width="24" alt="Avatar of mborko"> mborko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mborko">Copy rank badge</a><br/>
 			Michael Borko
 		</td>
 		<td>Systemmanufaktur E.u. </td>
@@ -6492,7 +6494,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tekrei">
 				<img src="https://avatars.githubusercontent.com/u/200193?s=72&v=4" width="24" alt="Avatar of tekrei"> tekrei
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tekrei">Copy rank badge</a><br/>
 			T. E. Kalaycı
 		</td>
 		<td>No Company</td>
@@ -6505,7 +6507,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stefankoegl">
 				<img src="https://avatars.githubusercontent.com/u/184196?s=72&u=190816edca96a765963a89ceaa87e9c0bb9a656e&v=4" width="24" alt="Avatar of stefankoegl"> stefankoegl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stefankoegl">Copy rank badge</a><br/>
 			Stefan Kögl
 		</td>
 		<td>No Company</td>
@@ -6518,7 +6520,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/obiltschnig">
 				<img src="https://avatars.githubusercontent.com/u/201635?s=72&u=52edb31a673b808f104aea92ac86133707c8e780&v=4" width="24" alt="Avatar of obiltschnig"> obiltschnig
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#obiltschnig">Copy rank badge</a><br/>
 			Günter Obiltschnig
 		</td>
 		<td>Applied Informatics Software Engineering<br/>Gmbh<br/></td>
@@ -6531,7 +6533,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/luigicapogrosso">
 				<img src="https://avatars.githubusercontent.com/u/18677063?s=72&u=65e81ef14b2c91898d19d5939ba2acb722c01da2&v=4" width="24" alt="Avatar of luigicapogrosso"> luigicapogrosso
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#luigicapogrosso">Copy rank badge</a><br/>
 			Luigi Capogrosso
 		</td>
 		<td> Interdisciplinary Transformation University<br/>Of<br/>Austria<br/>(it:u)<br/></td>
@@ -6544,7 +6546,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mozman">
 				<img src="https://avatars.githubusercontent.com/u/4230966?s=72&u=749a18ce40b29bce6f5999d2e533fbe2e6fa1491&v=4" width="24" alt="Avatar of mozman"> mozman
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mozman">Copy rank badge</a><br/>
 			Manfred Moitzi
 		</td>
 		<td>No Company</td>
@@ -6557,7 +6559,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jaylinski">
 				<img src="https://avatars.githubusercontent.com/u/1668766?s=72&v=4" width="24" alt="Avatar of jaylinski"> jaylinski
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jaylinski">Copy rank badge</a><br/>
 			Jay Linski
 		</td>
 		<td>No Company</td>
@@ -6570,7 +6572,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/saragholizadeh">
 				<img src="https://avatars.githubusercontent.com/u/78765024?s=72&u=893f32594dc0babc2bdd09dbed32cb85be77cfc2&v=4" width="24" alt="Avatar of saragholizadeh"> saragholizadeh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#saragholizadeh">Copy rank badge</a><br/>
 			Sara
 		</td>
 		<td>Efsta It Services Gmbh<br/></td>
@@ -6583,7 +6585,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/xai">
 				<img src="https://avatars.githubusercontent.com/u/1155551?s=72&u=5f7c5022d9b4cdf4dfc710ddf00451ef03c632ad&v=4" width="24" alt="Avatar of xai"> xai
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#xai">Copy rank badge</a><br/>
 			Olaf Lessenich
 		</td>
 		<td>@eclipsesource + @nm-wu (wu<br/>Vienna)<br/></td>
@@ -6596,7 +6598,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/flipace">
 				<img src="https://avatars.githubusercontent.com/u/953984?s=72&u=673e69e971c15bdbd691ca8d060c8fad43e1e94b&v=4" width="24" alt="Avatar of flipace"> flipace
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#flipace">Copy rank badge</a><br/>
 			Patrick Hübl-Neschkudla
 		</td>
 		<td>Ovos Media Gmbh </td>
@@ -6609,7 +6611,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cmoestl">
 				<img src="https://avatars.githubusercontent.com/u/14162616?s=72&u=61608ea9de0dd472e186e212536013ba061bd208&v=4" width="24" alt="Avatar of cmoestl"> cmoestl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cmoestl">Copy rank badge</a><br/>
 			Christian Möstl
 		</td>
 		<td>Austrian Space Weather Office,<br/>Geosphere<br/>Austria<br/></td>
@@ -6622,7 +6624,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/amartinz">
 				<img src="https://avatars.githubusercontent.com/u/2779871?s=72&v=4" width="24" alt="Avatar of amartinz"> amartinz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#amartinz">Copy rank badge</a><br/>
 			Alexander Martinz
 		</td>
 		<td>@shiftphones  </td>
@@ -6635,7 +6637,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/juanitoddd">
 				<img src="https://avatars.githubusercontent.com/u/633861?s=72&v=4" width="24" alt="Avatar of juanitoddd"> juanitoddd
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#juanitoddd">Copy rank badge</a><br/>
 			Juan David
 		</td>
 		<td>Https://23degrees.io </td>
@@ -6648,7 +6650,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jakobkogler">
 				<img src="https://avatars.githubusercontent.com/u/7143573?s=72&u=e0bc62958d00f128105358952ac722f9bd2079f9&v=4" width="24" alt="Avatar of jakobkogler"> jakobkogler
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jakobkogler">Copy rank badge</a><br/>
 			Jakob Kogler
 		</td>
 		<td>No Company</td>
@@ -6661,7 +6663,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/yuryalencar">
 				<img src="https://avatars.githubusercontent.com/u/19940344?s=72&u=2a5e7ebbda754862b876b68fd145a15165238ee2&v=4" width="24" alt="Avatar of yuryalencar"> yuryalencar
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#yuryalencar">Copy rank badge</a><br/>
 			Yury Alencar Lima
 		</td>
 		<td>Johannes Kepler Universität Linz<br/>(jku)<br/></td>
@@ -6674,7 +6676,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/daniel-eder">
 				<img src="https://avatars.githubusercontent.com/u/1525711?s=72&u=df57a89f8a362f5036fcc0e373e6a7859b515a6d&v=4" width="24" alt="Avatar of daniel-eder"> daniel-eder
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#daniel-eder">Copy rank badge</a><br/>
 			Daniel Eder
 		</td>
 		<td>@telekom </td>
@@ -6687,7 +6689,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gklambauer">
 				<img src="https://avatars.githubusercontent.com/u/842848?s=72&v=4" width="24" alt="Avatar of gklambauer"> gklambauer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gklambauer">Copy rank badge</a><br/>
 			G K
 		</td>
 		<td>Johannes Kepler University Linz<br/></td>
@@ -6700,7 +6702,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ChristofSchwarz">
 				<img src="https://avatars.githubusercontent.com/u/15999058?s=72&u=162014fea0747a1543eef470cb32997e6155f811&v=4" width="24" alt="Avatar of ChristofSchwarz"> ChristofSchwarz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ChristofSchwarz">Copy rank badge</a><br/>
 			Christof Schwarz
 		</td>
 		<td>Data/\bridge </td>
@@ -6713,7 +6715,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/xtools-at">
 				<img src="https://avatars.githubusercontent.com/u/9694059?s=72&u=e7e4aeff7f097d8957c4473c16120fe65b64f69b&v=4" width="24" alt="Avatar of xtools-at"> xtools-at
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#xtools-at">Copy rank badge</a><br/>
 			Colonel Panic
 		</td>
 		<td>@buildonbeam </td>
@@ -6726,7 +6728,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/r4pt0s">
 				<img src="https://avatars.githubusercontent.com/u/29685827?s=72&u=a16b05291c33b6094c8a6274888a5dd907d91b42&v=4" width="24" alt="Avatar of r4pt0s"> r4pt0s
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#r4pt0s">Copy rank badge</a><br/>
 			Wolfgang Kreminger
 		</td>
 		<td>No Company</td>
@@ -6739,7 +6741,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/grabnerandi">
 				<img src="https://avatars.githubusercontent.com/u/675886?s=72&u=d9b58217a6df1fbf1925ef32cb9c4cf6bb9d36fb&v=4" width="24" alt="Avatar of grabnerandi"> grabnerandi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#grabnerandi">Copy rank badge</a><br/>
 			Andreas Grabner
 		</td>
 		<td>@dynatrace  </td>
@@ -6752,7 +6754,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/weichsel">
 				<img src="https://avatars.githubusercontent.com/u/1577319?s=72&v=4" width="24" alt="Avatar of weichsel"> weichsel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#weichsel">Copy rank badge</a><br/>
 			Thomas Zoechling
 		</td>
 		<td>Peakstep </td>
@@ -6765,7 +6767,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/giulioz">
 				<img src="https://avatars.githubusercontent.com/u/1353142?s=72&u=76ac6fb48a745371b332cc32a4ab0b082b5131f1&v=4" width="24" alt="Avatar of giulioz"> giulioz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#giulioz">Copy rank badge</a><br/>
 			Giulio Zausa
 		</td>
 		<td>@buildwithflux </td>
@@ -6778,7 +6780,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/h4ckd0tm3">
 				<img src="https://avatars.githubusercontent.com/u/9267793?s=72&u=24e7de9c3bc45d8c1fad0ee1521fd78d3d4089f8&v=4" width="24" alt="Avatar of h4ckd0tm3"> h4ckd0tm3
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#h4ckd0tm3">Copy rank badge</a><br/>
 			Marcel Schnideritsch
 		</td>
 		<td>No Company</td>
@@ -6791,7 +6793,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tla">
 				<img src="https://avatars.githubusercontent.com/u/422052?s=72&u=3e1e5496460bccf5de7219a07c16e69458e85dc9&v=4" width="24" alt="Avatar of tla"> tla
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tla">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -6804,7 +6806,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DMezhenskyi">
 				<img src="https://avatars.githubusercontent.com/u/8568104?s=72&u=1dcef4325022f1ab4c70a72636e1f6845c5937fe&v=4" width="24" alt="Avatar of DMezhenskyi"> DMezhenskyi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DMezhenskyi">Copy rank badge</a><br/>
 			Dmytro Mezhenskyi
 		</td>
 		<td>Mezhenskyi Dmytro </td>
@@ -6817,7 +6819,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/istiyakamin">
 				<img src="https://avatars.githubusercontent.com/u/22401441?s=72&u=1f4278f878469c6b98d8bcb7eeba249b151774f1&v=4" width="24" alt="Avatar of istiyakamin"> istiyakamin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#istiyakamin">Copy rank badge</a><br/>
 			Istiyak Amin Santo
 		</td>
 		<td>Founder At Shaperk </td>
@@ -6830,7 +6832,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/d-ivashchuk">
 				<img src="https://avatars.githubusercontent.com/u/29632358?s=72&u=299599da9746b7f34500e46b58ba9d4d1f992708&v=4" width="24" alt="Avatar of d-ivashchuk"> d-ivashchuk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#d-ivashchuk">Copy rank badge</a><br/>
 			Dima Ivashchuk
 		</td>
 		<td>Lost Pixel </td>
@@ -6843,7 +6845,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/botic">
 				<img src="https://avatars.githubusercontent.com/u/193023?s=72&u=cc9c4ce7d771756e0b38d3687647aece09e9171a&v=4" width="24" alt="Avatar of botic"> botic
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#botic">Copy rank badge</a><br/>
 			Philipp Naderer-Puiu
 		</td>
 		<td>@orfon  </td>
@@ -6856,7 +6858,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TheLevti">
 				<img src="https://avatars.githubusercontent.com/u/7612582?s=72&v=4" width="24" alt="Avatar of TheLevti"> TheLevti
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TheLevti">Copy rank badge</a><br/>
 			Petr Levtonov
 		</td>
 		<td>@kiefer-tek @poor-plebs </td>
@@ -6869,7 +6871,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mkalten">
 				<img src="https://avatars.githubusercontent.com/u/115223?s=72&v=4" width="24" alt="Avatar of mkalten"> mkalten
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mkalten">Copy rank badge</a><br/>
 			Martin Kaltenbrunner
 		</td>
 		<td>University Of Art And<br/>Design<br/></td>
@@ -6882,7 +6884,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/enyo">
 				<img src="https://avatars.githubusercontent.com/u/133277?s=72&u=5675a5f3cf49446bc3954e73fabdb4d8b43e6c85&v=4" width="24" alt="Avatar of enyo"> enyo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#enyo">Copy rank badge</a><br/>
 			Mat Simon
 		</td>
 		<td>No Company</td>
@@ -6895,7 +6897,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PeterSurda">
 				<img src="https://avatars.githubusercontent.com/u/3815204?s=72&v=4" width="24" alt="Avatar of PeterSurda"> PeterSurda
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PeterSurda">Copy rank badge</a><br/>
 			Peter Šurda
 		</td>
 		<td>No Company</td>
@@ -6908,7 +6910,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jozef">
 				<img src="https://avatars.githubusercontent.com/u/53290?s=72&u=8f3cbda65a7fff7bf661b85678b75dd65df096c5&v=4" width="24" alt="Avatar of jozef"> jozef
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jozef">Copy rank badge</a><br/>
 			Jozef Kutej
 		</td>
 		<td>@meon  </td>
@@ -6921,7 +6923,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rladstaetter">
 				<img src="https://avatars.githubusercontent.com/u/119250?s=72&u=aeca45c68a738c9905eadef5b41c4a23136fdaeb&v=4" width="24" alt="Avatar of rladstaetter"> rladstaetter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rladstaetter">Copy rank badge</a><br/>
 			Robert Ladstätter
 		</td>
 		<td>Nextsense </td>
@@ -6934,7 +6936,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Fausi89">
 				<img src="https://avatars.githubusercontent.com/u/17365219?s=72&u=c12b3fefeceeef8d6b8ac0b85cf66bce3d5b1d83&v=4" width="24" alt="Avatar of Fausi89"> Fausi89
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Fausi89">Copy rank badge</a><br/>
 			0x0FM
 		</td>
 		<td>No Company</td>
@@ -6947,7 +6949,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MSch">
 				<img src="https://avatars.githubusercontent.com/u/7475?s=72&v=4" width="24" alt="Avatar of MSch"> MSch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MSch">Copy rank badge</a><br/>
 			Martin Schürrer
 		</td>
 		<td>Pspdfkit </td>
@@ -6960,7 +6962,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/moritzschaefer">
 				<img src="https://avatars.githubusercontent.com/u/2714540?s=72&v=4" width="24" alt="Avatar of moritzschaefer"> moritzschaefer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#moritzschaefer">Copy rank badge</a><br/>
 			Moritz
 		</td>
 		<td>Cemm </td>
@@ -6973,7 +6975,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/guybrush">
 				<img src="https://avatars.githubusercontent.com/u/306324?s=72&u=a260de74b1551289a13c7b3dccec4f73a4951052&v=4" width="24" alt="Avatar of guybrush"> guybrush
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#guybrush">Copy rank badge</a><br/>
 			Patrick
 		</td>
 		<td>No Company</td>
@@ -6986,7 +6988,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/seeekr">
 				<img src="https://avatars.githubusercontent.com/u/302886?s=72&v=4" width="24" alt="Avatar of seeekr"> seeekr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#seeekr">Copy rank badge</a><br/>
 			Denis Andrejew
 		</td>
 		<td>Productioneer.io </td>
@@ -6999,7 +7001,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/luastoned">
 				<img src="https://avatars.githubusercontent.com/u/173158?s=72&v=4" width="24" alt="Avatar of luastoned"> luastoned
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#luastoned">Copy rank badge</a><br/>
 			Gregor Steiner
 		</td>
 		<td>No Company</td>
@@ -7012,7 +7014,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tpoechtrager">
 				<img src="https://avatars.githubusercontent.com/u/2461348?s=72&v=4" width="24" alt="Avatar of tpoechtrager"> tpoechtrager
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tpoechtrager">Copy rank badge</a><br/>
 			Thomas Pöchtrager
 		</td>
 		<td>@combeenation </td>
@@ -7025,7 +7027,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/korridor">
 				<img src="https://avatars.githubusercontent.com/u/26689068?s=72&u=d84216cb692c44a733a1b022c3bef41c971320fd&v=4" width="24" alt="Avatar of korridor"> korridor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#korridor">Copy rank badge</a><br/>
 			Constantin Graf
 		</td>
 		<td>No Company</td>
@@ -7038,7 +7040,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mraaroncruz">
 				<img src="https://avatars.githubusercontent.com/u/175984?s=72&v=4" width="24" alt="Avatar of mraaroncruz"> mraaroncruz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mraaroncruz">Copy rank badge</a><br/>
 			Aaron Cruz
 		</td>
 		<td>Square Bracket Eu </td>
@@ -7051,7 +7053,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ionutbalosin">
 				<img src="https://avatars.githubusercontent.com/u/42312997?s=72&u=44c1fb367e8facc7b0e83994cc3d414c704ad4b5&v=4" width="24" alt="Avatar of ionutbalosin"> ionutbalosin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ionutbalosin">Copy rank badge</a><br/>
 			Ionut Balosin
 		</td>
 		<td>Www.ionutbalosin.com </td>
@@ -7064,7 +7066,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/llchrisll">
 				<img src="https://avatars.githubusercontent.com/u/5730576?s=72&u=28644642cdcf7eacb8874682b14399cd418a4e90&v=4" width="24" alt="Avatar of llchrisll"> llchrisll
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#llchrisll">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -7077,7 +7079,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rahra">
 				<img src="https://avatars.githubusercontent.com/u/4337999?s=72&v=4" width="24" alt="Avatar of rahra"> rahra
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rahra">Copy rank badge</a><br/>
 			Bernhard R. Fischer
 		</td>
 		<td>No Company</td>
@@ -7090,7 +7092,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mpfarrho">
 				<img src="https://avatars.githubusercontent.com/u/20541173?s=72&u=fe23bc934d864b845d72696cbde50abad25b0536&v=4" width="24" alt="Avatar of mpfarrho"> mpfarrho
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mpfarrho">Copy rank badge</a><br/>
 			Michael Pfarrhofer
 		</td>
 		<td>Wu Vienna </td>
@@ -7103,7 +7105,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cwe1ss">
 				<img src="https://avatars.githubusercontent.com/u/4581460?s=72&v=4" width="24" alt="Avatar of cwe1ss"> cwe1ss
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cwe1ss">Copy rank badge</a><br/>
 			Christian W
 		</td>
 		<td>No Company</td>
@@ -7116,7 +7118,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PiMaker">
 				<img src="https://avatars.githubusercontent.com/u/10796630?s=72&u=9ffb6ae07e54d94e05c34c6d6a6120d4be469633&v=4" width="24" alt="Avatar of PiMaker"> PiMaker
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PiMaker">Copy rank badge</a><br/>
 			pi
 		</td>
 		<td>No Company</td>
@@ -7129,7 +7131,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/m6w6">
 				<img src="https://avatars.githubusercontent.com/u/1265282?s=72&v=4" width="24" alt="Avatar of m6w6"> m6w6
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#m6w6">Copy rank badge</a><br/>
 			Michael Wallner
 		</td>
 		<td>Smugmug, Inc. </td>
@@ -7142,7 +7144,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sadraiiali">
 				<img src="https://avatars.githubusercontent.com/u/23504332?s=72&u=19b1db0f9940e3142611cf59ee00d78bd90192d1&v=4" width="24" alt="Avatar of sadraiiali"> sadraiiali
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sadraiiali">Copy rank badge</a><br/>
 			Alireza Sadraii
 		</td>
 		<td>No Company</td>
@@ -7155,7 +7157,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DanielRudrich">
 				<img src="https://avatars.githubusercontent.com/u/34940933?s=72&u=148a188be0ee8009205a96a1c64a2365b48da6ea&v=4" width="24" alt="Avatar of DanielRudrich"> DanielRudrich
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DanielRudrich">Copy rank badge</a><br/>
 			Daniel Rudrich
 		</td>
 		<td>@atmokyaudio And Institute Of<br/>Electronic<br/>Music<br/>And<br/>Acoustics,<br/>Graz<br/></td>
@@ -7168,7 +7170,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/W4RH4WK">
 				<img src="https://avatars.githubusercontent.com/u/328798?s=72&u=cdb35da51a36ccaa2efb3e3ff662d8b4b7884c31&v=4" width="24" alt="Avatar of W4RH4WK"> W4RH4WK
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#W4RH4WK">Copy rank badge</a><br/>
 			Alex Hirsch
 		</td>
 		<td>@ph3at  </td>
@@ -7181,7 +7183,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/merge">
 				<img src="https://avatars.githubusercontent.com/u/503356?s=72&u=410cb77583504a30ce0a9aaa051401a3469997ec&v=4" width="24" alt="Avatar of merge"> merge
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#merge">Copy rank badge</a><br/>
 			Martin Kepplinger-Novakovic
 		</td>
 		<td>No Company</td>
@@ -7194,7 +7196,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bjelline">
 				<img src="https://avatars.githubusercontent.com/u/36773?s=72&u=1e444c5a4b113de83318d6eba289e17772608ff6&v=4" width="24" alt="Avatar of bjelline"> bjelline
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bjelline">Copy rank badge</a><br/>
 			Brigitte Jellinek
 		</td>
 		<td>Fh Salzburg - University<br/>Of<br/>Applied<br/>Science<br/></td>
@@ -7207,7 +7209,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/shan-shaji">
 				<img src="https://avatars.githubusercontent.com/u/42430941?s=72&u=df7fd6363a551223f39a7e66b2f7d70b39c54127&v=4" width="24" alt="Avatar of shan-shaji"> shan-shaji
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#shan-shaji">Copy rank badge</a><br/>
 			Shan Shaji
 		</td>
 		<td>@proxmox </td>
@@ -7220,7 +7222,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thp">
 				<img src="https://avatars.githubusercontent.com/u/135241?s=72&u=568ba42b79d889b7e3fa46fa59b3c2d7d494d290&v=4" width="24" alt="Avatar of thp"> thp
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thp">Copy rank badge</a><br/>
 			Thomas Perl
 		</td>
 		<td>Thomas Perl </td>
@@ -7233,7 +7235,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/luto">
 				<img src="https://avatars.githubusercontent.com/u/2158203?s=72&u=82c4e88470c797a803866966412a7333ac17cb4f&v=4" width="24" alt="Avatar of luto"> luto
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#luto">Copy rank badge</a><br/>
 			luto
 		</td>
 		<td>No Company</td>
@@ -7246,7 +7248,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/4ad">
 				<img src="https://avatars.githubusercontent.com/u/1331747?s=72&u=f05f115851e9ee976235dd9ac606eb67830b606c&v=4" width="24" alt="Avatar of 4ad"> 4ad
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#4ad">Copy rank badge</a><br/>
 			Aram Hăvărneanu
 		</td>
 		<td>No Company</td>
@@ -7259,7 +7261,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gebi">
 				<img src="https://avatars.githubusercontent.com/u/659?s=72&u=b8f4909d82bf97e43a4ee020493a47e876db0974&v=4" width="24" alt="Avatar of gebi"> gebi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gebi">Copy rank badge</a><br/>
 			Michael Gebetsroither
 		</td>
 		<td>@mgit-at  </td>
@@ -7272,7 +7274,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/philippnormann">
 				<img src="https://avatars.githubusercontent.com/u/2767025?s=72&v=4" width="24" alt="Avatar of philippnormann"> philippnormann
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#philippnormann">Copy rank badge</a><br/>
 			Philipp Normann
 		</td>
 		<td>Tu Wien </td>
@@ -7285,7 +7287,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bettysteger">
 				<img src="https://avatars.githubusercontent.com/u/244475?s=72&v=4" width="24" alt="Avatar of bettysteger"> bettysteger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bettysteger">Copy rank badge</a><br/>
 			Betty Steger
 		</td>
 		<td>@hundertelf  </td>
@@ -7298,7 +7300,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hamidrezanorouzi">
 				<img src="https://avatars.githubusercontent.com/u/72734524?s=72&u=587a577824b52f8ac6da7613b186847890ebf43e&v=4" width="24" alt="Avatar of hamidrezanorouzi"> hamidrezanorouzi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hamidrezanorouzi">Copy rank badge</a><br/>
 			Hamidreza Norouzi
 		</td>
 		<td>Amirkabir University Of Technology<br/></td>
@@ -7311,7 +7313,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/m1k1o">
 				<img src="https://avatars.githubusercontent.com/u/7534274?s=72&u=4e7d61e109f1b8419af30c9de5daec6c9d585a6f&v=4" width="24" alt="Avatar of m1k1o"> m1k1o
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#m1k1o">Copy rank badge</a><br/>
 			Miroslav Šedivý
 		</td>
 		<td>No Company</td>
@@ -7324,7 +7326,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/KailinTong">
 				<img src="https://avatars.githubusercontent.com/u/39188064?s=72&u=32f5e0576096a30f98763e84a07dff82315c8ce6&v=4" width="24" alt="Avatar of KailinTong"> KailinTong
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#KailinTong">Copy rank badge</a><br/>
 			Kailin Tong
 		</td>
 		<td>Virtual Vehicle Research Gmbh<br/></td>
@@ -7337,7 +7339,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/0xFEEDC0DE64">
 				<img src="https://avatars.githubusercontent.com/u/10342708?s=72&u=f3fde325ed3b407857078a812256bf4d9b2f6046&v=4" width="24" alt="Avatar of 0xFEEDC0DE64"> 0xFEEDC0DE64
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#0xFEEDC0DE64">Copy rank badge</a><br/>
 			Daniel Brunner
 		</td>
 		<td>No Company</td>
@@ -7350,7 +7352,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/natterstefan">
 				<img src="https://avatars.githubusercontent.com/u/1043668?s=72&u=01f5c0293f216f87d2c6c947f9b5ee6ae4386bb5&v=4" width="24" alt="Avatar of natterstefan"> natterstefan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#natterstefan">Copy rank badge</a><br/>
 			Stefan Natter
 		</td>
 		<td>@silentsolutionsdigi </td>
@@ -7363,7 +7365,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Evizero">
 				<img src="https://avatars.githubusercontent.com/u/10854026?s=72&u=0bc94b8c903cae98b1011b13c121fc861ae37cab&v=4" width="24" alt="Avatar of Evizero"> Evizero
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Evizero">Copy rank badge</a><br/>
 			Christof
 		</td>
 		<td>No Company</td>
@@ -7376,7 +7378,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/laktak">
 				<img src="https://avatars.githubusercontent.com/u/959858?s=72&u=3cf465e8f9bba9e5ccd35f643c080b3f8a36ad40&v=4" width="24" alt="Avatar of laktak"> laktak
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#laktak">Copy rank badge</a><br/>
 			Christian Zangl
 		</td>
 		<td>No Company</td>
@@ -7389,7 +7391,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/taherfattahi">
 				<img src="https://avatars.githubusercontent.com/u/14248281?s=72&u=fe0347fc5c3360270559edf1135634d156ca4991&v=4" width="24" alt="Avatar of taherfattahi"> taherfattahi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#taherfattahi">Copy rank badge</a><br/>
 			Taher Fattahi Tabalvandan
 		</td>
 		<td>Anton Paar Gmbh </td>
@@ -7402,7 +7404,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mschnetzer">
 				<img src="https://avatars.githubusercontent.com/u/19822664?s=72&u=c621c164f3a0bf9de79cb75f92fb45582fcc9c9e&v=4" width="24" alt="Avatar of mschnetzer"> mschnetzer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mschnetzer">Copy rank badge</a><br/>
 			Matthias Schnetzer
 		</td>
 		<td>Ak Wien, Wu Wien<br/></td>
@@ -7415,7 +7417,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/creolis">
 				<img src="https://avatars.githubusercontent.com/u/1753505?s=72&u=5ab178de548d2c3086ca852cc3f716281548f10a&v=4" width="24" alt="Avatar of creolis"> creolis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#creolis">Copy rank badge</a><br/>
 			/)/) -- Daniel Haslinger
 		</td>
 		<td>University Of Applied Sciences<br/>Sankt<br/>Poelten<br/></td>
@@ -7428,7 +7430,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gitmachtl">
 				<img src="https://avatars.githubusercontent.com/u/47434720?s=72&u=3d72a0af81d5a7b334de684b2847977bf8859c15&v=4" width="24" alt="Avatar of gitmachtl"> gitmachtl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gitmachtl">Copy rank badge</a><br/>
 			Martin Lang
 		</td>
 		<td>Atada </td>
@@ -7441,7 +7443,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/anlumo">
 				<img src="https://avatars.githubusercontent.com/u/644763?s=72&u=350639544ead25bb2c31a2a019420604d2d94b44&v=4" width="24" alt="Avatar of anlumo"> anlumo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#anlumo">Copy rank badge</a><br/>
 			Andreas Monitzer
 		</td>
 		<td>@slint-ui </td>
@@ -7454,7 +7456,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/moalsayed95">
 				<img src="https://avatars.githubusercontent.com/u/99589005?s=72&u=e9dcd6a317d68eb05b9cc2ec126abb5850377ee1&v=4" width="24" alt="Avatar of moalsayed95"> moalsayed95
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#moalsayed95">Copy rank badge</a><br/>
 			Mohamad Al Sayed
 		</td>
 		<td>Microsoft </td>
@@ -7467,7 +7469,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/KoKuToru">
 				<img src="https://avatars.githubusercontent.com/u/1866790?s=72&u=53342ce81d39cf5f903da4e64a9d4becb045bd26&v=4" width="24" alt="Avatar of KoKuToru"> KoKuToru
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#KoKuToru">Copy rank badge</a><br/>
 			Luca Béla Palkovics
 		</td>
 		<td>No Company</td>
@@ -7480,7 +7482,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/them-es">
 				<img src="https://avatars.githubusercontent.com/u/10208534?s=72&u=655493cab8a75d6ac5d6a4024d15f3880e1b838c&v=4" width="24" alt="Avatar of them-es"> them-es
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#them-es">Copy rank badge</a><br/>
 			them.es
 		</td>
 		<td>No Company</td>
@@ -7493,7 +7495,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kuchaale">
 				<img src="https://avatars.githubusercontent.com/u/6815953?s=72&u=e05cc15f4dd0d0f3d728150cfead1e9169eed575&v=4" width="24" alt="Avatar of kuchaale"> kuchaale
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kuchaale">Copy rank badge</a><br/>
 			Ales Kuchar
 		</td>
 		<td>No Company</td>
@@ -7506,7 +7508,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/otsch">
 				<img src="https://avatars.githubusercontent.com/u/4062813?s=72&u=385f388d7fd4c828f93845ec8c16407a7f4065d4&v=4" width="24" alt="Avatar of otsch"> otsch
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#otsch">Copy rank badge</a><br/>
 			otsch
 		</td>
 		<td>@crwlrsoft  </td>
@@ -7519,7 +7521,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rluba">
 				<img src="https://avatars.githubusercontent.com/u/4600573?s=72&u=8e1f57de5c8cc75c644552e8178d7f4ffa07605d&v=4" width="24" alt="Avatar of rluba"> rluba
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rluba">Copy rank badge</a><br/>
 			Raphael Luba
 		</td>
 		<td>No Company</td>
@@ -7532,7 +7534,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/markusschanta">
 				<img src="https://avatars.githubusercontent.com/u/254488?s=72&v=4" width="24" alt="Avatar of markusschanta"> markusschanta
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#markusschanta">Copy rank badge</a><br/>
 			Markus Schanta
 		</td>
 		<td>No Company</td>
@@ -7545,7 +7547,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/domm">
 				<img src="https://avatars.githubusercontent.com/u/44145?s=72&v=4" width="24" alt="Avatar of domm"> domm
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#domm">Copy rank badge</a><br/>
 			Thomas Klausner
 		</td>
 		<td>Plix </td>
@@ -7558,7 +7560,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cedced19">
 				<img src="https://avatars.githubusercontent.com/u/5300939?s=72&u=2a4fb1aabf614ac10ed4a0601c9afb071b7f0168&v=4" width="24" alt="Avatar of cedced19"> cedced19
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cedced19">Copy rank badge</a><br/>
 			Cédric JUNG
 		</td>
 		<td>Tu Wien - Ait<br/></td>
@@ -7571,7 +7573,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ACoolioDude">
 				<img src="https://avatars.githubusercontent.com/u/126715034?s=72&u=40c1e0e6aa1eee99441266e242f2d7fc56e51ec6&v=4" width="24" alt="Avatar of ACoolioDude"> ACoolioDude
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ACoolioDude">Copy rank badge</a><br/>
 			Stefan
 		</td>
 		<td>Null </td>
@@ -7584,7 +7586,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/apacha">
 				<img src="https://avatars.githubusercontent.com/u/594497?s=72&v=4" width="24" alt="Avatar of apacha"> apacha
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#apacha">Copy rank badge</a><br/>
 			Alexander Pacha
 		</td>
 		<td>Canva, Tu Wien </td>
@@ -7597,7 +7599,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jclehner">
 				<img src="https://avatars.githubusercontent.com/u/1275866?s=72&u=3b12585f0c0b9bf6fee10d750899e26c4c47d6fd&v=4" width="24" alt="Avatar of jclehner"> jclehner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jclehner">Copy rank badge</a><br/>
 			Joseph C. Lehner
 		</td>
 		<td>No Company</td>
@@ -7610,7 +7612,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/georgd">
 				<img src="https://avatars.githubusercontent.com/u/214002?s=72&v=4" width="24" alt="Avatar of georgd"> georgd
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#georgd">Copy rank badge</a><br/>
 			Georg Duffner
 		</td>
 		<td>Wu Vienna University Of<br/>Economics<br/>And<br/>Business<br/></td>
@@ -7623,7 +7625,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sgoeschl">
 				<img src="https://avatars.githubusercontent.com/u/204576?s=72&u=04efeb2ecb7800f19c0e67590a3ada88d57b1469&v=4" width="24" alt="Avatar of sgoeschl"> sgoeschl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sgoeschl">Copy rank badge</a><br/>
 			Siegfried Goeschl
 		</td>
 		<td>Asciifish </td>
@@ -7636,7 +7638,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/boxysean">
 				<img src="https://avatars.githubusercontent.com/u/574003?s=72&u=0cfceb37988016a23c22676bf834febe40a926bc&v=4" width="24" alt="Avatar of boxysean"> boxysean
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#boxysean">Copy rank badge</a><br/>
 			Sean McIntyre
 		</td>
 		<td>@dbt-labs  </td>
@@ -7649,7 +7651,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rinukkusu">
 				<img src="https://avatars.githubusercontent.com/u/804848?s=72&u=7d11510253664e6e60f77ee7c62eefdeeb05d937&v=4" width="24" alt="Avatar of rinukkusu"> rinukkusu
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rinukkusu">Copy rank badge</a><br/>
 			Max Riegler
 		</td>
 		<td>@guidnew </td>
@@ -7662,7 +7664,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mikegr">
 				<img src="https://avatars.githubusercontent.com/u/47275?s=72&v=4" width="24" alt="Avatar of mikegr"> mikegr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mikegr">Copy rank badge</a><br/>
 			Michael Greifeneder
 		</td>
 		<td>@beeonegmbh  </td>
@@ -7675,7 +7677,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/OliverLeitner">
 				<img src="https://avatars.githubusercontent.com/u/2881385?s=72&u=e93fa51838da44ca70d1b3f85a7b75f4df65d688&v=4" width="24" alt="Avatar of OliverLeitner"> OliverLeitner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#OliverLeitner">Copy rank badge</a><br/>
 			Oliver Leitner
 		</td>
 		<td>- </td>
@@ -7688,7 +7690,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stanuwu">
 				<img src="https://avatars.githubusercontent.com/u/77831846?s=72&u=2de2fbfda525cca4f042354b75fe61a4c175b70a&v=4" width="24" alt="Avatar of stanuwu"> stanuwu
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stanuwu">Copy rank badge</a><br/>
 			stan
 		</td>
 		<td>No Company</td>
@@ -7701,7 +7703,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dukesrg">
 				<img src="https://avatars.githubusercontent.com/u/5592157?s=72&u=7bbed14ac658c8d2e996d0729d892a2df942d80a&v=4" width="24" alt="Avatar of dukesrg"> dukesrg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dukesrg">Copy rank badge</a><br/>
 			Oleg Burdaev
 		</td>
 		<td>No Company</td>
@@ -7714,7 +7716,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TannerGabriel">
 				<img src="https://avatars.githubusercontent.com/u/40315960?s=72&u=a79553b875837de58067f0d0ffdfbf7b740f4836&v=4" width="24" alt="Avatar of TannerGabriel"> TannerGabriel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TannerGabriel">Copy rank badge</a><br/>
 			TannerGabriel
 		</td>
 		<td>No Company</td>
@@ -7727,7 +7729,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bkolobara">
 				<img src="https://avatars.githubusercontent.com/u/593393?s=72&u=ae8417196cb6e80821519f22cf6127f1a8e142dc&v=4" width="24" alt="Avatar of bkolobara"> bkolobara
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bkolobara">Copy rank badge</a><br/>
 			Bernard Kolobara
 		</td>
 		<td>No Company</td>
@@ -7740,7 +7742,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/metakermit">
 				<img src="https://avatars.githubusercontent.com/u/1818628?s=72&v=4" width="24" alt="Avatar of metakermit"> metakermit
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#metakermit">Copy rank badge</a><br/>
 			Dražen Lučanin
 		</td>
 		<td>@punkrockdev  </td>
@@ -7753,7 +7755,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/f0k">
 				<img src="https://avatars.githubusercontent.com/u/629706?s=72&v=4" width="24" alt="Avatar of f0k"> f0k
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#f0k">Copy rank badge</a><br/>
 			Jan Schlüter
 		</td>
 		<td>Johannes Kepler University Linz<br/></td>
@@ -7766,7 +7768,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MacLemon">
 				<img src="https://avatars.githubusercontent.com/u/90635?s=72&u=a8190a9297b411d867575990aac794116a68f717&v=4" width="24" alt="Avatar of MacLemon"> MacLemon
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MacLemon">Copy rank badge</a><br/>
 			Pepi Zawodsky
 		</td>
 		<td>Maclemon </td>
@@ -7779,7 +7781,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manuelsc">
 				<img src="https://avatars.githubusercontent.com/u/5877862?s=72&u=532d8173d2cdc4a0c7c890721094f6a1201e2279&v=4" width="24" alt="Avatar of manuelsc"> manuelsc
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manuelsc">Copy rank badge</a><br/>
 			Manuel Caspari
 		</td>
 		<td>Bitfly Gmbh </td>
@@ -7792,7 +7794,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/adokhugi">
 				<img src="https://avatars.githubusercontent.com/u/49327712?s=72&u=7ae79b3f49cf80447471881adea6371cb76c800a&v=4" width="24" alt="Avatar of adokhugi"> adokhugi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#adokhugi">Copy rank badge</a><br/>
 			Claus Volko
 		</td>
 		<td>No Company</td>
@@ -7805,7 +7807,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thomasfr">
 				<img src="https://avatars.githubusercontent.com/u/287432?s=72&u=a01d5d6ea266156ee1fd27ab66c5f334fb23b99d&v=4" width="24" alt="Avatar of thomasfr"> thomasfr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thomasfr">Copy rank badge</a><br/>
 			Thomas Fritz
 		</td>
 		<td>Eversports </td>
@@ -7818,7 +7820,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/feychou">
 				<img src="https://avatars.githubusercontent.com/u/1609297?s=72&u=48f2511743aeab68db69f76b13fa7207236571f0&v=4" width="24" alt="Avatar of feychou"> feychou
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#feychou">Copy rank badge</a><br/>
 			Fey
 		</td>
 		<td>No Company</td>
@@ -7831,7 +7833,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HimbeersaftLP">
 				<img src="https://avatars.githubusercontent.com/u/16354747?s=72&u=bcdb860f9554cee8ea64e75bf30441eac7656f0f&v=4" width="24" alt="Avatar of HimbeersaftLP"> HimbeersaftLP
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HimbeersaftLP">Copy rank badge</a><br/>
 			Himbeer
 		</td>
 		<td>@kinecttovr @boxofdevs </td>
@@ -7844,7 +7846,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexedwards">
 				<img src="https://avatars.githubusercontent.com/u/228149?s=72&u=08c964b31d6e706005ec4716a9e896392383f099&v=4" width="24" alt="Avatar of alexedwards"> alexedwards
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexedwards">Copy rank badge</a><br/>
 			Alex Edwards
 		</td>
 		<td>No Company</td>
@@ -7857,7 +7859,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kommen">
 				<img src="https://avatars.githubusercontent.com/u/258?s=72&v=4" width="24" alt="Avatar of kommen"> kommen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kommen">Copy rank badge</a><br/>
 			Dieter Komendera
 		</td>
 		<td>Abloom </td>
@@ -7870,7 +7872,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Oberon00">
 				<img src="https://avatars.githubusercontent.com/u/849039?s=72&u=b16e68bb27eba39f6969b3bc5db1651a84d8d9c0&v=4" width="24" alt="Avatar of Oberon00"> Oberon00
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Oberon00">Copy rank badge</a><br/>
 			Christian Neumüller
 		</td>
 		<td>@dynatrace  </td>
@@ -7883,7 +7885,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Yepoleb">
 				<img src="https://avatars.githubusercontent.com/u/5777580?s=72&u=bb4ea22984ba3c642b1fb6bc409c0cb4ea79bd63&v=4" width="24" alt="Avatar of Yepoleb"> Yepoleb
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Yepoleb">Copy rank badge</a><br/>
 			Gabriel Huber
 		</td>
 		<td>No Company</td>
@@ -7896,7 +7898,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bolonio">
 				<img src="https://avatars.githubusercontent.com/u/1288407?s=72&u=e1213d78080eddf0d40c239c931aa833a4ca1418&v=4" width="24" alt="Avatar of bolonio"> bolonio
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bolonio">Copy rank badge</a><br/>
 			Adrián Bolonio
 		</td>
 		<td>@kununu </td>
@@ -7909,7 +7911,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/leecher1337">
 				<img src="https://avatars.githubusercontent.com/u/6495842?s=72&u=d467d78ec373d683c749d697b4266c135647018f&v=4" width="24" alt="Avatar of leecher1337"> leecher1337
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#leecher1337">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -7922,7 +7924,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rohitt-gupta">
 				<img src="https://avatars.githubusercontent.com/u/81370462?s=72&u=21596468d34ef5ec646c9de900785fc7c5ded69f&v=4" width="24" alt="Avatar of rohitt-gupta"> rohitt-gupta
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rohitt-gupta">Copy rank badge</a><br/>
 			Rohit Gupta
 		</td>
 		<td>No Company</td>
@@ -7935,7 +7937,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/vroland">
 				<img src="https://avatars.githubusercontent.com/u/5757380?s=72&v=4" width="24" alt="Avatar of vroland"> vroland
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#vroland">Copy rank badge</a><br/>
 			Valentin Roland
 		</td>
 		<td>Meltwater </td>
@@ -7948,7 +7950,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chirimoya">
 				<img src="https://avatars.githubusercontent.com/u/627313?s=72&u=9b8e851f771aa6dae7882feb04381f3e1962b4dc&v=4" width="24" alt="Avatar of chirimoya"> chirimoya
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chirimoya">Copy rank badge</a><br/>
 			Thomas Schedler
 		</td>
 		<td>Sulu Gmbh </td>
@@ -7961,7 +7963,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rwachtler">
 				<img src="https://avatars.githubusercontent.com/u/7475150?s=72&u=9f3eaa897c21ea4562a652706ff33b049b17a19a&v=4" width="24" alt="Avatar of rwachtler"> rwachtler
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rwachtler">Copy rank badge</a><br/>
 			Ramiz Wachtler
 		</td>
 		<td>No Company</td>
@@ -7974,7 +7976,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/McKay42">
 				<img src="https://avatars.githubusercontent.com/u/16856443?s=72&u=aca59320ba73f50fd2dbd875de06bed8e8f8c8ac&v=4" width="24" alt="Avatar of McKay42"> McKay42
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#McKay42">Copy rank badge</a><br/>
 			Pascal G.
 		</td>
 		<td>No Company</td>
@@ -7987,7 +7989,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dariosanfilippo">
 				<img src="https://avatars.githubusercontent.com/u/30258280?s=72&u=1ac203efd731aad89dcdf619b6840a56cdd9a134&v=4" width="24" alt="Avatar of dariosanfilippo"> dariosanfilippo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dariosanfilippo">Copy rank badge</a><br/>
 			Dario Sanfilippo
 		</td>
 		<td>No Company</td>
@@ -8000,7 +8002,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/phiilu">
 				<img src="https://avatars.githubusercontent.com/u/8149519?s=72&u=596aa2bbd83d73adbc35c048cb09f500c1791673&v=4" width="24" alt="Avatar of phiilu"> phiilu
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#phiilu">Copy rank badge</a><br/>
 			Florian Kapfenberger
 		</td>
 		<td>@untis.at </td>
@@ -8013,7 +8015,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/brutella">
 				<img src="https://avatars.githubusercontent.com/u/125641?s=72&u=52676378674aa678d4cafa641f033a9ebbb1851d&v=4" width="24" alt="Avatar of brutella"> brutella
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#brutella">Copy rank badge</a><br/>
 			Matthias
 		</td>
 		<td>Matthias Hochgatterer </td>
@@ -8026,7 +8028,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/norpol">
 				<img src="https://avatars.githubusercontent.com/u/2230917?s=72&u=08f565de125f55464051b7d84d88e09fa4ac29dd&v=4" width="24" alt="Avatar of norpol"> norpol
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#norpol">Copy rank badge</a><br/>
 			Phileas Lebada
 		</td>
 		<td>Hire Me </td>
@@ -8039,7 +8041,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/JanaLasser">
 				<img src="https://avatars.githubusercontent.com/u/10850109?s=72&u=c2d96748f46394542d453e08bbb5213c992a102c&v=4" width="24" alt="Avatar of JanaLasser"> JanaLasser
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#JanaLasser">Copy rank badge</a><br/>
 			Jana Lasser
 		</td>
 		<td>University Of Graz </td>
@@ -8052,7 +8054,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zewa666">
 				<img src="https://avatars.githubusercontent.com/u/2861414?s=72&u=e08cb45f3af5abef19b3e26ea194ab4c79412e4d&v=4" width="24" alt="Avatar of zewa666"> zewa666
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zewa666">Copy rank badge</a><br/>
 			Vildan Softic
 		</td>
 		<td>E1 Business Solutions Gmbh<br/></td>
@@ -8065,7 +8067,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/f-rakete">
 				<img src="https://avatars.githubusercontent.com/u/69428398?s=72&u=20890c514c754d9ab27112f10add2b9fc9ccdd35&v=4" width="24" alt="Avatar of f-rakete"> f-rakete
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#f-rakete">Copy rank badge</a><br/>
 			Florian Rakete
 		</td>
 		<td>Rakete Mentoring </td>
@@ -8078,7 +8080,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/admineral">
 				<img src="https://avatars.githubusercontent.com/u/50579369?s=72&u=5a058c2da2e96a10b0551cc115f63ef76bb1df18&v=4" width="24" alt="Avatar of admineral"> admineral
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#admineral">Copy rank badge</a><br/>
 			Elias
 		</td>
 		<td>No Company</td>
@@ -8091,7 +8093,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/unused">
 				<img src="https://avatars.githubusercontent.com/u/59397?s=72&v=4" width="24" alt="Avatar of unused"> unused
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#unused">Copy rank badge</a><br/>
 			Christoph Lipautz
 		</td>
 		<td>No Company</td>
@@ -8104,7 +8106,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/aleho">
 				<img src="https://avatars.githubusercontent.com/u/138721?s=72&u=89a9cabd6c26220ff302233f9baf7dd9aa6e9031&v=4" width="24" alt="Avatar of aleho"> aleho
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#aleho">Copy rank badge</a><br/>
 			Alexander Hofbauer
 		</td>
 		<td>@fixeditforyou  </td>
@@ -8117,7 +8119,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/agrippa1994">
 				<img src="https://avatars.githubusercontent.com/u/3396655?s=72&v=4" width="24" alt="Avatar of agrippa1994"> agrippa1994
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#agrippa1994">Copy rank badge</a><br/>
 			Manuel Leitold
 		</td>
 		<td>Dccs Gmbh </td>
@@ -8130,7 +8132,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PeterTheOne">
 				<img src="https://avatars.githubusercontent.com/u/666289?s=72&v=4" width="24" alt="Avatar of PeterTheOne"> PeterTheOne
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PeterTheOne">Copy rank badge</a><br/>
 			Peter Grassberger
 		</td>
 		<td>No Company</td>
@@ -8143,7 +8145,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/p3k">
 				<img src="https://avatars.githubusercontent.com/u/16631?s=72&v=4" width="24" alt="Avatar of p3k"> p3k
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#p3k">Copy rank badge</a><br/>
 			Tobi Schäfer
 		</td>
 		<td>P3k Organisation </td>
@@ -8156,7 +8158,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rozita-hasani">
 				<img src="https://avatars.githubusercontent.com/u/106513953?s=72&u=3211c09924c13115b6c3830b6aca6b82c89a1753&v=4" width="24" alt="Avatar of rozita-hasani"> rozita-hasani
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rozita-hasani">Copy rank badge</a><br/>
 			Rozita Hasani
 		</td>
 		<td>No Company</td>
@@ -8169,7 +8171,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Nikolaj-K">
 				<img src="https://avatars.githubusercontent.com/u/27020510?s=72&u=82eaa0df851cb049f87b6d16faf908a2bcc78430&v=4" width="24" alt="Avatar of Nikolaj-K"> Nikolaj-K
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Nikolaj-K">Copy rank badge</a><br/>
 			Nikolaj Kuntner
 		</td>
 		<td>Dlr Germany, Ist Austria,<br/>Infineon,<br/>...<br/></td>
@@ -8182,7 +8184,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dominikschubert">
 				<img src="https://avatars.githubusercontent.com/u/620817?s=72&u=0e48b132fa7161091ce5809c584b63b0619d317a&v=4" width="24" alt="Avatar of dominikschubert"> dominikschubert
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dominikschubert">Copy rank badge</a><br/>
 			Dominik Schubert
 		</td>
 		<td>@localstack  </td>
@@ -8195,7 +8197,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mihaibujanca">
 				<img src="https://avatars.githubusercontent.com/u/3803777?s=72&u=b07ea3824b7f4c8f55c5247c324ebe8a8dea40c0&v=4" width="24" alt="Avatar of mihaibujanca"> mihaibujanca
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mihaibujanca">Copy rank badge</a><br/>
 			Mihai Bujanca
 		</td>
 		<td>Qualcomm Xr Labs </td>
@@ -8208,7 +8210,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fjp">
 				<img src="https://avatars.githubusercontent.com/u/1286618?s=72&u=3ca18fc280d3b52f327808cd83d85a412393f411&v=4" width="24" alt="Avatar of fjp"> fjp
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fjp">Copy rank badge</a><br/>
 			Franz
 		</td>
 		<td>@hexagon-geo-surv </td>
@@ -8221,7 +8223,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/yasirali0">
 				<img src="https://avatars.githubusercontent.com/u/57907845?s=72&u=c3c563f4cc9c3999da922f3a44e17217aecbe9e0&v=4" width="24" alt="Avatar of yasirali0"> yasirali0
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#yasirali0">Copy rank badge</a><br/>
 			Yasir Ali
 		</td>
 		<td>Silicon Austria Labs </td>
@@ -8234,7 +8236,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/maxwen">
 				<img src="https://avatars.githubusercontent.com/u/2037264?s=72&v=4" width="24" alt="Avatar of maxwen"> maxwen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#maxwen">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -8247,7 +8249,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/TomK32">
 				<img src="https://avatars.githubusercontent.com/u/3527?s=72&u=ddef57bbb2350edcc2ebb9a32de3f422152689a6&v=4" width="24" alt="Avatar of TomK32"> TomK32
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#TomK32">Copy rank badge</a><br/>
 			Thomas R. Koll
 		</td>
 		<td>No Company</td>
@@ -8260,7 +8262,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tonka3000">
 				<img src="https://avatars.githubusercontent.com/u/3163807?s=72&u=9653ac2f0ff11c0172d3cd4f2c49d68791000883&v=4" width="24" alt="Avatar of tonka3000"> tonka3000
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tonka3000">Copy rank badge</a><br/>
 			Michael
 		</td>
 		<td>No Company</td>
@@ -8273,7 +8275,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dklesev">
 				<img src="https://avatars.githubusercontent.com/u/6021382?s=72&u=4a3a5ee78e4281b5ad4607eb5a656fae65f12c18&v=4" width="24" alt="Avatar of dklesev"> dklesev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dklesev">Copy rank badge</a><br/>
 			Dimitrij Klesev
 		</td>
 		<td>Whizus Gmbh </td>
@@ -8286,7 +8288,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/saeiddrv">
 				<img src="https://avatars.githubusercontent.com/u/8974976?s=72&u=3793d3e50c94a68f3f85f2cec80abaddf1ce817f&v=4" width="24" alt="Avatar of saeiddrv"> saeiddrv
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#saeiddrv">Copy rank badge</a><br/>
 			Saeid Darvish
 		</td>
 		<td>No Company</td>
@@ -8299,7 +8301,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/machinekoder">
 				<img src="https://avatars.githubusercontent.com/u/1467368?s=72&u=780a501dd1e9772b7a68eab9abf815b5b7726554&v=4" width="24" alt="Avatar of machinekoder"> machinekoder
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#machinekoder">Copy rank badge</a><br/>
 			Alexander Poss
 		</td>
 		<td>@machinekodercompany </td>
@@ -8312,7 +8314,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/imsingh">
 				<img src="https://avatars.githubusercontent.com/u/2650146?s=72&u=93d06c958a889170ff8e21f2f148f74893bdd262&v=4" width="24" alt="Avatar of imsingh"> imsingh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#imsingh">Copy rank badge</a><br/>
 			Indermohan Singh
 		</td>
 		<td>Inders.in </td>
@@ -8325,7 +8327,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Rlxfly">
 				<img src="https://avatars.githubusercontent.com/u/87053694?s=72&u=f3d9b746d0621ec78f580579aba86aad70d93e06&v=4" width="24" alt="Avatar of Rlxfly"> Rlxfly
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Rlxfly">Copy rank badge</a><br/>
 			Re7Pntx
 		</td>
 		<td></whatsappcode> </td>
@@ -8338,7 +8340,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DavidRutten">
 				<img src="https://avatars.githubusercontent.com/u/518311?s=72&v=4" width="24" alt="Avatar of DavidRutten"> DavidRutten
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DavidRutten">Copy rank badge</a><br/>
 			David Rutten
 		</td>
 		<td>Robert Mcneel & Associates<br/></td>
@@ -8351,7 +8353,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/codebryo">
 				<img src="https://avatars.githubusercontent.com/u/1887455?s=72&u=eee169f9f80ca8b711b8333687f3576fa89a1807&v=4" width="24" alt="Avatar of codebryo"> codebryo
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#codebryo">Copy rank badge</a><br/>
 			Roman 🦥  Kuba
 		</td>
 		<td>Swat.io </td>
@@ -8364,7 +8366,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hhaji">
 				<img src="https://avatars.githubusercontent.com/u/30705197?s=72&u=058ceea2b4dcd8554c2abcb1a1ef16e1c334491b&v=4" width="24" alt="Avatar of hhaji"> hhaji
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hhaji">Copy rank badge</a><br/>
 			Hossein Hajiabolhassan
 		</td>
 		<td>Medizinische Universität Graz </td>
@@ -8377,7 +8379,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/horstjens">
 				<img src="https://avatars.githubusercontent.com/u/137853?s=72&u=76631ec5522d8b7f1da3a3d5e6dec200f5e80c40&v=4" width="24" alt="Avatar of horstjens"> horstjens
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#horstjens">Copy rank badge</a><br/>
 			Horst JENS
 		</td>
 		<td>Spielend-programmier </td>
@@ -8390,7 +8392,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nirmalrizal">
 				<img src="https://avatars.githubusercontent.com/u/20009612?s=72&u=a801fdcfaa2ca003f5d3e19d93ab8cebef430b3b&v=4" width="24" alt="Avatar of nirmalrizal"> nirmalrizal
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nirmalrizal">Copy rank badge</a><br/>
 			Nirmal Rijal
 		</td>
 		<td>Checkyeti Gmbh </td>
@@ -8403,7 +8405,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/artikrh">
 				<img src="https://avatars.githubusercontent.com/u/38540757?s=72&u=39e587fd169cf3d7c1c5635e60fda7549b8c7fd1&v=4" width="24" alt="Avatar of artikrh"> artikrh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#artikrh">Copy rank badge</a><br/>
 			Arti Karahoda
 		</td>
 		<td>Raiffeisen Bank International Ag<br/></td>
@@ -8416,7 +8418,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/marko-knoebl">
 				<img src="https://avatars.githubusercontent.com/u/1405319?s=72&v=4" width="24" alt="Avatar of marko-knoebl"> marko-knoebl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#marko-knoebl">Copy rank badge</a><br/>
 			Marko Knöbl
 		</td>
 		<td>No Company</td>
@@ -8429,7 +8431,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zimmski">
 				<img src="https://avatars.githubusercontent.com/u/1847950?s=72&u=10e7d222a039b35664746ec579fe2e4a0c2f5b6f&v=4" width="24" alt="Avatar of zimmski"> zimmski
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zimmski">Copy rank badge</a><br/>
 			Markus Zimmermann
 		</td>
 		<td>Symflower </td>
@@ -8442,7 +8444,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Flohack74">
 				<img src="https://avatars.githubusercontent.com/u/16186470?s=72&u=7658c8bb4b90e5a771240c68b73d596351c5b660&v=4" width="24" alt="Avatar of Flohack74"> Flohack74
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Flohack74">Copy rank badge</a><br/>
 			Flo Lee
 		</td>
 		<td>No Company</td>
@@ -8455,7 +8457,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cbx">
 				<img src="https://avatars.githubusercontent.com/u/1265?s=72&v=4" width="24" alt="Avatar of cbx"> cbx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cbx">Copy rank badge</a><br/>
 			Clemens
 		</td>
 		<td>No Company</td>
@@ -8468,7 +8470,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Empiree">
 				<img src="https://avatars.githubusercontent.com/u/60399216?s=72&u=1fa137980aa948828cc578d50a51790bd17f4a4f&v=4" width="24" alt="Avatar of Empiree"> Empiree
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Empiree">Copy rank badge</a><br/>
 			Oleg Dubovoi
 		</td>
 		<td>No Company</td>
@@ -8481,7 +8483,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/CHH">
 				<img src="https://avatars.githubusercontent.com/u/16783?s=72&v=4" width="24" alt="Avatar of CHH"> CHH
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#CHH">Copy rank badge</a><br/>
 			Christoph Hochstrasser
 		</td>
 		<td>@gizmocraftcom  </td>
@@ -8494,7 +8496,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mdbloice">
 				<img src="https://avatars.githubusercontent.com/u/16042756?s=72&u=8c96e732c94f37cd79f6e0c0c626bdee39402c5b&v=4" width="24" alt="Avatar of mdbloice"> mdbloice
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mdbloice">Copy rank badge</a><br/>
 			Marcus D. Bloice
 		</td>
 		<td>Medical University Graz </td>
@@ -8507,7 +8509,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jdjuan">
 				<img src="https://avatars.githubusercontent.com/u/3171900?s=72&u=cc1089bffd0741191b8e16bf97e0dcf8357cebe4&v=4" width="24" alt="Avatar of jdjuan"> jdjuan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jdjuan">Copy rank badge</a><br/>
 			Juan Herrera
 		</td>
 		<td>No Company</td>
@@ -8520,7 +8522,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Black-Seraph">
 				<img src="https://avatars.githubusercontent.com/u/34379814?s=72&v=4" width="24" alt="Avatar of Black-Seraph"> Black-Seraph
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Black-Seraph">Copy rank badge</a><br/>
 			Black-Seraph
 		</td>
 		<td>No Company</td>
@@ -8533,7 +8535,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PeterStrick">
 				<img src="https://avatars.githubusercontent.com/u/60312421?s=72&u=77eb9fcd69a13bc86d4c25dad63bc49ebbe2b405&v=4" width="24" alt="Avatar of PeterStrick"> PeterStrick
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PeterStrick">Copy rank badge</a><br/>
 			Peter Strick
 		</td>
 		<td>No Company</td>
@@ -8546,7 +8548,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kescherCode">
 				<img src="https://avatars.githubusercontent.com/u/23276523?s=72&u=c0ab273f776622727d96500d19cb9a661c4e48eb&v=4" width="24" alt="Avatar of kescherCode"> kescherCode
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kescherCode">Copy rank badge</a><br/>
 			Jeremy Kescher
 		</td>
 		<td>@aschauer-team </td>
@@ -8559,7 +8561,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/internetztube">
 				<img src="https://avatars.githubusercontent.com/u/6382364?s=72&u=25aae3dbb919fd6c33b67f0fd87afdafea32799f&v=4" width="24" alt="Avatar of internetztube"> internetztube
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#internetztube">Copy rank badge</a><br/>
 			Frederic Köberl
 		</td>
 		<td>@dynatrace </td>
@@ -8572,7 +8574,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PrimaryFeather">
 				<img src="https://avatars.githubusercontent.com/u/547347?s=72&u=f22bd43ab9891e5a2923d79f9de675339466541d&v=4" width="24" alt="Avatar of PrimaryFeather"> PrimaryFeather
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PrimaryFeather">Copy rank badge</a><br/>
 			Daniel Sperl
 		</td>
 		<td>Gamua </td>
@@ -8585,7 +8587,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tosh">
 				<img src="https://avatars.githubusercontent.com/u/14825?s=72&u=7ae891a36d8cc53c81758678b789e2bcd761343a&v=4" width="24" alt="Avatar of tosh"> tosh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tosh">Copy rank badge</a><br/>
 			Thomas Schranz
 		</td>
 		<td>No Company</td>
@@ -8598,7 +8600,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nuernbergerA">
 				<img src="https://avatars.githubusercontent.com/u/13331388?s=72&v=4" width="24" alt="Avatar of nuernbergerA"> nuernbergerA
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nuernbergerA">Copy rank badge</a><br/>
 			Adrian Nürnberger
 		</td>
 		<td>Nuernberger.me </td>
@@ -8611,7 +8613,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kelas">
 				<img src="https://avatars.githubusercontent.com/u/1530846?s=72&v=4" width="24" alt="Avatar of kelas"> kelas
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kelas">Copy rank badge</a><br/>
 			/dev/kelas
 		</td>
 		<td>Kparc </td>
@@ -8624,7 +8626,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DominikGuzei">
 				<img src="https://avatars.githubusercontent.com/u/172414?s=72&u=e1702193064c7fe984b01b768989ef4a6a815bcb&v=4" width="24" alt="Avatar of DominikGuzei"> DominikGuzei
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DominikGuzei">Copy rank badge</a><br/>
 			Dominik Guzei
 		</td>
 		<td>Dominik Guzei </td>
@@ -8637,7 +8639,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/marcopixel">
 				<img src="https://avatars.githubusercontent.com/u/3743025?s=72&u=87383a69e16c61b66e70531361c3bc338899e393&v=4" width="24" alt="Avatar of marcopixel"> marcopixel
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#marcopixel">Copy rank badge</a><br/>
 			Marco Vockner
 		</td>
 		<td>Conecto Gmbh </td>
@@ -8650,7 +8652,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dervondenbergen">
 				<img src="https://avatars.githubusercontent.com/u/2054024?s=72&u=fd1af7c9039ac014605304bd19dc4e80d64d5dcd&v=4" width="24" alt="Avatar of dervondenbergen"> dervondenbergen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dervondenbergen">Copy rank badge</a><br/>
 			Felix De Montis
 		</td>
 		<td>@orfon </td>
@@ -8663,7 +8665,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/oberhamsi">
 				<img src="https://avatars.githubusercontent.com/u/53384?s=72&v=4" width="24" alt="Avatar of oberhamsi"> oberhamsi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#oberhamsi">Copy rank badge</a><br/>
 			Simon Oberhammer
 		</td>
 		<td>No Company</td>
@@ -8676,7 +8678,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/githubharald">
 				<img src="https://avatars.githubusercontent.com/u/15148095?s=72&u=cb923fc76fb07506e4cc4c723d56c8de5674f38f&v=4" width="24" alt="Avatar of githubharald"> githubharald
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#githubharald">Copy rank badge</a><br/>
 			Harald Scheidl
 		</td>
 		<td>No Company</td>
@@ -8689,7 +8691,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ahyield">
 				<img src="https://avatars.githubusercontent.com/u/4132009?s=72&u=6b7cbe20480b843d860b75cb40bfe16eed08230d&v=4" width="24" alt="Avatar of ahyield"> ahyield
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ahyield">Copy rank badge</a><br/>
 			Ahmed
 		</td>
 		<td>@resend </td>
@@ -8702,7 +8704,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/axkibe">
 				<img src="https://avatars.githubusercontent.com/u/495407?s=72&v=4" width="24" alt="Avatar of axkibe"> axkibe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#axkibe">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -8715,7 +8717,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/andreasklinger">
 				<img src="https://avatars.githubusercontent.com/u/245833?s=72&u=5c9e3c14973c39f70c980621da061a71572a984b&v=4" width="24" alt="Avatar of andreasklinger"> andreasklinger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#andreasklinger">Copy rank badge</a><br/>
 			Andreas Klinger
 		</td>
 		<td>Product Hunt </td>
@@ -8728,7 +8730,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Skinz3">
 				<img src="https://avatars.githubusercontent.com/u/13202544?s=72&u=99e89ea77ef9ea11e2d3efd53bc5234a28d1f990&v=4" width="24" alt="Avatar of Skinz3"> Skinz3
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Skinz3">Copy rank badge</a><br/>
 			Marius Lumbroso
 		</td>
 		<td>Ivory </td>
@@ -8741,7 +8743,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Kaljurand">
 				<img src="https://avatars.githubusercontent.com/u/490600?s=72&v=4" width="24" alt="Avatar of Kaljurand"> Kaljurand
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Kaljurand">Copy rank badge</a><br/>
 			Kaarel Kaljurand
 		</td>
 		<td>No Company</td>
@@ -8754,7 +8756,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/davidmann4">
 				<img src="https://avatars.githubusercontent.com/u/1736570?s=72&u=c4e4e280e9b6702d4ce7dda795c9492c01ed664e&v=4" width="24" alt="Avatar of davidmann4"> davidmann4
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#davidmann4">Copy rank badge</a><br/>
 			David Mann
 		</td>
 		<td>No Company</td>
@@ -8767,7 +8769,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/smakhtin">
 				<img src="https://avatars.githubusercontent.com/u/271810?s=72&u=9f5e7f78735dd7ab804a8585041132477d411cf3&v=4" width="24" alt="Avatar of smakhtin"> smakhtin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#smakhtin">Copy rank badge</a><br/>
 			Vadim Smakhtin
 		</td>
 		<td>@sovereign-nature </td>
@@ -8780,7 +8782,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cinemast">
 				<img src="https://avatars.githubusercontent.com/u/973231?s=72&u=5264da16a40645dd2f546aa0654eccfc9236e9ed&v=4" width="24" alt="Avatar of cinemast"> cinemast
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cinemast">Copy rank badge</a><br/>
 			Peter Spiess-Knafl
 		</td>
 		<td>No Company</td>
@@ -8793,7 +8795,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fosfrancesco">
 				<img src="https://avatars.githubusercontent.com/u/22941644?s=72&u=ddd943acd5b87902162fe45267acfe6d656146dd&v=4" width="24" alt="Avatar of fosfrancesco"> fosfrancesco
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fosfrancesco">Copy rank badge</a><br/>
 			Francesco Foscarin
 		</td>
 		<td>@moises-ai </td>
@@ -8806,7 +8808,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ennioVisco">
 				<img src="https://avatars.githubusercontent.com/u/740025?s=72&u=a700d45d85063eebd0248547c37b850d8baf174d&v=4" width="24" alt="Avatar of ennioVisco"> ennioVisco
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ennioVisco">Copy rank badge</a><br/>
 			Ennio Visconti
 		</td>
 		<td>@trust-cps-group  </td>
@@ -8819,7 +8821,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lukepistrol">
 				<img src="https://avatars.githubusercontent.com/u/9460130?s=72&u=1d7ee222a380799ab42bfe9a51ecafaa24ff43dc&v=4" width="24" alt="Avatar of lukepistrol"> lukepistrol
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lukepistrol">Copy rank badge</a><br/>
 			Lukas Pistrol
 		</td>
 		<td>No Company</td>
@@ -8832,7 +8834,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/henon">
 				<img src="https://avatars.githubusercontent.com/u/44090?s=72&v=4" width="24" alt="Avatar of henon"> henon
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#henon">Copy rank badge</a><br/>
 			Meinrad Recheis
 		</td>
 		<td>Eqqon </td>
@@ -8845,7 +8847,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/adlk">
 				<img src="https://avatars.githubusercontent.com/u/3265004?s=72&u=919cfcb1fc4c53ec4ad0b39151712a10e333ded2&v=4" width="24" alt="Avatar of adlk"> adlk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#adlk">Copy rank badge</a><br/>
 			Stefan Malzner
 		</td>
 		<td>Franz </td>
@@ -8858,7 +8860,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kallaballa">
 				<img src="https://avatars.githubusercontent.com/u/287266?s=72&v=4" width="24" alt="Avatar of kallaballa"> kallaballa
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kallaballa">Copy rank badge</a><br/>
 			Amir Hassan
 		</td>
 		<td>No Company</td>
@@ -8871,7 +8873,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/golobor">
 				<img src="https://avatars.githubusercontent.com/u/912906?s=72&u=7af677711fb245ba1f6c6d571f47cb0b52011f95&v=4" width="24" alt="Avatar of golobor"> golobor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#golobor">Copy rank badge</a><br/>
 			Anton Goloborodko
 		</td>
 		<td>Imba </td>
@@ -8884,7 +8886,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DeepVoltaire">
 				<img src="https://avatars.githubusercontent.com/u/15069697?s=72&u=ed73b59f1e5401494f358e15b2db4e2800fba8c9&v=4" width="24" alt="Avatar of DeepVoltaire"> DeepVoltaire
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DeepVoltaire">Copy rank badge</a><br/>
 			Philip Popien
 		</td>
 		<td>Freelance </td>
@@ -8897,7 +8899,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/xenolf">
 				<img src="https://avatars.githubusercontent.com/u/578256?s=72&v=4" width="24" alt="Avatar of xenolf"> xenolf
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#xenolf">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -8910,7 +8912,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dns2utf8">
 				<img src="https://avatars.githubusercontent.com/u/739070?s=72&u=a9a13e3ebf215cdd45b935d0312d8db062cac137&v=4" width="24" alt="Avatar of dns2utf8"> dns2utf8
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dns2utf8">Copy rank badge</a><br/>
 			Stefan Schindler
 		</td>
 		<td>Freelancer </td>
@@ -8923,7 +8925,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bmiklautz">
 				<img src="https://avatars.githubusercontent.com/u/195793?s=72&v=4" width="24" alt="Avatar of bmiklautz"> bmiklautz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bmiklautz">Copy rank badge</a><br/>
 			Bernhard Miklautz
 		</td>
 		<td>No Company</td>
@@ -8936,7 +8938,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lukstei">
 				<img src="https://avatars.githubusercontent.com/u/292363?s=72&u=8729cbf82fa482f514f223961f73f36be946e2be&v=4" width="24" alt="Avatar of lukstei"> lukstei
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lukstei">Copy rank badge</a><br/>
 			Lukas Steinbrecher
 		</td>
 		<td>@senacor </td>
@@ -8949,7 +8951,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/OttoWinter">
 				<img src="https://avatars.githubusercontent.com/u/6833237?s=72&u=58426e6294b8fed9e2836e319ad2dc6919026614&v=4" width="24" alt="Avatar of OttoWinter"> OttoWinter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#OttoWinter">Copy rank badge</a><br/>
 			Otto Winter
 		</td>
 		<td>@esphome, @tuwien </td>
@@ -8962,7 +8964,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sehmaschine">
 				<img src="https://avatars.githubusercontent.com/u/185432?s=72&u=99d420ec7313107633f069ed3f61926ccfa2def9&v=4" width="24" alt="Avatar of sehmaschine"> sehmaschine
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sehmaschine">Copy rank badge</a><br/>
 			Patrick Kranzlmueller
 		</td>
 		<td>Vonautomatisch </td>
@@ -8975,7 +8977,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DavidS">
 				<img src="https://avatars.githubusercontent.com/u/27712?s=72&u=2c0fd3b176dcfa7bc77ae5507985743b2de1b86a&v=4" width="24" alt="Avatar of DavidS"> DavidS
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DavidS">Copy rank badge</a><br/>
 			David Schmitt
 		</td>
 		<td>No Company</td>
@@ -8988,7 +8990,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/picorana">
 				<img src="https://avatars.githubusercontent.com/u/8526284?s=72&u=89ea68ae2896e107395d8a61a240ee082e2663ca&v=4" width="24" alt="Avatar of picorana"> picorana
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#picorana">Copy rank badge</a><br/>
 			Sara Di Bartolomeo
 		</td>
 		<td>No Company</td>
@@ -9001,7 +9003,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/florianeckerstorfer">
 				<img src="https://avatars.githubusercontent.com/u/149201?s=72&u=bc625adff77bde10bfcbb58e462a907a6953c43e&v=4" width="24" alt="Avatar of florianeckerstorfer"> florianeckerstorfer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#florianeckerstorfer">Copy rank badge</a><br/>
 			Florian Eckerstorfer
 		</td>
 		<td>@mysugr  </td>
@@ -9014,7 +9016,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/saadaouihaithem">
 				<img src="https://avatars.githubusercontent.com/u/33669057?s=72&u=64ce1f57f8787fd1ed151f87522ceef4d08961a2&v=4" width="24" alt="Avatar of saadaouihaithem"> saadaouihaithem
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#saadaouihaithem">Copy rank badge</a><br/>
 			SAADAOUI HAYTHEM 
 		</td>
 		<td>Toptal </td>
@@ -9027,7 +9029,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/metmajer">
 				<img src="https://avatars.githubusercontent.com/u/873565?s=72&u=abceeaf3aaa299e89ad07ee33ebc9e17c0f3258d&v=4" width="24" alt="Avatar of metmajer"> metmajer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#metmajer">Copy rank badge</a><br/>
 			Martin Etmajer
 		</td>
 		<td>@boehringer-ingelhei </td>
@@ -9040,7 +9042,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Demystify-Color">
 				<img src="https://avatars.githubusercontent.com/u/87075257?s=72&u=8dd4b2ff6795be6f32846ff22a11eff688a1b4d0&v=4" width="24" alt="Avatar of Demystify-Color"> Demystify-Color
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Demystify-Color">Copy rank badge</a><br/>
 			Nico Fink
 		</td>
 		<td>Demystify-color.com </td>
@@ -9053,7 +9055,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/philparzer">
 				<img src="https://avatars.githubusercontent.com/u/74797907?s=72&u=4ec986660298698072c8f686ddf7e591b64b18cf&v=4" width="24" alt="Avatar of philparzer"> philparzer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#philparzer">Copy rank badge</a><br/>
 			Philipp Parzer
 		</td>
 		<td>@adlerstudio </td>
@@ -9066,7 +9068,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lavish">
 				<img src="https://avatars.githubusercontent.com/u/446674?s=72&u=38110da76a1db3a7ad0b5c41c057f382e525f163&v=4" width="24" alt="Avatar of lavish"> lavish
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lavish">Copy rank badge</a><br/>
 			Marco Squarcina
 		</td>
 		<td>Tu Wien </td>
@@ -9079,7 +9081,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DomiStyle">
 				<img src="https://avatars.githubusercontent.com/u/975131?s=72&u=4b87702fcb5457712b34b0fa172a8cbd1e732dbb&v=4" width="24" alt="Avatar of DomiStyle"> DomiStyle
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DomiStyle">Copy rank badge</a><br/>
 			Dominik
 		</td>
 		<td>No Company</td>
@@ -9092,7 +9094,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fschmid56">
 				<img src="https://avatars.githubusercontent.com/u/42802148?s=72&u=fbd8aca48f02baeb60495e30a0204dbfab91cc78&v=4" width="24" alt="Avatar of fschmid56"> fschmid56
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fschmid56">Copy rank badge</a><br/>
 			Florian Schmid
 		</td>
 		<td>Johannes Kepler University </td>
@@ -9105,7 +9107,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/stefanschoeberl">
 				<img src="https://avatars.githubusercontent.com/u/10100114?s=72&u=6ca3c6090a6c8b2881d00ca19570eaa58bf2eba0&v=4" width="24" alt="Avatar of stefanschoeberl"> stefanschoeberl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#stefanschoeberl">Copy rank badge</a><br/>
 			Stefan Schöberl
 		</td>
 		<td>No Company</td>
@@ -9118,7 +9120,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kleiton0x00">
 				<img src="https://avatars.githubusercontent.com/u/37262788?s=72&u=69e57233878743c48c2dbe8ff610572a3817e798&v=4" width="24" alt="Avatar of kleiton0x00"> kleiton0x00
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kleiton0x00">Copy rank badge</a><br/>
 			kleiton0x00
 		</td>
 		<td>No Company</td>
@@ -9131,7 +9133,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/omnidan">
 				<img src="https://avatars.githubusercontent.com/u/668674?s=72&u=aefd1832c5a51bdd5ef8d77f8b5bd766833308bb&v=4" width="24" alt="Avatar of omnidan"> omnidan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#omnidan">Copy rank badge</a><br/>
 			Daniel Bugl
 		</td>
 		<td>@touchlay </td>
@@ -9144,7 +9146,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/laurenz">
 				<img src="https://avatars.githubusercontent.com/u/220612?s=72&u=995a86ec13e0b21bc44ba8db455b481db41c270e&v=4" width="24" alt="Avatar of laurenz"> laurenz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#laurenz">Copy rank badge</a><br/>
 			Laurenz Albe
 		</td>
 		<td>Cybertec </td>
@@ -9157,7 +9159,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BenjaminAster">
 				<img src="https://avatars.githubusercontent.com/u/63414473?s=72&u=4bf766252831f17d6e0d98de683997cc497eab68&v=4" width="24" alt="Avatar of BenjaminAster"> BenjaminAster
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BenjaminAster">Copy rank badge</a><br/>
 			Benjamin Aster
 		</td>
 		<td>No Company</td>
@@ -9170,7 +9172,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sharnik">
 				<img src="https://avatars.githubusercontent.com/u/987?s=72&u=9f32f4c9bf5fdca5ff9a210f304c8ebad09c9456&v=4" width="24" alt="Avatar of sharnik"> sharnik
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sharnik">Copy rank badge</a><br/>
 			Wojciech Ogrodowczyk
 		</td>
 		<td>@brains-and-beards  </td>
@@ -9183,7 +9185,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/YuriDevAT">
 				<img src="https://avatars.githubusercontent.com/u/54622834?s=72&u=34e970e772c9111f9d6fd3c33da48730c1a4b014&v=4" width="24" alt="Avatar of YuriDevAT"> YuriDevAT
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#YuriDevAT">Copy rank badge</a><br/>
 			Julia Undeutsch | GDE
 		</td>
 		<td>Atos </td>
@@ -9196,7 +9198,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mgreiler">
 				<img src="https://avatars.githubusercontent.com/u/318561?s=72&u=5f3dda73d55fb19c4180144199021754cd903801&v=4" width="24" alt="Avatar of mgreiler"> mgreiler
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mgreiler">Copy rank badge</a><br/>
 			Michaela Greiler
 		</td>
 		<td>Code Review Workshops &<br/>Researcher<br/></td>
@@ -9209,7 +9211,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/leojimeneza">
 				<img src="https://avatars.githubusercontent.com/u/141558275?s=72&u=3cf9efebc9622c1e0aea4654af21a5eb2f975c50&v=4" width="24" alt="Avatar of leojimeneza"> leojimeneza
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#leojimeneza">Copy rank badge</a><br/>
 			Leo
 		</td>
 		<td>No Company</td>
@@ -9222,7 +9224,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mlq">
 				<img src="https://avatars.githubusercontent.com/u/4773677?s=72&u=d05be8d0951431c8ca3631546d4579f1fbc17fcd&v=4" width="24" alt="Avatar of mlq"> mlq
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mlq">Copy rank badge</a><br/>
 			Moritz Lipp
 		</td>
 		<td>No Company</td>
@@ -9235,7 +9237,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MolecularMatters">
 				<img src="https://avatars.githubusercontent.com/u/61518974?s=72&u=3ee56e7b842336be9f21a0c314b95ddbd59a09d7&v=4" width="24" alt="Avatar of MolecularMatters"> MolecularMatters
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MolecularMatters">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>Molecular Matters Gmbh </td>
@@ -9248,7 +9250,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AndreAhmed">
 				<img src="https://avatars.githubusercontent.com/u/440842?s=72&v=4" width="24" alt="Avatar of AndreAhmed"> AndreAhmed
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AndreAhmed">Copy rank badge</a><br/>
 			andreahmed
 		</td>
 		<td>No Company</td>
@@ -9261,7 +9263,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/k9ordon">
 				<img src="https://avatars.githubusercontent.com/u/102591?s=72&u=ee3babe47b5ea5f8032f40f8dcd7c828eb3a7e6f&v=4" width="24" alt="Avatar of k9ordon"> k9ordon
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#k9ordon">Copy rank badge</a><br/>
 			Klemens Gordon
 		</td>
 		<td>Devjobs.at </td>
@@ -9274,7 +9276,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MyGodItsFull0fStars">
 				<img src="https://avatars.githubusercontent.com/u/26281193?s=72&u=591eea8f583cac07e5f02d766420d322eb2b934d&v=4" width="24" alt="Avatar of MyGodItsFull0fStars"> MyGodItsFull0fStars
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MyGodItsFull0fStars">Copy rank badge</a><br/>
 			Christian Bauer
 		</td>
 		<td>University Klagenfurt </td>
@@ -9287,7 +9289,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/poechlauerbe">
 				<img src="https://avatars.githubusercontent.com/u/95481368?s=72&u=edb283c674e1ad3513e6e56574eb19457090e264&v=4" width="24" alt="Avatar of poechlauerbe"> poechlauerbe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#poechlauerbe">Copy rank badge</a><br/>
 			Benjamin Pöchlauer
 		</td>
 		<td>Rbi </td>
@@ -9300,7 +9302,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thomas-haslwanter">
 				<img src="https://avatars.githubusercontent.com/u/1530437?s=72&v=4" width="24" alt="Avatar of thomas-haslwanter"> thomas-haslwanter
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thomas-haslwanter">Copy rank badge</a><br/>
 			Thomas Haslwanter
 		</td>
 		<td>Upper Austria University Of<br/>Applied<br/>Sciences<br/></td>
@@ -9313,7 +9315,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/berkayalan">
 				<img src="https://avatars.githubusercontent.com/u/22522514?s=72&u=5adcb48fd01a48d55d2df8bf775fdebf8b4eac0d&v=4" width="24" alt="Avatar of berkayalan"> berkayalan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#berkayalan">Copy rank badge</a><br/>
 			Berkay Alan
 		</td>
 		<td>Othis </td>
@@ -9326,7 +9328,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dasMulli">
 				<img src="https://avatars.githubusercontent.com/u/6129250?s=72&u=11071cd32d61f1d78e4fa9ae46c82df502c842a6&v=4" width="24" alt="Avatar of dasMulli"> dasMulli
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dasMulli">Copy rank badge</a><br/>
 			Martin Andreas Ullrich
 		</td>
 		<td>Microsoft </td>
@@ -9339,7 +9341,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/suereact">
 				<img src="https://avatars.githubusercontent.com/u/45406281?s=72&u=f25bcffb06cb1ffa3dbeac7ee08786ef1d1d3893&v=4" width="24" alt="Avatar of suereact"> suereact
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#suereact">Copy rank badge</a><br/>
 			Susanna
 		</td>
 		<td>No Company</td>
@@ -9352,7 +9354,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/guillermomuntaner">
 				<img src="https://avatars.githubusercontent.com/u/7468398?s=72&u=0afcd9cf261e6b3199f64d122f77283af75ff076&v=4" width="24" alt="Avatar of guillermomuntaner"> guillermomuntaner
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#guillermomuntaner">Copy rank badge</a><br/>
 			Guillermo Muntaner
 		</td>
 		<td>@journiapp </td>
@@ -9365,7 +9367,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MaxValue">
 				<img src="https://avatars.githubusercontent.com/u/1447159?s=72&u=fb9b4a1edcd1be857508445e1b1638041924d9e6&v=4" width="24" alt="Avatar of MaxValue"> MaxValue
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MaxValue">Copy rank badge</a><br/>
 			Max Fuxjäger
 		</td>
 		<td>No Company</td>
@@ -9378,7 +9380,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danielkhan">
 				<img src="https://avatars.githubusercontent.com/u/2722161?s=72&u=97c095981b40e2249e6c5c5ebddf2a856ec236f9&v=4" width="24" alt="Avatar of danielkhan"> danielkhan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danielkhan">Copy rank badge</a><br/>
 			Daniel Khan
 		</td>
 		<td>Sentry </td>
@@ -9391,7 +9393,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/patrickfav">
 				<img src="https://avatars.githubusercontent.com/u/2980711?s=72&u=f01d35005ec9f10716a2fdf7edcff13697aee3d0&v=4" width="24" alt="Avatar of patrickfav"> patrickfav
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#patrickfav">Copy rank badge</a><br/>
 			Patrick Favre
 		</td>
 		<td>@senacor  </td>
@@ -9404,7 +9406,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pprett">
 				<img src="https://avatars.githubusercontent.com/u/111730?s=72&u=7214760e2c96a839c12922516e8130c48c626c65&v=4" width="24" alt="Avatar of pprett"> pprett
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pprett">Copy rank badge</a><br/>
 			Peter Prettenhofer
 		</td>
 		<td>No Company</td>
@@ -9417,7 +9419,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danielblanco96">
 				<img src="https://avatars.githubusercontent.com/u/15358266?s=72&u=fd8c491e52dfd3bafe25803546d448355fe7e82c&v=4" width="24" alt="Avatar of danielblanco96"> danielblanco96
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danielblanco96">Copy rank badge</a><br/>
 			Daniel Blanco
 		</td>
 		<td>@mongodb  </td>
@@ -9430,7 +9432,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/xaverkapeller">
 				<img src="https://avatars.githubusercontent.com/u/2528239?s=72&v=4" width="24" alt="Avatar of xaverkapeller"> xaverkapeller
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#xaverkapeller">Copy rank badge</a><br/>
 			Xaver Kapeller
 		</td>
 		<td>No Company</td>
@@ -9443,7 +9445,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/soroush">
 				<img src="https://avatars.githubusercontent.com/u/920670?s=72&u=e7945d172c8b67bb23ed392c45363c8fd2b7aba8&v=4" width="24" alt="Avatar of soroush"> soroush
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#soroush">Copy rank badge</a><br/>
 			Soroush Rabiei
 		</td>
 		<td>No Company</td>
@@ -9456,7 +9458,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/RGB-Outl4w">
 				<img src="https://avatars.githubusercontent.com/u/101356538?s=72&u=216b5c0dc5f0a1c8f94b975775bd33b30d93ede9&v=4" width="24" alt="Avatar of RGB-Outl4w"> RGB-Outl4w
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#RGB-Outl4w">Copy rank badge</a><br/>
 			OutlawRGB
 		</td>
 		<td>No Company</td>
@@ -9469,7 +9471,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hoegaarden">
 				<img src="https://avatars.githubusercontent.com/u/1401333?s=72&u=32fdeab3cbd1a5c43cc2705a981e757d0b7ff6f5&v=4" width="24" alt="Avatar of hoegaarden"> hoegaarden
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hoegaarden">Copy rank badge</a><br/>
 			Hannes Hörl
 		</td>
 		<td>Ex-pivotal, Ex-vmware </td>
@@ -9482,7 +9484,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gidden">
 				<img src="https://avatars.githubusercontent.com/u/1392657?s=72&u=751ab3500e503fc3fca9781356fdaca665496f65&v=4" width="24" alt="Avatar of gidden"> gidden
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gidden">Copy rank badge</a><br/>
 			Matthew Gidden
 		</td>
 		<td>Iiasa </td>
@@ -9495,7 +9497,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/eternalstorms">
 				<img src="https://avatars.githubusercontent.com/u/56444?s=72&v=4" width="24" alt="Avatar of eternalstorms"> eternalstorms
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#eternalstorms">Copy rank badge</a><br/>
 			Matthias Gansrigler
 		</td>
 		<td>Eternal Storms Software </td>
@@ -9508,7 +9510,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Bluewind">
 				<img src="https://avatars.githubusercontent.com/u/28567?s=72&u=1224dc19facd66470dfcfc511ee3cd7512d945ce&v=4" width="24" alt="Avatar of Bluewind"> Bluewind
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Bluewind">Copy rank badge</a><br/>
 			Florian Pritz
 		</td>
 		<td>No Company</td>
@@ -9521,7 +9523,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Inve1951">
 				<img src="https://avatars.githubusercontent.com/u/18194808?s=72&v=4" width="24" alt="Avatar of Inve1951"> Inve1951
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Inve1951">Copy rank badge</a><br/>
 			square
 		</td>
 		<td>No Company</td>
@@ -9534,7 +9536,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mbuchetics">
 				<img src="https://avatars.githubusercontent.com/u/211709?s=72&v=4" width="24" alt="Avatar of mbuchetics"> mbuchetics
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mbuchetics">Copy rank badge</a><br/>
 			Matthias Buchetics
 		</td>
 		<td>@allaboutapps </td>
@@ -9547,7 +9549,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/auchri">
 				<img src="https://avatars.githubusercontent.com/u/5092164?s=72&u=107310025ea4ebc601872754ac2214ff0d373c1a&v=4" width="24" alt="Avatar of auchri"> auchri
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#auchri">Copy rank badge</a><br/>
 			Christoph
 		</td>
 		<td>No Company</td>
@@ -9560,7 +9562,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MicPie">
 				<img src="https://avatars.githubusercontent.com/u/36303596?s=72&u=3eff9dbee33a81dcc95abe0a6adad69a61839c3f&v=4" width="24" alt="Avatar of MicPie"> MicPie
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MicPie">Copy rank badge</a><br/>
 			Michael Pieler
 		</td>
 		<td>No Company</td>
@@ -9573,7 +9575,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/skasberger">
 				<img src="https://avatars.githubusercontent.com/u/1374253?s=72&u=73df8eca132d57c5ebbdf1cc125d8fc0c89a38f1&v=4" width="24" alt="Avatar of skasberger"> skasberger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#skasberger">Copy rank badge</a><br/>
 			Stefan Kasberger
 		</td>
 		<td>@brz-gmbh </td>
@@ -9586,7 +9588,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/avoelkl">
 				<img src="https://avatars.githubusercontent.com/u/1798594?s=72&u=7a5f6665f91abfec9d91d23ec5ce8b3710e6f723&v=4" width="24" alt="Avatar of avoelkl"> avoelkl
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#avoelkl">Copy rank badge</a><br/>
 			Anna Völkl
 		</td>
 		<td>Mstage Gmbh </td>
@@ -9599,7 +9601,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gcsalzburg">
 				<img src="https://avatars.githubusercontent.com/u/32631912?s=72&u=0e2f558b26c35d010bb36f5b5ee786a0b6f41783&v=4" width="24" alt="Avatar of gcsalzburg"> gcsalzburg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gcsalzburg">Copy rank badge</a><br/>
 			George Cave
 		</td>
 		<td>Interaction Magic </td>
@@ -9612,7 +9614,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/HaarigerHarald">
 				<img src="https://avatars.githubusercontent.com/u/8050292?s=72&v=4" width="24" alt="Avatar of HaarigerHarald"> HaarigerHarald
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#HaarigerHarald">Copy rank badge</a><br/>
 			Benjamin
 		</td>
 		<td>No Company</td>
@@ -9625,7 +9627,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/tekletsadik19">
 				<img src="https://avatars.githubusercontent.com/u/77987161?s=72&u=a3fb50cbc9ae1c8654e9f55203010fb771e99bdc&v=4" width="24" alt="Avatar of tekletsadik19"> tekletsadik19
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#tekletsadik19">Copy rank badge</a><br/>
 			Tekletsadik A.Tesfa
 		</td>
 		<td>No Company</td>
@@ -9638,7 +9640,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mbalassi">
 				<img src="https://avatars.githubusercontent.com/u/5990983?s=72&u=daa00052302fc9f3319e440695e0191658bc1a6a&v=4" width="24" alt="Avatar of mbalassi"> mbalassi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mbalassi">Copy rank badge</a><br/>
 			Márton Balassi
 		</td>
 		<td>Apple </td>
@@ -9651,7 +9653,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mhesselbarth">
 				<img src="https://avatars.githubusercontent.com/u/29225293?s=72&u=326393156ff083af6e10548ff16a1c8e439ebdf9&v=4" width="24" alt="Avatar of mhesselbarth"> mhesselbarth
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mhesselbarth">Copy rank badge</a><br/>
 			Maximilian Hesselbarth
 		</td>
 		<td>Statistics Austria </td>
@@ -9664,7 +9666,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/flavius">
 				<img src="https://avatars.githubusercontent.com/u/402992?s=72&u=6b0a92c1d2478f4d8fd9157816f655dd67d3781c&v=4" width="24" alt="Avatar of flavius"> flavius
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#flavius">Copy rank badge</a><br/>
 			Flavius Aspra
 		</td>
 		<td>No Company</td>
@@ -9677,7 +9679,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Atrox">
 				<img src="https://avatars.githubusercontent.com/u/1037067?s=72&u=3680b6bea4590ab1c8f8ed246f4fc3a50cc8d061&v=4" width="24" alt="Avatar of Atrox"> Atrox
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Atrox">Copy rank badge</a><br/>
 			Atrox
 		</td>
 		<td>No Company</td>
@@ -9690,7 +9692,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/NimmLor">
 				<img src="https://avatars.githubusercontent.com/u/32486857?s=72&u=8d494cb489d29eb69ad0b5b6f68368eb8ba1165a&v=4" width="24" alt="Avatar of NimmLor"> NimmLor
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#NimmLor">Copy rank badge</a><br/>
 			Lorenz Nimmervoll
 		</td>
 		<td>Medudoc Gmbh </td>
@@ -9703,7 +9705,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sakra">
 				<img src="https://avatars.githubusercontent.com/u/354246?s=72&v=4" width="24" alt="Avatar of sakra"> sakra
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sakra">Copy rank badge</a><br/>
 			Sascha Kratky
 		</td>
 		<td>No Company</td>
@@ -9716,7 +9718,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nehalist">
 				<img src="https://avatars.githubusercontent.com/u/1016497?s=72&u=d5311393a9f21d8897e582c486136a8dee4e2eb6&v=4" width="24" alt="Avatar of nehalist"> nehalist
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nehalist">Copy rank badge</a><br/>
 			Kevin
 		</td>
 		<td>No Company</td>
@@ -9729,7 +9731,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zRxnx">
 				<img src="https://avatars.githubusercontent.com/u/74078713?s=72&u=5b4d0e10531d49b56118d2cf37006b919b62dbf8&v=4" width="24" alt="Avatar of zRxnx"> zRxnx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zRxnx">Copy rank badge</a><br/>
 			zRxnx
 		</td>
 		<td>No Company</td>
@@ -9742,7 +9744,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/canocalir">
 				<img src="https://avatars.githubusercontent.com/u/11324886?s=72&u=78a1e473ae63e992a4ab38f6475ab1f24644fb41&v=4" width="24" alt="Avatar of canocalir"> canocalir
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#canocalir">Copy rank badge</a><br/>
 			Can Berk Ocalir
 		</td>
 		<td>No Company</td>
@@ -9755,7 +9757,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/manuelbernhardt">
 				<img src="https://avatars.githubusercontent.com/u/459669?s=72&u=3d53694aee0e55b208fcc66b7ca873341080ed62&v=4" width="24" alt="Avatar of manuelbernhardt"> manuelbernhardt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#manuelbernhardt">Copy rank badge</a><br/>
 			Manuel Bernhardt
 		</td>
 		<td>Manuel.bernhardt.io </td>
@@ -9768,7 +9770,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mmackh">
 				<img src="https://avatars.githubusercontent.com/u/948693?s=72&v=4" width="24" alt="Avatar of mmackh"> mmackh
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mmackh">Copy rank badge</a><br/>
 			Maximilian Mackh
 		</td>
 		<td>Proconsult.at Gmbh </td>
@@ -9781,7 +9783,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/florianbeer">
 				<img src="https://avatars.githubusercontent.com/u/800047?s=72&u=a88859a62088820ec5b4e4e84c6aa63a3bf3634a&v=4" width="24" alt="Avatar of florianbeer"> florianbeer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#florianbeer">Copy rank badge</a><br/>
 			Florian Beer
 		</td>
 		<td>Laravel </td>
@@ -9794,7 +9796,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/robaxelsen">
 				<img src="https://avatars.githubusercontent.com/u/13132899?s=72&u=54ea536f2d892038c8d78d7c63b3257308a3601a&v=4" width="24" alt="Avatar of robaxelsen"> robaxelsen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#robaxelsen">Copy rank badge</a><br/>
 			Rob Axelsen
 		</td>
 		<td>@dynatrace  </td>
@@ -9807,7 +9809,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/luchaos">
 				<img src="https://avatars.githubusercontent.com/u/1280590?s=72&u=1419eee82299a8b7ae488ae8dce5fd92226c9bab&v=4" width="24" alt="Avatar of luchaos"> luchaos
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#luchaos">Copy rank badge</a><br/>
 			luchaos
 		</td>
 		<td>No Company</td>
@@ -9820,7 +9822,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/martinagrom">
 				<img src="https://avatars.githubusercontent.com/u/20396196?s=72&u=f5a9d5de4f9327b0d935a9d72c1f4b21147d3e91&v=4" width="24" alt="Avatar of martinagrom"> martinagrom
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#martinagrom">Copy rank badge</a><br/>
 			Martina Grom
 		</td>
 		<td>Atwork </td>
@@ -9833,7 +9835,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/barnabywalters">
 				<img src="https://avatars.githubusercontent.com/u/968350?s=72&u=cead8b0211562f74030ad6029698e5738ff1fac3&v=4" width="24" alt="Avatar of barnabywalters"> barnabywalters
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#barnabywalters">Copy rank badge</a><br/>
 			Barnaby Walters
 		</td>
 		<td>No Company</td>
@@ -9846,7 +9848,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/slymax">
 				<img src="https://avatars.githubusercontent.com/u/3922572?s=72&u=6ab57ffd01b5bcd83ca548163b7555cac848cd3a&v=4" width="24" alt="Avatar of slymax"> slymax
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#slymax">Copy rank badge</a><br/>
 			Max
 		</td>
 		<td>No Company</td>
@@ -9859,7 +9861,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/flagbug">
 				<img src="https://avatars.githubusercontent.com/u/964691?s=72&v=4" width="24" alt="Avatar of flagbug"> flagbug
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#flagbug">Copy rank badge</a><br/>
 			Dennis Daume
 		</td>
 		<td>@getmimo </td>
@@ -9872,7 +9874,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lmirosevic">
 				<img src="https://avatars.githubusercontent.com/u/1628832?s=72&u=061ac64fc0479ade25499be58fda6b18eb171c90&v=4" width="24" alt="Avatar of lmirosevic"> lmirosevic
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lmirosevic">Copy rank badge</a><br/>
 			Luka Mirosevic
 		</td>
 		<td>@9y-media-group  </td>
@@ -9885,7 +9887,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/connyduck">
 				<img src="https://avatars.githubusercontent.com/u/10157047?s=72&u=6e760a16393ba22930f840cf9b2a97a78ded84b5&v=4" width="24" alt="Avatar of connyduck"> connyduck
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#connyduck">Copy rank badge</a><br/>
 			Konrad Pozniak
 		</td>
 		<td>No Company</td>
@@ -9898,7 +9900,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/roman204">
 				<img src="https://avatars.githubusercontent.com/u/584168?s=72&u=d494fbbb04d657d0476ab766d9d1a8b37ea1a3dc&v=4" width="24" alt="Avatar of roman204"> roman204
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#roman204">Copy rank badge</a><br/>
 			Roman Hutterer
 		</td>
 		<td>Copex Gmbh </td>
@@ -9911,7 +9913,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/herou">
 				<img src="https://avatars.githubusercontent.com/u/13895430?s=72&u=f87e63b0c88a404cfac70444c8bd39750809905f&v=4" width="24" alt="Avatar of herou"> herou
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#herou">Copy rank badge</a><br/>
 			E.P
 		</td>
 		<td>No Company</td>
@@ -9924,7 +9926,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hu8813">
 				<img src="https://avatars.githubusercontent.com/u/38990435?s=72&u=d187f13ae8cf88478febf2b6672189b685a9c2bf&v=4" width="24" alt="Avatar of hu8813"> hu8813
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hu8813">Copy rank badge</a><br/>
 			hüseyin kaya aydin
 		</td>
 		<td>No Company</td>
@@ -9937,7 +9939,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/myell0w">
 				<img src="https://avatars.githubusercontent.com/u/143737?s=72&u=3f36cc5076f2334c47c59fb631d8ed7c87b9a69e&v=4" width="24" alt="Avatar of myell0w"> myell0w
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#myell0w">Copy rank badge</a><br/>
 			Matthias Tretter
 		</td>
 		<td>Ideasoncanvas Gmbh </td>
@@ -9950,7 +9952,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/clairexen">
 				<img src="https://avatars.githubusercontent.com/u/59544343?s=72&u=2c6020514e03a2fa53a10f7092dac85419c3cf1f&v=4" width="24" alt="Avatar of clairexen"> clairexen
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#clairexen">Copy rank badge</a><br/>
 			Claire Xen
 		</td>
 		<td>@yosyshq  </td>
@@ -9963,7 +9965,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/anar-rzayev">
 				<img src="https://avatars.githubusercontent.com/u/71382373?s=72&u=ab1b3e25ebdb6c25271d9228fec8dc9208bbcb53&v=4" width="24" alt="Avatar of anar-rzayev"> anar-rzayev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#anar-rzayev">Copy rank badge</a><br/>
 			Anar Rzayev
 		</td>
 		<td>Ista </td>
@@ -9976,7 +9978,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/j-px">
 				<img src="https://avatars.githubusercontent.com/u/40118124?s=72&u=16ccd477a436a61472c35a6a1aa7188dd9543277&v=4" width="24" alt="Avatar of j-px"> j-px
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#j-px">Copy rank badge</a><br/>
 			stella
 		</td>
 		<td>No Company</td>
@@ -9989,7 +9991,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/lisilinhart">
 				<img src="https://avatars.githubusercontent.com/u/11278408?s=72&u=28f589ee715077daad8e2a48621d15d53d8010ff&v=4" width="24" alt="Avatar of lisilinhart"> lisilinhart
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#lisilinhart">Copy rank badge</a><br/>
 			Lisi Linhart
 		</td>
 		<td>No Company</td>
@@ -10002,7 +10004,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PredatH0r">
 				<img src="https://avatars.githubusercontent.com/u/6238104?s=72&v=4" width="24" alt="Avatar of PredatH0r"> PredatH0r
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PredatH0r">Copy rank badge</a><br/>
 			Horst Beham
 		</td>
 		<td>No Company</td>
@@ -10015,7 +10017,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/imdatdalga">
 				<img src="https://avatars.githubusercontent.com/u/98470704?s=72&u=45995fd0e69f3068ae9ab9e43226fedf72fb5c23&v=4" width="24" alt="Avatar of imdatdalga"> imdatdalga
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#imdatdalga">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -10028,7 +10030,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mariachris">
 				<img src="https://avatars.githubusercontent.com/u/211308?s=72&u=3979e288e01461fa66ecaa2622d9fb54f94d8159&v=4" width="24" alt="Avatar of mariachris"> mariachris
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mariachris">Copy rank badge</a><br/>
 			Maria Christakis
 		</td>
 		<td>Professor @ Tu Wien<br/>Informatics<br/></td>
@@ -10041,7 +10043,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/natano">
 				<img src="https://avatars.githubusercontent.com/u/27127?s=72&u=83f6c9f9cfeb10b18f1129547d24aeb9ea076fe8&v=4" width="24" alt="Avatar of natano"> natano
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#natano">Copy rank badge</a><br/>
 			Martin Natano
 		</td>
 		<td>No Company</td>
@@ -10054,7 +10056,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ingambe">
 				<img src="https://avatars.githubusercontent.com/u/17440405?s=72&u=92f8f3dcc35c97f376da3a7f411644f5ef5cbe44&v=4" width="24" alt="Avatar of ingambe"> ingambe
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ingambe">Copy rank badge</a><br/>
 			Pierre TASSEL
 		</td>
 		<td>@prewave  </td>
@@ -10067,7 +10069,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/slogslog">
 				<img src="https://avatars.githubusercontent.com/u/36892793?s=72&u=820d9f1e38ca2353c5fd15d59102cf35780cb0b8&v=4" width="24" alt="Avatar of slogslog"> slogslog
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#slogslog">Copy rank badge</a><br/>
 			Thomas Schlögl
 		</td>
 		<td>Htl-donaustadt </td>
@@ -10080,7 +10082,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/desandro">
 				<img src="https://avatars.githubusercontent.com/u/85566?s=72&u=0cafa0e94ee0c295c381a94c084971a6b4137d44&v=4" width="24" alt="Avatar of desandro"> desandro
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#desandro">Copy rank badge</a><br/>
 			David DeSandro
 		</td>
 		<td>No Company</td>
@@ -10093,7 +10095,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/psinger">
 				<img src="https://avatars.githubusercontent.com/u/1677826?s=72&u=55a68060d5869965a4da397646f6381883d6a495&v=4" width="24" alt="Avatar of psinger"> psinger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#psinger">Copy rank badge</a><br/>
 			Philipp Singer
 		</td>
 		<td>Prior Labs </td>
@@ -10106,7 +10108,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/buildwitholga">
 				<img src="https://avatars.githubusercontent.com/u/205763950?s=72&u=02484ccd37c3daa72d49151ada82d16103fa3557&v=4" width="24" alt="Avatar of buildwitholga"> buildwitholga
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#buildwitholga">Copy rank badge</a><br/>
 			Olga
 		</td>
 		<td>No Company</td>
@@ -10119,7 +10121,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dariuscosden">
 				<img src="https://avatars.githubusercontent.com/u/44454168?s=72&u=7e82313e12002812eaf72ec395a86b1bc5e742b5&v=4" width="24" alt="Avatar of dariuscosden"> dariuscosden
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dariuscosden">Copy rank badge</a><br/>
 			Darius Cosden
 		</td>
 		<td>@cosdensolutions </td>
@@ -10132,7 +10134,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mzeis">
 				<img src="https://avatars.githubusercontent.com/u/371060?s=72&u=0d8a54f2d0b4a485be5ec6dee30387cb22820f66&v=4" width="24" alt="Avatar of mzeis"> mzeis
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mzeis">Copy rank badge</a><br/>
 			Matthias Zeis
 		</td>
 		<td>@limesoda  </td>
@@ -10145,7 +10147,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/aichbauer">
 				<img src="https://avatars.githubusercontent.com/u/14862422?s=72&u=a78d038a0cfec5881dd0a28bbfc059565fe9333a&v=4" width="24" alt="Avatar of aichbauer"> aichbauer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#aichbauer">Copy rank badge</a><br/>
 			Lukas Aichbauer
 		</td>
 		<td>Pebblebyte Gmbh </td>
@@ -10158,7 +10160,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alexleutgoeb">
 				<img src="https://avatars.githubusercontent.com/u/143259?s=72&u=223831377f2c0096264cf082e6fd6450fbd6ff50&v=4" width="24" alt="Avatar of alexleutgoeb"> alexleutgoeb
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alexleutgoeb">Copy rank badge</a><br/>
 			Alex Ehm
 		</td>
 		<td>@felgosdk  </td>
@@ -10171,7 +10173,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kodedninja">
 				<img src="https://avatars.githubusercontent.com/u/7251343?s=72&u=ab4657e194382916f67efa9046cf43efda06a432&v=4" width="24" alt="Avatar of kodedninja"> kodedninja
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kodedninja">Copy rank badge</a><br/>
 			hunor karamán
 		</td>
 		<td>No Company</td>
@@ -10184,7 +10186,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/halajun">
 				<img src="https://avatars.githubusercontent.com/u/19276509?s=72&u=171acad7e3024dd9bc02189e8a807a8fae171072&v=4" width="24" alt="Avatar of halajun"> halajun
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#halajun">Copy rank badge</a><br/>
 			Jun Zhang (Steed)
 		</td>
 		<td>Technische Universität Graz </td>
@@ -10197,7 +10199,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ripcurlx">
 				<img src="https://avatars.githubusercontent.com/u/170962?s=72&u=ec0ec7440afc4ceb037a4ac43eb6570bd2f33831&v=4" width="24" alt="Avatar of ripcurlx"> ripcurlx
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ripcurlx">Copy rank badge</a><br/>
 			Christoph Atteneder
 		</td>
 		<td>No Company</td>
@@ -10210,7 +10212,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/socialhack">
 				<img src="https://avatars.githubusercontent.com/u/278564?s=72&v=4" width="24" alt="Avatar of socialhack"> socialhack
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#socialhack">Copy rank badge</a><br/>
 			Thomas Lohninger
 		</td>
 		<td>No Company</td>
@@ -10223,7 +10225,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/hvr">
 				<img src="https://avatars.githubusercontent.com/u/285533?s=72&v=4" width="24" alt="Avatar of hvr"> hvr
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#hvr">Copy rank badge</a><br/>
 			Herbert Valerio Riedel
 		</td>
 		<td>@haskell </td>
@@ -10236,7 +10238,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/kritzikratzi">
 				<img src="https://avatars.githubusercontent.com/u/96657?s=72&v=4" width="24" alt="Avatar of kritzikratzi"> kritzikratzi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#kritzikratzi">Copy rank badge</a><br/>
 			hansi raber
 		</td>
 		<td>Hep </td>
@@ -10249,7 +10251,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ronggong">
 				<img src="https://avatars.githubusercontent.com/u/9578307?s=72&u=52bd12571f0c03f51f432898e42a82a0fcad4304&v=4" width="24" alt="Avatar of ronggong"> ronggong
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ronggong">Copy rank badge</a><br/>
 			Rong GONG
 		</td>
 		<td>No Company</td>
@@ -10262,7 +10264,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/danielprinz">
 				<img src="https://avatars.githubusercontent.com/u/26185622?s=72&u=5ab092d444a84074029674ee995964de09a62f0b&v=4" width="24" alt="Avatar of danielprinz"> danielprinz
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#danielprinz">Copy rank badge</a><br/>
 			Daniel Prinz
 		</td>
 		<td>No Company</td>
@@ -10275,7 +10277,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AleshaOleg">
 				<img src="https://avatars.githubusercontent.com/u/1459899?s=72&u=cc6e1e73e2f7b82c94149678d08a9c11cea9463d&v=4" width="24" alt="Avatar of AleshaOleg"> AleshaOleg
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AleshaOleg">Copy rank badge</a><br/>
 			Oleh Aloshkin
 		</td>
 		<td>@deepopinion </td>
@@ -10288,7 +10290,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/fabianschenk">
 				<img src="https://avatars.githubusercontent.com/u/13796836?s=72&u=be0a4204881340ce1e5479fcbcd155e91150cb79&v=4" width="24" alt="Avatar of fabianschenk"> fabianschenk
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#fabianschenk">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>Mapillary </td>
@@ -10301,7 +10303,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/zwenza">
 				<img src="https://avatars.githubusercontent.com/u/6862830?s=72&u=8a63f8d5a7ea2f786cc46f881788ec96f91f208c&v=4" width="24" alt="Avatar of zwenza"> zwenza
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#zwenza">Copy rank badge</a><br/>
 			David Jöch
 		</td>
 		<td>Mindvoll </td>
@@ -10314,7 +10316,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/coazz94">
 				<img src="https://avatars.githubusercontent.com/u/64151954?s=72&u=33c997b88ec5f037e5ac87efd5e1ca0da7352622&v=4" width="24" alt="Avatar of coazz94"> coazz94
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#coazz94">Copy rank badge</a><br/>
 			Aleksandar Popovic
 		</td>
 		<td>Siemens Energy  </td>
@@ -10327,7 +10329,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Uter1007">
 				<img src="https://avatars.githubusercontent.com/u/3653245?s=72&u=5fc21d2eb94790caf1ff88584f78980ca4e763a9&v=4" width="24" alt="Avatar of Uter1007"> Uter1007
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Uter1007">Copy rank badge</a><br/>
 			Christoph Ott
 		</td>
 		<td>Lean-coders Gmbh </td>
@@ -10340,7 +10342,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/MattMoony">
 				<img src="https://avatars.githubusercontent.com/u/41878842?s=72&u=b7fcd4379bc0f9f92757dda259be382c352faf7f&v=4" width="24" alt="Avatar of MattMoony"> MattMoony
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#MattMoony">Copy rank badge</a><br/>
 			Matthias Monschein
 		</td>
 		<td>No Company</td>
@@ -10353,7 +10355,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/dsoellinger">
 				<img src="https://avatars.githubusercontent.com/u/9122774?s=72&u=4c34696c237b7e3969b03a8c63c666bab74a2136&v=4" width="24" alt="Avatar of dsoellinger"> dsoellinger
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#dsoellinger">Copy rank badge</a><br/>
 			Dominik Söllinger
 		</td>
 		<td>No Company</td>
@@ -10366,7 +10368,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/PhilJay">
 				<img src="https://avatars.githubusercontent.com/u/6759734?s=72&u=8bc0c5b870e05d95e4bd43205372a0ad0cf5ca5b&v=4" width="24" alt="Avatar of PhilJay"> PhilJay
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#PhilJay">Copy rank badge</a><br/>
 			Philipp Jahoda
 		</td>
 		<td>No Company</td>
@@ -10379,7 +10381,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/webmozart">
 				<img src="https://avatars.githubusercontent.com/u/176399?s=72&u=2707b2e8fa6a0f4c9f6674012b39743c4cff80bd&v=4" width="24" alt="Avatar of webmozart"> webmozart
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#webmozart">Copy rank badge</a><br/>
 			Bernhard Schussek
 		</td>
 		<td>Webmozarts Gmbh </td>
@@ -10392,7 +10394,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/wizardofozzie">
 				<img src="https://avatars.githubusercontent.com/u/4364971?s=72&u=af1eb9d1d9e9eee7d1f5f54fdcba69538fd810f0&v=4" width="24" alt="Avatar of wizardofozzie"> wizardofozzie
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#wizardofozzie">Copy rank badge</a><br/>
 			WizardOfOzzie
 		</td>
 		<td>No Company</td>
@@ -10405,7 +10407,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Createdd">
 				<img src="https://avatars.githubusercontent.com/u/22077628?s=72&u=864820de2502c8c486d4ca700befdd06e29def3e&v=4" width="24" alt="Avatar of Createdd"> Createdd
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Createdd">Copy rank badge</a><br/>
 			Daniel Deutsch 
 		</td>
 		<td>No Company</td>
@@ -10418,7 +10420,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ddprrt">
 				<img src="https://avatars.githubusercontent.com/u/1374451?s=72&v=4" width="24" alt="Avatar of ddprrt"> ddprrt
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ddprrt">Copy rank badge</a><br/>
 			Stefan Baumgartner
 		</td>
 		<td>No Company</td>
@@ -10431,7 +10433,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ErikFrits">
 				<img src="https://avatars.githubusercontent.com/u/55365945?s=72&u=83b0dc6766b06f1fb14e2944ff2347477b508d98&v=4" width="24" alt="Avatar of ErikFrits"> ErikFrits
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ErikFrits">Copy rank badge</a><br/>
 			Erik Frits
 		</td>
 		<td>No Company</td>
@@ -10444,7 +10446,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Pobermeier">
 				<img src="https://avatars.githubusercontent.com/u/19672749?s=72&u=b44c5b2af473303b51fb0a2dc3fd61460af31dfe&v=4" width="24" alt="Avatar of Pobermeier"> Pobermeier
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Pobermeier">Copy rank badge</a><br/>
 			Patrick Obermeier
 		</td>
 		<td>@xxxlutz </td>
@@ -10457,7 +10459,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pulse00">
 				<img src="https://avatars.githubusercontent.com/u/185278?s=72&u=53ebcdee4cc2eb45847b3870b36684a33e33d189&v=4" width="24" alt="Avatar of pulse00"> pulse00
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pulse00">Copy rank badge</a><br/>
 			Robert Gründler
 		</td>
 		<td>@ecosio  </td>
@@ -10470,7 +10472,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/ansibleguy">
 				<img src="https://avatars.githubusercontent.com/u/79044229?s=72&u=5318c52e40159394cdbd80ef2c05d962d0d08ee8&v=4" width="24" alt="Avatar of ansibleguy"> ansibleguy
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#ansibleguy">Copy rank badge</a><br/>
 			AnsibleGuy
 		</td>
 		<td>No Company</td>
@@ -10483,7 +10485,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/sebgie">
 				<img src="https://avatars.githubusercontent.com/u/539213?s=72&v=4" width="24" alt="Avatar of sebgie"> sebgie
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#sebgie">Copy rank badge</a><br/>
 			Sebastian Gierlinger
 		</td>
 		<td>@storyblok  </td>
@@ -10496,7 +10498,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pmj">
 				<img src="https://avatars.githubusercontent.com/u/42341?s=72&u=efab6b6b0ebcb32d0d1188c327bdb02808ab2960&v=4" width="24" alt="Avatar of pmj"> pmj
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pmj">Copy rank badge</a><br/>
 			Phil Dennis-Jordan
 		</td>
 		<td>Self Employed </td>
@@ -10509,7 +10511,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/uberhalit">
 				<img src="https://avatars.githubusercontent.com/u/19159295?s=72&u=c934c4673f063a3cee2627e4bec5df420c094f75&v=4" width="24" alt="Avatar of uberhalit"> uberhalit
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#uberhalit">Copy rank badge</a><br/>
 			No Name
 		</td>
 		<td>No Company</td>
@@ -10522,7 +10524,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/AgentD">
 				<img src="https://avatars.githubusercontent.com/u/746041?s=72&u=e5b9b061a18e4196a83cb1e80af15d4b1f9b10fe&v=4" width="24" alt="Avatar of AgentD"> AgentD
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#AgentD">Copy rank badge</a><br/>
 			David Oberhollenzer
 		</td>
 		<td>No Company</td>
@@ -10535,7 +10537,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/njanakiev">
 				<img src="https://avatars.githubusercontent.com/u/9904103?s=72&u=a167198792d311e94776355ecc8e85de2d1fa53e&v=4" width="24" alt="Avatar of njanakiev"> njanakiev
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#njanakiev">Copy rank badge</a><br/>
 			Nikolai
 		</td>
 		<td>No Company</td>
@@ -10548,7 +10550,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/franz-josef-kaiser">
 				<img src="https://avatars.githubusercontent.com/u/387666?s=72&v=4" width="24" alt="Avatar of franz-josef-kaiser"> franz-josef-kaiser
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#franz-josef-kaiser">Copy rank badge</a><br/>
 			Franz Josef Kaiser
 		</td>
 		<td>@wecodemore </td>
@@ -10561,7 +10563,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cypher">
 				<img src="https://avatars.githubusercontent.com/u/978?s=72&v=4" width="24" alt="Avatar of cypher"> cypher
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cypher">Copy rank badge</a><br/>
 			Markus Wein
 		</td>
 		<td>No Company</td>
@@ -10574,7 +10576,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/cfalta">
 				<img src="https://avatars.githubusercontent.com/u/7213829?s=72&u=23b8cd0e8a3b610f68e72b4359326f04b9d1e1ed&v=4" width="24" alt="Avatar of cfalta"> cfalta
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#cfalta">Copy rank badge</a><br/>
 			Christoph Falta
 		</td>
 		<td>No Company</td>
@@ -10587,7 +10589,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/DominikAngerer">
 				<img src="https://avatars.githubusercontent.com/u/7952803?s=72&u=701fcff98f8c08df80662a447926e4c970e3cf91&v=4" width="24" alt="Avatar of DominikAngerer"> DominikAngerer
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#DominikAngerer">Copy rank badge</a><br/>
 			DominikAngerer
 		</td>
 		<td>@storyblok   </td>
@@ -10600,7 +10602,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mariohahn">
 				<img src="https://avatars.githubusercontent.com/u/915933?s=72&v=4" width="24" alt="Avatar of mariohahn"> mariohahn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mariohahn">Copy rank badge</a><br/>
 			Mario Hahn
 		</td>
 		<td>Tailored Apps </td>
@@ -10613,7 +10615,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mneise">
 				<img src="https://avatars.githubusercontent.com/u/881353?s=72&u=310ca5d162eed34a0201e4b0ffeff77e4f133162&v=4" width="24" alt="Avatar of mneise"> mneise
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mneise">Copy rank badge</a><br/>
 			Maria Geller
 		</td>
 		<td>@whimsicalcode  </td>
@@ -10626,7 +10628,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/posativ">
 				<img src="https://avatars.githubusercontent.com/u/337602?s=72&u=5d6b191c486a872f57d6de124377f9001429f13b&v=4" width="24" alt="Avatar of posativ"> posativ
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#posativ">Copy rank badge</a><br/>
 			Martin Zimmermann
 		</td>
 		<td>Dysfunctional Organization </td>
@@ -10639,7 +10641,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/comradez">
 				<img src="https://avatars.githubusercontent.com/u/9498051?s=72&u=bf2249f91b43861de04bfa42331bda811e70cb46&v=4" width="24" alt="Avatar of comradez"> comradez
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#comradez">Copy rank badge</a><br/>
 			Chuyan Zhang
 		</td>
 		<td>Technische Universität Wien </td>
@@ -10652,7 +10654,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/pointhi">
 				<img src="https://avatars.githubusercontent.com/u/1652144?s=72&u=e049739996cff439cc31ab73c11bc9af75eb2461&v=4" width="24" alt="Avatar of pointhi"> pointhi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#pointhi">Copy rank badge</a><br/>
 			Thomas Pointhuber
 		</td>
 		<td>@dynatrace </td>
@@ -10665,7 +10667,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rsugimoto">
 				<img src="https://avatars.githubusercontent.com/u/24653568?s=72&u=829f4e8d4d589b958c9db6b77205460c65571b1d&v=4" width="24" alt="Avatar of rsugimoto"> rsugimoto
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rsugimoto">Copy rank badge</a><br/>
 			Ryusuke Sugimoto
 		</td>
 		<td>Institute Of Science And<br/>Technology<br/>Austria<br/>(ista)<br/></td>
@@ -10678,7 +10680,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/karamba3d">
 				<img src="https://avatars.githubusercontent.com/u/30176575?s=72&u=c9cc3297ccfc169da6abc99851377025854f1e25&v=4" width="24" alt="Avatar of karamba3d"> karamba3d
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#karamba3d">Copy rank badge</a><br/>
 			Karamba3D
 		</td>
 		<td>No Company</td>
@@ -10691,7 +10693,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/poeschko">
 				<img src="https://avatars.githubusercontent.com/u/586916?s=72&u=b900821e3cedee43ed7e66ff3d64d09132582b2a&v=4" width="24" alt="Avatar of poeschko"> poeschko
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#poeschko">Copy rank badge</a><br/>
 			Jan Pöschko
 		</td>
 		<td>Ketryx </td>
@@ -10704,7 +10706,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nitrico">
 				<img src="https://avatars.githubusercontent.com/u/340257?s=72&u=a98d80c3db5a1f275455847cc0dd9d031ba5b92b&v=4" width="24" alt="Avatar of nitrico"> nitrico
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nitrico">Copy rank badge</a><br/>
 			Miguel Ángel Moreno
 		</td>
 		<td>@mysugr </td>
@@ -10717,7 +10719,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/davidschreiber">
 				<img src="https://avatars.githubusercontent.com/u/1101857?s=72&u=31d6bb8f48e4ff986d8fe952580c3c376c364615&v=4" width="24" alt="Avatar of davidschreiber"> davidschreiber
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#davidschreiber">Copy rank badge</a><br/>
 			David Schreiber-Ranner
 		</td>
 		<td>No Company</td>
@@ -10730,7 +10732,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/raybesiga">
 				<img src="https://avatars.githubusercontent.com/u/405697?s=72&u=c83af3dbe0ce46007287693e6c81200735b79347&v=4" width="24" alt="Avatar of raybesiga"> raybesiga
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#raybesiga">Copy rank badge</a><br/>
 			Ray Besiga
 		</td>
 		<td>No Company</td>
@@ -10743,7 +10745,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/esad">
 				<img src="https://avatars.githubusercontent.com/u/11807?s=72&v=4" width="24" alt="Avatar of esad"> esad
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#esad">Copy rank badge</a><br/>
 			Esad Hajdarevic
 		</td>
 		<td>No Company</td>
@@ -10756,7 +10758,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/alizeyn">
 				<img src="https://avatars.githubusercontent.com/u/19981414?s=72&u=3cdce2ec81378a76e2ec776a747bedd0c16dc403&v=4" width="24" alt="Avatar of alizeyn"> alizeyn
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#alizeyn">Copy rank badge</a><br/>
 			Ali Zeynali
 		</td>
 		<td>Foxyfitness </td>
@@ -10769,7 +10771,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/chriskalmar">
 				<img src="https://avatars.githubusercontent.com/u/8336893?s=72&u=c744feac5ad644bf6d1a2968ee46c1f1186c5fa4&v=4" width="24" alt="Avatar of chriskalmar"> chriskalmar
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#chriskalmar">Copy rank badge</a><br/>
 			Chris Kalmar
 		</td>
 		<td>@figma </td>
@@ -10782,7 +10784,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/jeremyfromearth">
 				<img src="https://avatars.githubusercontent.com/u/443048?s=72&u=1a50c1efbbf882aa7ac10262291c99ceac1e74e6&v=4" width="24" alt="Avatar of jeremyfromearth"> jeremyfromearth
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#jeremyfromearth">Copy rank badge</a><br/>
 			Jeremy Brown
 		</td>
 		<td>No Company</td>
@@ -10795,7 +10797,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/thalerjonathan">
 				<img src="https://avatars.githubusercontent.com/u/6533104?s=72&u=de0a2ee5daab3d62bef8bee603e95cd5e5f2b3cd&v=4" width="24" alt="Avatar of thalerjonathan"> thalerjonathan
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#thalerjonathan">Copy rank badge</a><br/>
 			io:nathan
 		</td>
 		<td>Https://www.lambdaby </td>
@@ -10808,7 +10810,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nohum">
 				<img src="https://avatars.githubusercontent.com/u/1887163?s=72&u=655559a563a9895c770b49bb64ee6fd2103bbee3&v=4" width="24" alt="Avatar of nohum"> nohum
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nohum">Copy rank badge</a><br/>
 			Wolfgang Gaar
 		</td>
 		<td>Imc Gmbh </td>
@@ -10821,7 +10823,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/nicloay">
 				<img src="https://avatars.githubusercontent.com/u/1671030?s=72&u=af5a02f2531cd69347c441a5e45caf598ee50ce3&v=4" width="24" alt="Avatar of nicloay"> nicloay
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#nicloay">Copy rank badge</a><br/>
 			Nikolay
 		</td>
 		<td>Senior Unity3d/vr Developer </td>
@@ -10834,7 +10836,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/bountin">
 				<img src="https://avatars.githubusercontent.com/u/208063?s=72&u=31ec03fea7dedf06382e5cbb6576789b3cf70c7c&v=4" width="24" alt="Avatar of bountin"> bountin
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#bountin">Copy rank badge</a><br/>
 			Martin Prebio
 		</td>
 		<td>Bountin It E.u. </td>
@@ -10847,7 +10849,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/mmasana">
 				<img src="https://avatars.githubusercontent.com/u/27808234?s=72&u=ceacd4099434ed154c7da44654953471860ee83e&v=4" width="24" alt="Avatar of mmasana"> mmasana
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#mmasana">Copy rank badge</a><br/>
 			Marc Masana
 		</td>
 		<td>Institute Of Visual Computing<br/></td>
@@ -10860,7 +10862,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/doebi">
 				<img src="https://avatars.githubusercontent.com/u/1591457?s=72&u=f38b070b309e1c873d59a8f77f945fde4953fcc8&v=4" width="24" alt="Avatar of doebi"> doebi
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#doebi">Copy rank badge</a><br/>
 			Christoph Döberl
 		</td>
 		<td>Zynd Gmbh </td>
@@ -10873,7 +10875,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/BianchiGiulia">
 				<img src="https://avatars.githubusercontent.com/u/80102658?s=72&u=66719193ff6f7767e9e5de3a37879a96aba7d3db&v=4" width="24" alt="Avatar of BianchiGiulia"> BianchiGiulia
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#BianchiGiulia">Copy rank badge</a><br/>
 			Giulia Bianchi
 		</td>
 		<td>Ait - Austrian Institute<br/>Of<br/>Technology<br/></td>
@@ -10886,7 +10888,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/gebes">
 				<img src="https://avatars.githubusercontent.com/u/35232234?s=72&u=521819cbf72a260edae0383eb989246907542dce&v=4" width="24" alt="Avatar of gebes"> gebes
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#gebes">Copy rank badge</a><br/>
 			Christoph Krassnigg
 		</td>
 		<td>No Company</td>
@@ -10899,7 +10901,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/valdeanda">
 				<img src="https://avatars.githubusercontent.com/u/16846350?s=72&u=3969cda97fe77be4389cd3e20f4f01932e174b65&v=4" width="24" alt="Avatar of valdeanda"> valdeanda
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#valdeanda">Copy rank badge</a><br/>
 			Valerie De Anda
 		</td>
 		<td>University Of Vienna </td>
@@ -10912,7 +10914,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/rened">
 				<img src="https://avatars.githubusercontent.com/u/1553856?s=72&u=bc9730fde1bab0b0ef1b1f54f70810901de906ae&v=4" width="24" alt="Avatar of rened"> rened
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#rened">Copy rank badge</a><br/>
 			Rene Donner
 		</td>
 		<td>No Company</td>
@@ -10925,7 +10927,7 @@ There are `931 users`  in Austria. You need at least `60 followers` to be on thi
 		<td>
 			<a href="https://github.com/Eprince-hub">
 				<img src="https://avatars.githubusercontent.com/u/74430629?s=72&u=2014db89dc41c3690f522660a0d1da46b98e0e67&v=4" width="24" alt="Avatar of Eprince-hub"> Eprince-hub
-			</a><br/>
+			</a> · <a href="https://github.com/gayanvoice/top-github-users-ranking/blob/main/markdown/austria.md#Eprince-hub">Copy rank badge</a><br/>
 			Victor Ejike Nwosu
 		</td>
 		<td>No Company</td>
